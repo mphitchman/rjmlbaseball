@@ -4,7 +4,7 @@ output:
   html_document:
     toc: false
 params:
-  team: 'VAN'
+  team: 'ALA'
 ---
 
 ```{r setup, include=FALSE}
@@ -15,10 +15,15 @@ library(ggplot2)
 library(kableExtra)
 library(htmltools)
 library(sportyR)
+library(janitor)
 tm = params$team
 info <- read.csv('data_prep/RJMLteaminfo.csv') |> filter(Team == tm) |> select(Team,Full_team,Logo_url,Manager,Park,team_color)
+history <- read.csv('data_prep/RJML_history.csv')
+record26 <- paste(history |> filter(Year == '2026',TM == tm) |> pull(`W.L`),
+               history |> filter(Year == '2026',TM == tm) |> pull(blurb))
 #info <- scrape_info(tm) #returns vector c(team,logo_url, manager,park,position,record,color))
 #page_title <- info[1]
+team_color <- info[1,6]
 page_title <- paste0('<span style="font-weight: bold;color:',info[1,6],'">',info[1,2], '</span>',' - ','<span style="color: black;font-size=.5em">',info[1,4], '</span>')
 draft <- read.csv(paste0('data/',tm,'_draft.csv'))
 draft26 <- read.csv('data/draft26_long.csv')
@@ -31,15 +36,98 @@ teamBF <- sum(pit$BF)-25*teamGS
 pos_order <- c("c", "1b", "2b", "3b", "ss", "lf", "cf", "rf", "dh")
 ```
 
+```{css, echo=FALSE}
+.nav-pills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+```
+
 
 <div style="display: flex; align-items: center; justify-content: center; gap: 5px;"><img src=`r info[1,3]` alt="Logo" style="height: 70px;"><div style="text-align: center;font-size:1.5em; line-height: 1.4;">`r info[1,2]`<br><span style="font-size: 0.9em; font-weight: normal;">`r info[1,4]`</span></div></div>
+<p style="text-align: center;">
+  Home Park: `r info[1,5]` &emsp;&bull;&emsp; 2027 record: 0-0 &emsp;&bull;&emsp; 2026 Record: `r record26`
+</p>
+<hr style="border: 2px; border-top: 10px solid `r team_color`; width: 100%;">
+</div>
+
+
+
+
 
 # {.tabset .tabset-pills}
 
+## Roster
 
-## Roster 
+::: {.table-container}
+
+::: {.table-box}
+
+<div align='center'>
+<h3>2027 Draft Picks</h3>
+</div>
+
+```{r}
+draft[1,2] <- 'Coming Soon!'
+draft |> 
+  kbl(format = 'html',
+      booktabs = T,
+    #  caption = '2027 Draft Picks',
+      col.names = c('Pick','Player')) |>
+  column_spec(c(1,2), background ='wheat') |> 
+#  column_spec(column = 2, width = "20em") |>
+  kable_styling(htmltable_class = "table table-striped rounded-table",
+                font_size = 16,
+                full_width = F)
+```
+
+:::
+
+::: {.table-box}
+
+<div align='center'>
+<h3>Hitters</h3>
+</div>
+
+```{r}
+hit |> 
+  mutate(Pos = factor(Pos, levels = pos_order)) %>%
+  arrange(desc(PA)) |> 
+  arrange(Pos) |> 
+  select(Name,Age,Pos,all_pos,PA,RC27) |>
+  kbl(format = 'html',
+      booktabs = T) |> 
+  kable_styling(htmltable_class = "table table-striped rounded-table",
+                font_size = 14, 
+                full_width = F,
+                fixed_thead = T)
+```
+
+:::
+
+::: {.table-box}
+
+<div align='center'>
+<h3>Pitchers</h3>
+</div>
+```{r}
+pit |> select(Name,Age,St,Rel,GS,BF,RC27) |>
+  arrange(desc(GS),desc(BF)) |>
+  kbl(format = 'html',
+      booktabs = T) |> 
+  kable_styling(htmltable_class = "table table-striped rounded-table",
+                font_size = 14, 
+                full_width = F,
+                fixed_thead = T)
+```
+
+:::
+
+:::
 
 
+<!-- old roster page 
 ::: {.table-container}
 
 ::: {.table-box}
@@ -47,12 +135,13 @@ pos_order <- c("c", "1b", "2b", "3b", "ss", "lf", "cf", "rf", "dh")
 **2027 Draft Picks**
 
 ```{r}
+draft[1,2] <- 'Coming Soon!'
 draft |> 
   kbl(format = 'html',
       booktabs = T,
       col.names = c('Pick','Player')) |>
   column_spec(c(1,2), background ='wheat') |> 
-  column_spec(column = 2, width = "20em") |>
+#  column_spec(column = 2, width = "20em") |>
   kable_styling(htmltable_class = "table table-striped rounded-table",
                 font_size = 16,
                 full_width = F)
@@ -97,9 +186,9 @@ pit |> select(Name,Age,St,Rel,GS,BF,RC27) |>
 :::
 
 ::::
+-->
 
-<!--
-### Depth Chart
+## Depth Chart
 
 ```{r depthchart-data, echo=F}
 dc_hit <- hit |> 
@@ -187,8 +276,7 @@ geom_baseball(league = "MLB",
   ) +
   labs(
     title = paste(tm,"Depth Chart"),
-    subtitle = "(Stats shown: Usage (PA or GS or BF) | RC27)"
-  ) +
+    subtitle = "Statistics shown: the player's usage (PA or GS or BF) then RC27") +
   theme(
     plot.title = element_text(size = 16, face = "bold", color = 'white',hjust = 0.5, vjust = -0.5),
     plot.subtitle = element_text(size = 11, color = 'white', hjust = 0.5, vjust = -0.5, margin = margin(b = 10))
@@ -216,17 +304,17 @@ other_pit |>
 :::
 
 ::::
--->
 
-## Hitters 
 
-### Total PA = `r teamPA`
+## Hitting
 
 
 ```{r, results="asis"}
-hit |> mutate(AVG = AVG*1000,OBP = OBP*1000,SLG = SLG*1000, OPS = OPS*1000) |> 
-  arrange(desc(PA)) |> 
+hit |> mutate(AVG = AVG*1000,OBP = OBP*1000,SLG = SLG*1000, OPS = OPS*1000) |> rename(Hitter = Name) |>
+  arrange(Pos,desc(PA)) |> 
+    janitor::adorn_totals(where = "row", fill = "", na.rm = TRUE, name = "Total", PA,HR,R,RBI,SB,CS,BB,K) |>
   kbl(format = 'html',
+      caption = "",
       booktabs = T) |> 
   kable_styling(font_size = 15,
                 full_width = F,
@@ -237,23 +325,26 @@ hit |> mutate(AVG = AVG*1000,OBP = OBP*1000,SLG = SLG*1000, OPS = OPS*1000) |>
 
 ## Pitchers 
 
-### Total GS = `r teamGS`; Relief BF $\approx$ `r teamBF`
-
 ```{r}
 pit |> 
   mutate(OPS = OPS*1000) |>
   arrange(desc(GS),desc(BF)) |>
+    janitor::adorn_totals(where = "row", fill = "", na.rm = TRUE, name = "Total", GS,BF,K,BB) |>
   kbl(col.names = c('Pitcher','Age','Pos','SDur','RDur','GS','INN','BF','ERA','WHIP','K','BB','OPS','RC27','K%','BB%','HR9')) |>
   kable_styling(font_size = 15,
                 full_width = F,
                 fixed_thead = T,
                 bootstrap_options = c("hover", "condensed", "responsive"))|>
-  scroll_box(height = "450px")
+  scroll_box(height = "450px",
+             width = "90%")
 ```
 
+<!--
 ## Current MLB Stats
 
 Coming Soon, hopefully!
+
+-->
 
 ## Recent Drafts
 
@@ -302,13 +393,6 @@ draft26 |>
 ```
 :::
 
-<!--
-::: {.column width="5%"}
-&nbsp;
-:::
--->
-
-
 ::: {.table-box}
 
 ```{r, results='asis'}
@@ -332,90 +416,23 @@ draft25 |> filter(Curr_Team == tm) |> select(pick,Player) |>
 :::
 
 ::::
-
-
-<!--
-## At a Glance B
-
-:::: {.columns}
-
-::: {.column width="20%"} 
-**2027 Draft Picks**
-
-```{r}
-draft |> 
-  kbl(col.names = c('Pick','Player')) |>
-  column_spec(c(1,2), background ='wheat') |> 
-  column_spec(column = 2, width = "16em") |>
-  kable_styling(font_size = 16,
-                full_width = F,
-                bootstrap_options = c("hover", "condensed", "responsive"))
-```
-:::
-
-::: {.column width="3%"}
-&nbsp;
-:::
-
-::: {.column width="35%"}
-**Hitters** Total PA = `r teamPA`
-
-```{r}
-hit |> 
-  mutate(Pos = factor(Pos, levels = pos_order)) %>%
-  arrange(desc(PA)) |> 
-  arrange(Pos) |> 
-  select(Name,Age,Pos,all_pos,PA,RC27) |>
-  kbl(caption = "Recent RJML Trades",
-          align='lccccc',
-          col.names = c('Hitter','Age','Pos','All Pos','PA','RC27')) |> 
-  kable_styling(font_size = 16,
-                full_width = F,
-                fixed_thead = T,
-                bootstrap_options = c("hover", "condensed", "responsive")) |>
-      column_spec(1,color = 'steelblue', border_left = TRUE) |> 
-  scroll_box(height = "500px")
-```
-:::
-
-::: {.column width="2%"}
-&nbsp;
-:::
-
-::: {.column width="40%"}
-**Pitchers** Total Starts = `r teamGS`; Relief BF $\approx$ `r teamBF`
-
-```{r}
-pit |> select(Name,Age,St,Rel,GS,BF,RC27) |>
-  arrange(desc(GS),desc(BF)) |> 
-  kbl(caption = "Recent RJML Trades",
-          align='lcccccc',
-          col.names = c('Pitcher','Age','SDur', 'RDur','GS','BF','RC27')) |> 
-  kable_styling(font_size = 16,
-                full_width = F,
-                fixed_thead = T,
-                bootstrap_options = c("hover", "condensed", "responsive")) |>
-      column_spec(1,color = 'steelblue', border_left = TRUE) |> 
-  scroll_box(height = "500px")
-```
-:::
-
-::::
-
 -->
 
-
-
-
-
-
-
-
-
-
-
-
- 
-  
-  
+<!-- Default Statcounter code for RJML Baseball
+https://mphitchman.com/rjmlbaseball/ -->
+<script type="text/javascript">
+var sc_project=13373297; 
+var sc_invisible=1; 
+var sc_security="16507bcf"; 
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/13373297/0/16507bcf/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
 

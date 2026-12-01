@@ -3,7 +3,33 @@ title: "RJML 2027 Draft"
 output:
   html_document:
     toc: false
+    toc_float: true
+    toc_depth: 2
 ---
+
+
+```{css, echo=FALSE}
+.nav-pills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+```
+
+
+<style>
+.table th:first-child,
+.table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background-color: #ffffff;
+}
+
+.table thead th:first-child {
+  z-index: 3;
+}
+</style>
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
@@ -18,13 +44,15 @@ pit <- read.csv("data/avail_pit.csv")
 use <- read.csv('data/team_usage.csv')
 ```
 
-# RJML 2027 Draft Central{.tabset .tabset-pills}
 
-## Draft Tables
 
-:::: {.columns}
+# {.tabset .tabset-pills}
 
-::: {.column width="30%"}
+## 2027 Draft Central
+
+::: {.table-container}
+
+::: {.table-box}
 
 ### Picks Remaining
 
@@ -34,18 +62,17 @@ picks_left |> kbl(
   column_spec(1, bold = T) |> 
   column_spec(2, color = 'darkgray') |> 
   column_spec(3, width = '25em') |> 
-  kable_styling(font_size = 16,  full_width = F,fixed_thead = T) |>
-  scroll_box(height = "500px") |>
-  HTML()
+  kable_styling(font_size = 16,
+                full_width = F,
+                fixed_thead = T,
+                bootstrap_options = c("hover", "condensed", "responsive")) |>
+  scroll_box(height = "580px")
 ```
 
 :::
 
-::: {.column width="10%"}
-&nbsp;
-:::
 
-::: {.column width="40%"}
+::: {.table-box}
 
 ### Selected Players
 
@@ -56,8 +83,11 @@ picks_made |>
     column_spec(1, bold = T) |> 
     column_spec(2, width = '25em') |> 
     column_spec(3, width = '25em', color = 'seagreen') |>
-  kable_styling(font_size = 16,  full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px") |>
+  kable_styling(font_size = 16,
+                full_width = F,
+                fixed_thead = T,
+                bootstrap_options = c("hover", "condensed", "responsive")) |> 
+  scroll_box(height = "580px") |>
   HTML()
 ```
 
@@ -65,9 +95,10 @@ picks_made |>
 
 ::::
 
-## Available Hitters
+## Hit
 
-### Table can be Filtered, sorted, and/or searched on each column.
+### Available Hitters. Searchable table can be Filtered and sorted.
+
 ```{r}
 datatable(
   hit |> rename(`1b` = X1b,`2b` = X2b,`3b` = X3b),
@@ -76,10 +107,12 @@ datatable(
   filter = list(position="top",clear=FALSE),
   options = list(
     lengthChange = FALSE,
+    fixedHeader = TRUE,
     paging = F,
-    scrollY = T,
+    scrollY = "580px",
     scroller = TRUE,
     scrollX = T,
+    fixedColumns = list(leftColumns = 1),
     search = list(regex = TRUE,caseInsensitive = TRUE),
     dom = "Bfrtip",
     buttons = c("copy", "csv", "excel")
@@ -88,9 +121,9 @@ datatable(
 ```
 
 
-## Available Pitchers
+## Pitch
 
-### Table can be Filtered, sorted, and/or searched on each column.
+### Available Pitchers. Searchable table can be filtered and sorted.
 ```{r}
 datatable(
   pit,
@@ -100,9 +133,11 @@ datatable(
   options = list(
     lengthChange = FALSE,
     paging = FALSE,
-    scrollY = T,
+    fixedHeader = TRUE,
+    scrollY = "580px",
     scroller = TRUE,
     scrollX = T,
+    fixedColumns = list(leftColumns = 1),
     search = list(regex = TRUE,caseInsensitive = TRUE),
     dom = "Bfrtip",
     buttons = c("copy", "csv", "excel")
@@ -110,9 +145,9 @@ datatable(
 )
 ```
 
-## Team Usage Totals
+## Team Totals
 
-These numbers are calculated as follows:
+These usage numbers are calculated as follows:
 
 * `SP` is the total starts by pitchers on their roster. Each team will need to cover 160 starts; rosters with fewer than 160 starts have their starts highlighted in red in the table below.
 * `RP` is the total BF by pitchers with an RP rating. A team generally uses around 2000 BF per season. Overcounting appears for pitchers with starts and a relief rating. In practice, a dual pitcher used as a starter and a reliever will have fewer relief BF available due to their starts.
@@ -164,8 +199,28 @@ use |>
   column_spec(2:4, bold = T) |> 
   #column_spec(2, width = '25em') |> 
   #column_spec(3, width = '25em', color = 'seagreen')
-  kable_styling(font_size = 16,  full_width = F,fixed_thead = T)
+  kable_styling(font_size = 16,
+                full_width = F,fixed_thead = T,
+                bootstrap_options = c("hover", "condensed", "responsive")) |> 
+  scroll_box(height = "500px")
 ```
 
 
+<!-- Default Statcounter code for RJML Baseball
+https://mphitchman.com/rjmlbaseball/ -->
+<script type="text/javascript">
+var sc_project=13373297; 
+var sc_invisible=1; 
+var sc_security="16507bcf"; 
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/13373297/0/16507bcf/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
 

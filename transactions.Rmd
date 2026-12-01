@@ -2,7 +2,9 @@
 title: "Transactions" 
 output:
   html_document:
-    toc: false
+    toc: true
+    toc_float: true
+    toc_depth: 2
 ---
 
 ```{r setup, include=FALSE}
@@ -17,9 +19,7 @@ draft23 <- read.csv('data/draft23.csv')
 draft22 <- read.csv('data/draft22.csv')
 ```
 
-# RJML Transactions {.tabset .tabset-pills}
-
-## Trades
+# Trades
 
 ```{r}
 trades |> 
@@ -28,123 +28,142 @@ trades |>
           col.names = c('Year','No.','Team A','A Receives','Team B', 'B Receives')) |> 
       kable_styling(font_size = 16,full_width = F,fixed_thead = T,bootstrap_options = c("hover", "condensed", "responsive")) |>
       column_spec(c(3,5),color = 'steelblue', border_left = TRUE) |> 
-  scroll_box(height = "500px")
+  scroll_box(height='600px')
 ```
 
-## FA  Claims
+# Free Agent Claims
 
 ```{r}
 claims |> kbl(caption = "RJML 2026 FA Claims",
               align='clllc',
               col.names = c('No.','Team','Added','Dropped','Window')) |> 
       kable_styling(font_size = 16,full_width = F,fixed_thead = T,bootstrap_options = c("hover", "condensed", "responsive"))  |> 
-  scroll_box(height = "500px")
+  scroll_box(height='600px')
 ```
 
 
-## Recent Drafts {.tabset .tabset-pills}
+# Recent Drafts 
+
 ```{r,echo=F}
 early_rounds <- paste('Round',1:6)
 late_rounds <- paste('Round',7:13)
 ```
 
-### 2026 {.tabset .tabset-pills}
+## 2026 
 
-#### Rounds 1-6
+### Rounds 1-6
 
 ```{r}
 draft26[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
-#### Rounds 7-13
+### Rounds 7-13
 
 ```{r}
 draft26[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
 
-### 2025 {.tabset .tabset-pills}
+## 2025
 
-#### Rounds 1-6
+### Rounds 1-6
 
 ```{r}
 draft25[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
-#### Rounds 7-13
+### Rounds 7-13
 
 ```{r}
 draft25[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
-### 2024 {.tabset .tabset-pills}
+## 2024
 
-#### Rounds 1-6
+### Rounds 1-6
 
 ```{r}
 draft24[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
-#### Rounds 7-13
+### Rounds 7-13
 
 ```{r}
 draft24[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
-### 2023 {.tabset .tabset-pills}
+## 2023 
 
-#### Rounds 1-6
+### Rounds 1-6
 
 ```{r}
 draft23[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
-#### Rounds 7-13
+### Rounds 7-13
 
 ```{r}
 draft23[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
-### 2022 {.tabset .tabset-pills}
+## 2022 
 
-#### Rounds 1-6
+### Rounds 1-6
 
 ```{r}
 draft22[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
 
-#### Rounds 7-13
+### Rounds 7-13
 
 ```{r}
 draft22[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
-  scroll_box(height = "500px",width="100%")
+  scroll_box(height='600px',width="100%")
 ```
+
+<!-- Default Statcounter code for RJML Baseball
+https://mphitchman.com/rjmlbaseball/ -->
+<script type="text/javascript">
+var sc_project=13373297; 
+var sc_invisible=1; 
+var sc_security="16507bcf"; 
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/13373297/0/16507bcf/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->

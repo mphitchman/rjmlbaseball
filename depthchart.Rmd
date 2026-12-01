@@ -18,7 +18,7 @@ library(kableExtra)
 
 ```{r roster-data, echo=F}
 pos_order <- c("c", "1b", "2b", "3b", "ss", "lf", "cf", "rf", "dh")
-
+#drop_hits <- c('Nick Yorke','Leo Jimenez','Gabriel Arias','Kyle Isbel*')
 dc_hit <- read.csv(file_hit) |> 
   select(Name,Pos,PA,RC27)
 sorted_hit <- dc_hit |> 
@@ -38,6 +38,7 @@ dc_hit <- dc_hit |>
   arrange(Pos,desc(PA))
 dc_pit <- read.csv(file_pit) |> 
   select(Name,Pos,GS,BF,RC27)
+#drop_pit <- c('Camilo Doval','Hunter Harvey','Reynaldo Lopez','Trevor McDonald')
 dc_sp <- dc_pit |> filter(Pos == 'sp') |> select(-BF) |> arrange(desc(GS)) |> slice(1:6)
 colnames(dc_sp) <- colnames(dc_hit)
 dc_rp <- dc_pit |> filter(Pos != 'sp',BF>=150) |> select(-GS) |> arrange(RC27) |> slice(1:5)

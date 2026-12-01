@@ -29,6 +29,9 @@
        h6 {font-size: 12px;}
        code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
        pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
 <script src="site_libs/navigation-1.1/tabsets.js"></script>
 <link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
 <script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
@@ -223,6 +226,69 @@ $(document).ready(function () {
 
 
 
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
 
 </head>
 
@@ -230,6 +296,16 @@ $(document).ready(function () {
 
 
 <div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
 
 
 
@@ -335,12 +411,6 @@ $(document).ready(function () {
   </ul>
 </li>
 <li>
-  <a href="dmb.html">Current Season</a>
-</li>
-<li>
-  <a href="mlb.html">Current MLB Stats</a>
-</li>
-<li>
   <a href="transactions.html">Transactions</a>
 </li>
 <li>
@@ -363,12 +433,10 @@ $(document).ready(function () {
 </div>
 
 
-<div id="rjml-transactions" class="section level1 tabset tabset-pills">
-<h1 class="tabset tabset-pills">RJML Transactions</h1>
-<div id="trades" class="section level2">
-<h2>Trades</h2>
+<div id="trades" class="section level1">
+<h1>Trades</h1>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; ">
 <table class="table table-hover table-condensed table-responsive" style="font-size: 16px; width: auto !important; margin-left: auto; margin-right: auto;">
 <caption style="font-size: initial !important;">
 Recent RJML Trades
@@ -1580,10 +1648,10 @@ C. Bradford and pick 13.5
 </table>
 </div>
 </div>
-<div id="fa-claims" class="section level2">
-<h2>FA Claims</h2>
+<div id="free-agent-claims" class="section level1">
+<h1>Free Agent Claims</h1>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; ">
 <table class="table table-hover table-condensed table-responsive" style="font-size: 16px; width: auto !important; margin-left: auto; margin-right: auto;">
 <caption style="font-size: initial !important;">
 RJML 2026 FA Claims
@@ -2626,14 +2694,14 @@ pre-May
 </table>
 </div>
 </div>
-<div id="recent-drafts" class="section level2 tabset tabset-pills">
-<h2 class="tabset tabset-pills">Recent Drafts</h2>
-<div id="section" class="section level3 tabset tabset-pills">
-<h3 class="tabset tabset-pills">2026</h3>
-<div id="rounds-1-6" class="section level4">
-<h4>Rounds 1-6</h4>
+<div id="recent-drafts" class="section level1">
+<h1>Recent Drafts</h1>
+<div id="section" class="section level2">
+<h2>2026</h2>
+<div id="rounds-1-6" class="section level3">
+<h3>Rounds 1-6</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -3217,10 +3285,10 @@ Austin Wynns | CK
 </table>
 </div>
 </div>
-<div id="rounds-7-13" class="section level4">
-<h4>Rounds 7-13</h4>
+<div id="rounds-7-13" class="section level3">
+<h3>Rounds 7-13</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -3880,12 +3948,12 @@ Craig Yoho | GRF
 </div>
 </div>
 </div>
-<div id="section-1" class="section level3 tabset tabset-pills">
-<h3 class="tabset tabset-pills">2025</h3>
-<div id="rounds-1-6-1" class="section level4">
-<h4>Rounds 1-6</h4>
+<div id="section-1" class="section level2">
+<h2>2025</h2>
+<div id="rounds-1-6-1" class="section level3">
+<h3>Rounds 1-6</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -4469,10 +4537,10 @@ Sam Hilliard | CK
 </table>
 </div>
 </div>
-<div id="rounds-7-13-1" class="section level4">
-<h4>Rounds 7-13</h4>
+<div id="rounds-7-13-1" class="section level3">
+<h3>Rounds 7-13</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -5132,12 +5200,12 @@ pass | CK
 </div>
 </div>
 </div>
-<div id="section-2" class="section level3 tabset tabset-pills">
-<h3 class="tabset tabset-pills">2024</h3>
-<div id="rounds-1-6-2" class="section level4">
-<h4>Rounds 1-6</h4>
+<div id="section-2" class="section level2">
+<h2>2024</h2>
+<div id="rounds-1-6-2" class="section level3">
+<h3>Rounds 1-6</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -5721,10 +5789,10 @@ Round 6
 </table>
 </div>
 </div>
-<div id="rounds-7-13-2" class="section level4">
-<h4>Rounds 7-13</h4>
+<div id="rounds-7-13-2" class="section level3">
+<h3>Rounds 7-13</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -6384,12 +6452,12 @@ pass | ALA
 </div>
 </div>
 </div>
-<div id="section-3" class="section level3 tabset tabset-pills">
-<h3 class="tabset tabset-pills">2023</h3>
-<div id="rounds-1-6-3" class="section level4">
-<h4>Rounds 1-6</h4>
+<div id="section-3" class="section level2">
+<h2>2023</h2>
+<div id="rounds-1-6-3" class="section level3">
+<h3>Rounds 1-6</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -6973,10 +7041,10 @@ Josh Winder | ALA
 </table>
 </div>
 </div>
-<div id="rounds-7-13-3" class="section level4">
-<h4>Rounds 7-13</h4>
+<div id="rounds-7-13-3" class="section level3">
+<h3>Rounds 7-13</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -7636,12 +7704,12 @@ Kolby Allard | ALA
 </div>
 </div>
 </div>
-<div id="section-4" class="section level3 tabset tabset-pills">
-<h3 class="tabset tabset-pills">2022</h3>
-<div id="rounds-1-6-4" class="section level4">
-<h4>Rounds 1-6</h4>
+<div id="section-4" class="section level2">
+<h2>2022</h2>
+<div id="rounds-1-6-4" class="section level3">
+<h3>Rounds 1-6</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -8225,10 +8293,10 @@ Daz Cameron | GH
 </table>
 </div>
 </div>
-<div id="rounds-7-13-4" class="section level4">
-<h4>Rounds 7-13</h4>
+<div id="rounds-7-13-4" class="section level3">
+<h3>Rounds 7-13</h3>
 <div
-style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:500px; overflow-x: scroll; width:100%; ">
+style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:600px; overflow-x: scroll; width:100%; ">
 <table class=" lightable-paper" style="font-family: &quot;Arial Narrow&quot;, arial, helvetica, sans-serif; width: auto !important; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
@@ -8886,13 +8954,35 @@ pass | GH
 </tbody>
 </table>
 </div>
+<!-- Default Statcounter code for RJML Baseball
+https://mphitchman.com/rjmlbaseball/ -->
+<script type="text/javascript">
+var sc_project=13373297; 
+var sc_invisible=1; 
+var sc_security="16507bcf"; 
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript>
+<div class="statcounter">
+<a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/13373297/0/16507bcf/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a>
 </div>
+</noscript>
+<!-- End of Statcounter Code -->
 </div>
 </div>
 </div>
 
 
 
+</div>
+</div>
 
 </div>
 
@@ -8925,6 +9015,35 @@ $(document).ready(function () {
 
 <!-- code folding -->
 
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
 
 <!-- dynamically load mathjax for compatibility with self-contained -->
 <script>

@@ -15,19 +15,20 @@ div.main-container {
 /* Tab Pill formatting */
 /* Style all pill tab links */
 .nav-pills > li > a {
-  font-size: 18px;
+  display: flex;
+  font-size: 16px;
   color: black;
-  border-radius: 10px;       /* Adjust for more or less rounding */
-  padding: 8px 12px;         /* Optional: adds a sleek pill shape */
-  margin-right: 5px;         /* Optional: adds spacing between pills */
-  border: 2px solid darkgray;    /* Optional: subtle border for inactive tabs */
+  border-radius: 5px;       /* Adjust for more or less rounding */
+  padding: 4px 8px;         /* Optional: adds a sleek pill shape */
+  margin-right: 10px;         /* Optional: adds spacing between pills */
+  border: 1px solid darkgray;    /* Optional: subtle border for inactive tabs */
 }
 
 /* Style the active pill tab */
 .nav-pills > li.active > a,
 .nav-pills > li.active > a:hover,
 .nav-pills > li.active > a:focus {
-  border-radius: 10px;
+  border-radius: 5px;
   background-color: steelblue; /* Optional: custom active color */
   border-color: black;
   color: white;
