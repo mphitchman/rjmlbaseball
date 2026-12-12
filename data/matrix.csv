@@ -1,0 +1,313 @@
+"Pick","orig_team","TM","Team","Player","Overall"
+1.01,"HAR","HAR","Harrison Gators","",1
+1.02,"RAM","RAM","Ramey Bombers","",2
+1.03,"ROC","ROC","Rochester Red Wings","",3
+1.04,"EVA","PR","Powder River Rustlers","",4
+1.05,"BRA","BRA","Bradenton Marauders","",5
+1.06,"DV","DV","Death Valley Undertakers","",6
+1.07,"HV","HV","Highland Village","",7
+1.08,"GH","GH","Gig Harbor Tides","",8
+1.09,"TB","TB","Thunder Bay Damage","",9
+1.1,"GNB","GNB","Granby Cardsharps","",10
+1.11,"CAM","CAM","Camarillo Hitmen","",11
+1.12,"WHI","WHI","Whitby Dunlops","",12
+1.13,"GRF","GRF","Grafton Express","",13
+1.14,"PR","PR","Powder River Rustlers","",14
+1.15,"ALA","ROC","Rochester Red Wings","",15
+1.16,"VAN","VAN","Vancouver Whitecaps","",16
+1.17,"DAY","DAY","Dayton Deathstars","",17
+1.18,"PRI","PRI","Private Pirates","",18
+1.19,"SV","SV","Silicon Valley Tycoons","",19
+1.2,"BEA","BEA","Beauce Lumberjacks","",20
+1.21,"RAM","RAM","Ramey Bombers","",21
+1.22,"CK","PRI","Private Pirates","",22
+1.23,"HAL","HAL","Haliburton Hermits","",23
+1.24,"HAR","HAR","Harrison Gators","",24
+2.01,"EVA","EVA","Evansville Aces","",25
+2.02,"ROC","ROC","Rochester Red Wings","",26
+2.03,"GH","GH","Gig Harbor Tides","",27
+2.04,"BRA","BRA","Bradenton Marauders","",28
+2.05,"DV","DV","Death Valley Undertakers","",29
+2.06,"TB","TB","Thunder Bay Damage","",30
+2.07,"HV","HV","Highland Village","",31
+2.08,"GNB","GNB","Granby Cardsharps","",32
+2.09,"CAM","CAM","Camarillo Hitmen","",33
+2.1,"CC","CC",NA,"",34
+2.11,"WHI","WHI","Whitby Dunlops","",35
+2.12,"PRI","PRI","Private Pirates","",36
+2.13,"GRF","GRF","Grafton Express","",37
+2.14,"PR","HAR","Harrison Gators","",38
+2.15,"HOM","HOM","Homestead Grays","",39
+2.16,"ALA","ALA","Alameda Grill","",40
+2.17,"VAN","VAN","Vancouver Whitecaps","",41
+2.18,"DAY","DAY","Dayton Deathstars","",42
+2.19,"SV","SV","Silicon Valley Tycoons","",43
+2.2,"BEA","BEA","Beauce Lumberjacks","",44
+2.21,"HAL","HAL","Haliburton Hermits","",45
+2.22,"CK","PRI","Private Pirates","",46
+2.23,"HOM","HOM","Homestead Grays","",47
+2.24,"CC","CC",NA,"",48
+3.01,"RAM","RAM","Ramey Bombers","",49
+3.02,"PRI","PRI","Private Pirates","",50
+3.03,"HAR","HAR","Harrison Gators","",51
+3.04,"EVA","EVA","Evansville Aces","",52
+3.05,"GH","GH","Gig Harbor Tides","",53
+3.06,"ROC","ROC","Rochester Red Wings","",54
+3.07,"BRA","BRA","Bradenton Marauders","",55
+3.08,"DV","DV","Death Valley Undertakers","",56
+3.09,"HV","HV","Highland Village","",57
+3.1,"TB","TB","Thunder Bay Damage","",58
+3.11,"CC","CC",NA,"",59
+3.12,"GNB","GNB","Granby Cardsharps","",60
+3.13,"CAM","CAM","Camarillo Hitmen","",61
+3.14,"WHI","HAR","Harrison Gators","",62
+3.15,"PR","PR","Powder River Rustlers","",63
+3.16,"GRF","GRF","Grafton Express","",64
+3.17,"HOM","HOM","Homestead Grays","",65
+3.18,"ALA","ROC","Rochester Red Wings","",66
+3.19,"VAN","VAN","Vancouver Whitecaps","",67
+3.2,"DAY","DAY","Dayton Deathstars","",68
+3.21,"HAL","HAL","Haliburton Hermits","",69
+3.22,"SV","SV","Silicon Valley Tycoons","",70
+3.23,"BEA","WHI","Whitby Dunlops","",71
+3.24,"CK","PRI","Private Pirates","",72
+4.01,"RAM","RAM","Ramey Bombers","",73
+4.02,"PRI","PRI","Private Pirates","",74
+4.03,"HAR","HAR","Harrison Gators","",75
+4.04,"EVA","PR","Powder River Rustlers","",76
+4.05,"GH","GH","Gig Harbor Tides","",77
+4.06,"ROC","ROC","Rochester Red Wings","",78
+4.07,"BRA","BRA","Bradenton Marauders","",79
+4.08,"DV","DV","Death Valley Undertakers","",80
+4.09,"HV","HV","Highland Village","",81
+4.1,"TB","GH","Gig Harbor Tides","",82
+4.11,"CC","CC",NA,"",83
+4.12,"GNB","GNB","Granby Cardsharps","",84
+4.13,"CAM","CAM","Camarillo Hitmen","",85
+4.14,"WHI","WHI","Whitby Dunlops","",86
+4.15,"PR","CK","C.Kentucky Blue Knights","",87
+4.16,"GRF","GRF","Grafton Express","",88
+4.17,"HOM","HOM","Homestead Grays","",89
+4.18,"ALA","ROC","Rochester Red Wings","",90
+4.19,"VAN","VAN","Vancouver Whitecaps","",91
+4.2,"DAY","DAY","Dayton Deathstars","",92
+4.21,"HAL","HAL","Haliburton Hermits","",93
+4.22,"SV","SV","Silicon Valley Tycoons","",94
+4.23,"BEA","ROC","Rochester Red Wings","",95
+4.24,"CK","HAR","Harrison Gators","",96
+5.01,"RAM","RAM","Ramey Bombers","",97
+5.02,"PRI","PRI","Private Pirates","",98
+5.03,"HAR","HAR","Harrison Gators","",99
+5.04,"EVA","EVA","Evansville Aces","",100
+5.05,"GH","GH","Gig Harbor Tides","",101
+5.06,"ROC","ROC","Rochester Red Wings","",102
+5.07,"BRA","BRA","Bradenton Marauders","",103
+5.08,"DV","DV","Death Valley Undertakers","",104
+5.09,"HV","HV","Highland Village","",105
+5.1,"TB","TB","Thunder Bay Damage","",106
+5.11,"CC","CC",NA,"",107
+5.12,"GNB","GNB","Granby Cardsharps","",108
+5.13,"CAM","CAM","Camarillo Hitmen","",109
+5.14,"WHI","GH","Gig Harbor Tides","",110
+5.15,"PR","PR","Powder River Rustlers","",111
+5.16,"GRF","GRF","Grafton Express","",112
+5.17,"HOM","HOM","Homestead Grays","",113
+5.18,"ALA","ALA","Alameda Grill","",114
+5.19,"VAN","DAY","Dayton Deathstars","",115
+5.2,"DAY","DAY","Dayton Deathstars","",116
+5.21,"HAL","HAL","Haliburton Hermits","",117
+5.22,"SV","SV","Silicon Valley Tycoons","",118
+5.23,"BEA","BEA","Beauce Lumberjacks","",119
+5.24,"CK","PRI","Private Pirates","",120
+6.01,"RAM","RAM","Ramey Bombers","",121
+6.02,"PRI","PRI","Private Pirates","",122
+6.03,"HAR","HAR","Harrison Gators","",123
+6.04,"EVA","EVA","Evansville Aces","",124
+6.05,"GH","GH","Gig Harbor Tides","",125
+6.06,"ROC","ROC","Rochester Red Wings","",126
+6.07,"BRA","BRA","Bradenton Marauders","",127
+6.08,"DV","DV","Death Valley Undertakers","",128
+6.09,"HV","HV","Highland Village","",129
+6.1,"TB","TB","Thunder Bay Damage","",130
+6.11,"CC","CC",NA,"",131
+6.12,"GNB","GNB","Granby Cardsharps","",132
+6.13,"CAM","CAM","Camarillo Hitmen","",133
+6.14,"WHI","DAY","Dayton Deathstars","",134
+6.15,"PR","EVA","Evansville Aces","",135
+6.16,"GRF","GRF","Grafton Express","",136
+6.17,"HOM","HOM","Homestead Grays","",137
+6.18,"ALA","ALA","Alameda Grill","",138
+6.19,"VAN","VAN","Vancouver Whitecaps","",139
+6.2,"DAY","DAY","Dayton Deathstars","",140
+6.21,"HAL","HAL","Haliburton Hermits","",141
+6.22,"SV","SV","Silicon Valley Tycoons","",142
+6.23,"BEA","BEA","Beauce Lumberjacks","",143
+6.24,"CK","CK","C.Kentucky Blue Knights","",144
+7.01,"RAM","RAM","Ramey Bombers","",145
+7.02,"PRI","PRI","Private Pirates","",146
+7.03,"HAR","HAR","Harrison Gators","",147
+7.04,"EVA","EVA","Evansville Aces","",148
+7.05,"GH","GH","Gig Harbor Tides","",149
+7.06,"ROC","ROC","Rochester Red Wings","",150
+7.07,"BRA","BRA","Bradenton Marauders","",151
+7.08,"DV","DV","Death Valley Undertakers","",152
+7.09,"HV","HV","Highland Village","",153
+7.1,"TB","TB","Thunder Bay Damage","",154
+7.11,"CC","CC",NA,"",155
+7.12,"GNB","GNB","Granby Cardsharps","",156
+7.13,"CAM","CAM","Camarillo Hitmen","",157
+7.14,"WHI","WHI","Whitby Dunlops","",158
+7.15,"PR","PR","Powder River Rustlers","",159
+7.16,"GRF","GRF","Grafton Express","",160
+7.17,"HOM","HOM","Homestead Grays","",161
+7.18,"ALA","ALA","Alameda Grill","",162
+7.19,"VAN","VAN","Vancouver Whitecaps","",163
+7.2,"DAY","DAY","Dayton Deathstars","",164
+7.21,"HAL","HAL","Haliburton Hermits","",165
+7.22,"SV","SV","Silicon Valley Tycoons","",166
+7.23,"BEA","GH","Gig Harbor Tides","",167
+7.24,"CK","CK","C.Kentucky Blue Knights","",168
+8.01,"RAM","RAM","Ramey Bombers","",169
+8.02,"PRI","PRI","Private Pirates","",170
+8.03,"HAR","HAR","Harrison Gators","",171
+8.04,"EVA","EVA","Evansville Aces","",172
+8.05,"GH","GH","Gig Harbor Tides","",173
+8.06,"ROC","ROC","Rochester Red Wings","",174
+8.07,"BRA","BRA","Bradenton Marauders","",175
+8.08,"DV","DV","Death Valley Undertakers","",176
+8.09,"HV","HV","Highland Village","",177
+8.1,"TB","TB","Thunder Bay Damage","",178
+8.11,"CC","CC",NA,"",179
+8.12,"GNB","GNB","Granby Cardsharps","",180
+8.13,"CAM","CAM","Camarillo Hitmen","",181
+8.14,"WHI","WHI","Whitby Dunlops","",182
+8.15,"PR","PR","Powder River Rustlers","",183
+8.16,"GRF","GRF","Grafton Express","",184
+8.17,"HOM","HOM","Homestead Grays","",185
+8.18,"ALA","ALA","Alameda Grill","",186
+8.19,"VAN","VAN","Vancouver Whitecaps","",187
+8.2,"DAY","DAY","Dayton Deathstars","",188
+8.21,"HAL","HAL","Haliburton Hermits","",189
+8.22,"SV","SV","Silicon Valley Tycoons","",190
+8.23,"BEA","BEA","Beauce Lumberjacks","",191
+8.24,"CK","CK","C.Kentucky Blue Knights","",192
+9.01,"RAM","RAM","Ramey Bombers","",193
+9.02,"PRI","PRI","Private Pirates","",194
+9.03,"HAR","HAR","Harrison Gators","",195
+9.04,"EVA","EVA","Evansville Aces","",196
+9.05,"GH","GH","Gig Harbor Tides","",197
+9.06,"ROC","BEA","Beauce Lumberjacks","",198
+9.07,"BRA","BRA","Bradenton Marauders","",199
+9.08,"DV","DV","Death Valley Undertakers","",200
+9.09,"HV","HV","Highland Village","",201
+9.1,"TB","TB","Thunder Bay Damage","",202
+9.11,"CC","CC",NA,"",203
+9.12,"GNB","GNB","Granby Cardsharps","",204
+9.13,"CAM","CAM","Camarillo Hitmen","",205
+9.14,"WHI","VAN","Vancouver Whitecaps","",206
+9.15,"PR","PR","Powder River Rustlers","",207
+9.16,"GRF","GRF","Grafton Express","",208
+9.17,"HOM","HOM","Homestead Grays","",209
+9.18,"ALA","ALA","Alameda Grill","",210
+9.19,"VAN","VAN","Vancouver Whitecaps","",211
+9.2,"DAY","DAY","Dayton Deathstars","",212
+9.21,"HAL","HAL","Haliburton Hermits","",213
+9.22,"SV","SV","Silicon Valley Tycoons","",214
+9.23,"BEA","TB","Thunder Bay Damage","",215
+9.24,"CK","CK","C.Kentucky Blue Knights","",216
+10.01,"RAM","RAM","Ramey Bombers","",217
+10.02,"PRI","PRI","Private Pirates","",218
+10.03,"HAR","HAR","Harrison Gators","",219
+10.04,"EVA","EVA","Evansville Aces","",220
+10.05,"GH","GH","Gig Harbor Tides","",221
+10.06,"ROC","ROC","Rochester Red Wings","",222
+10.07,"BRA","BRA","Bradenton Marauders","",223
+10.08,"DV","DV","Death Valley Undertakers","",224
+10.09,"HV","HV","Highland Village","",225
+10.1,"TB","TB","Thunder Bay Damage","",226
+10.11,"CC","CC",NA,"",227
+10.12,"GNB","GNB","Granby Cardsharps","",228
+10.13,"CAM","CAM","Camarillo Hitmen","",229
+10.14,"WHI","WHI","Whitby Dunlops","",230
+10.15,"PR","PR","Powder River Rustlers","",231
+10.16,"GRF","GRF","Grafton Express","",232
+10.17,"HOM","HOM","Homestead Grays","",233
+10.18,"ALA","ALA","Alameda Grill","",234
+10.19,"VAN","VAN","Vancouver Whitecaps","",235
+10.2,"DAY","DAY","Dayton Deathstars","",236
+10.21,"HAL","HAL","Haliburton Hermits","",237
+10.22,"SV","SV","Silicon Valley Tycoons","",238
+10.23,"BEA","BEA","Beauce Lumberjacks","",239
+10.24,"CK","CK","C.Kentucky Blue Knights","",240
+11.01,"RAM","RAM","Ramey Bombers","",241
+11.02,"PRI","PRI","Private Pirates","",242
+11.03,"HAR","HAR","Harrison Gators","",243
+11.04,"EVA","EVA","Evansville Aces","",244
+11.05,"GH","GH","Gig Harbor Tides","",245
+11.06,"ROC","ALA","Alameda Grill","",246
+11.07,"BRA","BRA","Bradenton Marauders","",247
+11.08,"DV","DV","Death Valley Undertakers","",248
+11.09,"HV","HV","Highland Village","",249
+11.1,"TB","TB","Thunder Bay Damage","",250
+11.11,"CC","CC",NA,"",251
+11.12,"GNB","GNB","Granby Cardsharps","",252
+11.13,"CAM","CAM","Camarillo Hitmen","",253
+11.14,"WHI","WHI","Whitby Dunlops","",254
+11.15,"PR","PR","Powder River Rustlers","",255
+11.16,"GRF","GRF","Grafton Express","",256
+11.17,"HOM","HOM","Homestead Grays","",257
+11.18,"ALA","ALA","Alameda Grill","",258
+11.19,"VAN","VAN","Vancouver Whitecaps","",259
+11.2,"DAY","DAY","Dayton Deathstars","",260
+11.21,"HAL","HAL","Haliburton Hermits","",261
+11.22,"SV","SV","Silicon Valley Tycoons","",262
+11.23,"BEA","BEA","Beauce Lumberjacks","",263
+11.24,"CK","CK","C.Kentucky Blue Knights","",264
+12.01,"RAM","RAM","Ramey Bombers","",265
+12.02,"PRI","PRI","Private Pirates","",266
+12.03,"HAR","HAR","Harrison Gators","",267
+12.04,"EVA","EVA","Evansville Aces","",268
+12.05,"GH","GH","Gig Harbor Tides","",269
+12.06,"ROC","ALA","Alameda Grill","",270
+12.07,"BRA","BRA","Bradenton Marauders","",271
+12.08,"DV","DV","Death Valley Undertakers","",272
+12.09,"HV","HV","Highland Village","",273
+12.1,"TB","TB","Thunder Bay Damage","",274
+12.11,"CC","CC",NA,"",275
+12.12,"GNB","GNB","Granby Cardsharps","",276
+12.13,"CAM","CAM","Camarillo Hitmen","",277
+12.14,"WHI","WHI","Whitby Dunlops","",278
+12.15,"PR","PR","Powder River Rustlers","",279
+12.16,"GRF","GRF","Grafton Express","",280
+12.17,"HOM","HOM","Homestead Grays","",281
+12.18,"ALA","ALA","Alameda Grill","",282
+12.19,"VAN","VAN","Vancouver Whitecaps","",283
+12.2,"DAY","WHI","Whitby Dunlops","",284
+12.21,"HAL","HAL","Haliburton Hermits","",285
+12.22,"SV","SV","Silicon Valley Tycoons","",286
+12.23,"BEA","BEA","Beauce Lumberjacks","",287
+12.24,"CK","CK","C.Kentucky Blue Knights","",288
+13.01,"RAM","RAM","Ramey Bombers","",289
+13.02,"PRI","PRI","Private Pirates","",290
+13.03,"HAR","HAR","Harrison Gators","",291
+13.04,"EVA","EVA","Evansville Aces","",292
+13.05,"GH","GH","Gig Harbor Tides","",293
+13.06,"ROC","ALA","Alameda Grill","",294
+13.07,"BRA","BRA","Bradenton Marauders","",295
+13.08,"DV","DV","Death Valley Undertakers","",296
+13.09,"HV","HV","Highland Village","",297
+13.1,"TB","TB","Thunder Bay Damage","",298
+13.11,"CC","CC",NA,"",299
+13.12,"GNB","GNB","Granby Cardsharps","",300
+13.13,"CAM","CAM","Camarillo Hitmen","",301
+13.14,"WHI","WHI","Whitby Dunlops","",302
+13.15,"PR","PR","Powder River Rustlers","",303
+13.16,"GRF","GRF","Grafton Express","",304
+13.17,"HOM","HOM","Homestead Grays","",305
+13.18,"ALA","ALA","Alameda Grill","",306
+13.19,"VAN","WHI","Whitby Dunlops","",307
+13.2,"DAY","VAN","Vancouver Whitecaps","",308
+13.21,"HAL","HAL","Haliburton Hermits","",309
+13.22,"SV","SV","Silicon Valley Tycoons","",310
+13.23,"BEA","BEA","Beauce Lumberjacks","",311
+13.24,"CK","CK","C.Kentucky Blue Knights","",312

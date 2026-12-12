@@ -4,7 +4,7 @@ output:
   html_document:
     toc: false
 params:
-  team: 'ALA'
+  team: 'VAN'
 ---
 
 ```{r setup, include=FALSE}
@@ -17,23 +17,29 @@ library(htmltools)
 library(sportyR)
 library(janitor)
 tm = params$team
-info <- read.csv('data_prep/RJMLteaminfo.csv') |> filter(Team == tm) |> select(Team,Full_team,Logo_url,Manager,Park,team_color)
+info <- read.csv('data_prep/RJMLteaminfo.csv') |> filter(Team == tm) |> select(Team,Full_team,Logo,Manager,Park,team_color)
 history <- read.csv('data_prep/RJML_history.csv')
 record26 <- paste(history |> filter(Year == '2026',TM == tm) |> pull(`W.L`),
                history |> filter(Year == '2026',TM == tm) |> pull(blurb))
 #info <- scrape_info(tm) #returns vector c(team,logo_url, manager,park,position,record,color))
 #page_title <- info[1]
+team_logo <- paste0('logos/',info[3])
 team_color <- info[1,6]
 page_title <- paste0('<span style="font-weight: bold;color:',info[1,6],'">',info[1,2], '</span>',' - ','<span style="color: black;font-size=.5em">',info[1,4], '</span>')
 draft <- read.csv(paste0('data/',tm,'_draft.csv'))
 draft26 <- read.csv('data/draft26_long.csv')
 draft25 <- read.csv('data/draft25_long.csv')
 hit <- read.csv(paste0('data/',tm,'_hit.csv'))
+pos_order <- c("c", "1b", "2b", "3b", "ss", "lf", "cf", "rf", "dh")
+hit <- hit |> 
+  mutate(Pos = factor(Pos, levels = pos_order)) |> 
+  arrange(Pos,desc(PA))
 pit <- read.csv(paste0('data/',tm,'_pit.csv'))
+pit <- pit |>   arrange(desc(GS),desc(BF))
 teamPA <- sum(hit$PA)
 teamGS <- sum(pit$GS)
 teamBF <- sum(pit$BF)-25*teamGS
-pos_order <- c("c", "1b", "2b", "3b", "ss", "lf", "cf", "rf", "dh")
+
 ```
 
 ```{css, echo=FALSE}
@@ -45,7 +51,7 @@ pos_order <- c("c", "1b", "2b", "3b", "ss", "lf", "cf", "rf", "dh")
 ```
 
 
-<div style="display: flex; align-items: center; justify-content: center; gap: 5px;"><img src=`r info[1,3]` alt="Logo" style="height: 70px;"><div style="text-align: center;font-size:1.5em; line-height: 1.4;">`r info[1,2]`<br><span style="font-size: 0.9em; font-weight: normal;">`r info[1,4]`</span></div></div>
+<div style="display: flex; align-items: center; justify-content: center; gap: 5px;"><img src=`r team_logo` alt="Logo" style="height: 70px;"><div style="text-align: center;font-size:1.5em; line-height: 1.4;">`r info[1,2]`<br><span style="font-size: 0.9em; font-weight: normal;">`r info[1,4]`</span></div></div>
 <p style="text-align: center;">
   Home Park: `r info[1,5]` &emsp;&bull;&emsp; 2027 record: 0-0 &emsp;&bull;&emsp; 2026 Record: `r record26`
 </p>
@@ -91,10 +97,7 @@ draft |>
 </div>
 
 ```{r}
-hit |> 
-  mutate(Pos = factor(Pos, levels = pos_order)) %>%
-  arrange(desc(PA)) |> 
-  arrange(Pos) |> 
+hit |>
   select(Name,Age,Pos,all_pos,PA,RC27) |>
   kbl(format = 'html',
       booktabs = T) |> 
@@ -113,7 +116,6 @@ hit |>
 </div>
 ```{r}
 pit |> select(Name,Age,St,Rel,GS,BF,RC27) |>
-  arrange(desc(GS),desc(BF)) |>
   kbl(format = 'html',
       booktabs = T) |> 
   kable_styling(htmltable_class = "table table-striped rounded-table",
@@ -194,10 +196,12 @@ pit |> select(Name,Age,St,Rel,GS,BF,RC27) |>
 dc_hit <- hit |> 
   select(Name,Pos,PA,RC27)
 
-sorted_hit <- dc_hit |> 
-  mutate(Pos = factor(Pos, levels = pos_order)) |> 
-  arrange(desc(PA)) |> 
-  group_by(Pos)
+sorted_hit <- dc_hit |> group_by(Pos)
+
+#sorted_hit <- dc_hit |> 
+#  mutate(Pos = factor(Pos, levels = pos_order)) |> 
+#  arrange(desc(PA)) |> 
+#  group_by(Pos)
 
 top_2 <- sorted_hit |> 
   slice(1:2) |> 
@@ -208,9 +212,9 @@ other_hit <- sorted_hit |>
   ungroup() |> 
   arrange(desc(PA))
 
-dc_hit <- dc_hit |> 
-  mutate(Pos = factor(Pos, levels = pos_order)) |> 
-  arrange(Pos,desc(PA))
+#dc_hit <- dc_hit |> 
+#  mutate(Pos = factor(Pos, levels = pos_order)) |> 
+#  arrange(Pos,desc(PA))
 
 dc_pit <- pit |> 
   select(Name,Pos,GS,BF,RC27)
@@ -311,8 +315,7 @@ other_pit |>
 
 ```{r, results="asis"}
 hit |> mutate(AVG = AVG*1000,OBP = OBP*1000,SLG = SLG*1000, OPS = OPS*1000) |> rename(Hitter = Name) |>
-  arrange(Pos,desc(PA)) |> 
-    janitor::adorn_totals(where = "row", fill = "", na.rm = TRUE, name = "Total", PA,HR,R,RBI,SB,CS,BB,K) |>
+  janitor::adorn_totals(where = "row", fill = "", na.rm = TRUE, name = "Total", PA,HR,R,RBI,SB,CS,BB,K) |>
   kbl(format = 'html',
       caption = "",
       booktabs = T) |> 
@@ -328,7 +331,6 @@ hit |> mutate(AVG = AVG*1000,OBP = OBP*1000,SLG = SLG*1000, OPS = OPS*1000) |> r
 ```{r}
 pit |> 
   mutate(OPS = OPS*1000) |>
-  arrange(desc(GS),desc(BF)) |>
     janitor::adorn_totals(where = "row", fill = "", na.rm = TRUE, name = "Total", GS,BF,K,BB) |>
   kbl(col.names = c('Pitcher','Age','Pos','SDur','RDur','GS','INN','BF','ERA','WHIP','K','BB','OPS','RC27','K%','BB%','HR9')) |>
   kable_styling(font_size = 15,

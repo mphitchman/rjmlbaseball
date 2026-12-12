@@ -2,6 +2,9 @@ library(dplyr)
 
 #Draft tables
 draft   <- read.csv("data_prep/draft27.csv", stringsAsFactors = FALSE)
+#draft$orig_team[draft$orig_team == 'NB'] = 'PRI'
+#draft$current_team[draft$current_team == 'NB'] = 'PRI'
+#write.csv(draft,file ='data_prep/draft27.csv',row.names = F)
 hit <- read.csv("data_prep/hitters.csv", stringsAsFactors = FALSE)
 hit <- hit |> rename(SLG = SPC)
 pit <- read.csv("data_prep/pitchers.csv", stringsAsFactors = FALSE)

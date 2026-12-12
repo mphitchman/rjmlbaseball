@@ -13,6 +13,7 @@ library(dplyr)
 #load current keyID_draft data
 keyID <- read.csv('data_prep/keyID27.csv')
 
+keyID$RJML[keyID$RJML == 'NB'] = 'PRI'
 #updating individual player
 
 lg = 'RJML'

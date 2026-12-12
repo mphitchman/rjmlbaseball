@@ -4,6 +4,8 @@ library(tidyverse)
 ### creating draft board from master csv file (used in 2027)
 
 d27 <- read.csv('data/draft27.csv')
+d27$orig_team[d27$orig_team == 'NB']<-'PRI'
+d27$current_team[d27$current_team == 'NB']<-'PRI'
 teams <- sort(unique(d27$orig_team))
 for (i in 1:nrow(d27)){
   if (!d27$current_team[i] %in% teams){
@@ -12,18 +14,20 @@ for (i in 1:nrow(d27)){
 }
 d27$Player[which(is.na(d27$Player))] <- ''
 d27$Overall = 1:nrow(d27)
-rosters <- read.csv('data/rosters27.csv')
+rosters <- read.csv('data_prep/RJMLteaminfo.csv')
 d27 <- left_join(d27,rosters |> select(Team,Full_team),by = c('current_team'='Team'))
-d27 <- d27 |> select(Pick,orig_team,current_team,Full_team,Player,overall)
+d27 <- d27 |> select(Pick,orig_team,current_team,Full_team,Player,Overall)
 colnames(d27) <- c('Pick','orig_team','TM','Team','Player','Overall')
-write.csv(d27,file='data/matrix.csv',row.names = F)
+#write.csv(d27,file='data_prep/draft.csv',row.names = F)
 
 # hitters
 
-create_hitters <- function(){
+
+
+create_hitters <- function(file_name = 'data_prep/Batter_Profiles2.html'){
   library(rvest)
   library(tidyverse)
-  hit_tables <- read_html('data prep/Batter_Profiles2.html') %>% html_elements("table") %>% html_table()
+  hit_tables <- read_html(file_name) %>% html_elements("table") %>% html_table()
   hit <- hit_tables[[1]]
   colnames(hit) <- as.vector(hit[2,])
   hit$Team[which(hit$Team=='&nbsp')] <- 'avail'
@@ -59,10 +63,10 @@ create_hitters <- function(){
 
 
 
-create_pitchers <- function(){
+create_pitchers <- function(file_name = 'data_prep/Pitcher_Profiles2.html'){
   library(rvest)
   library(tidyverse)
-  pit_tables <- read_html('data prep/Pitcher_Profiles2.html') %>% html_elements("table") %>% html_table()
+  pit_tables <- read_html(file_name) %>% html_elements("table") %>% html_table()
   pit <- pit_tables[[1]]
   colnames(pit) <- as.vector(pit[2,])
   pit$Team[which(pit$Team=='&nbsp')] <- 'avail'
@@ -88,12 +92,12 @@ create_pitchers <- function(){
   return(pitchers)
 }
 
-hit <- create_hitters()
-write.csv(hit,file='data/hitters.csv',row.names = F)
+hit <- create_hitters('data_prep/Batter_Profiles2.html')
+write.csv(hit,file='data_prep/hitters.csv',row.names = F)
 #save(hit_draft, file = 'rdata/hit_draft.rda')
 
 pit <- create_pitchers()
-write.csv(pit,file='data/pitchers.csv',row.names = F)
+write.csv(pit,file='data_prep/pitchers.csv',row.names = F)
 #save(pit_draft, file = 'rdata/pit_draft.rda')
 
 

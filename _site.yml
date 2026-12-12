@@ -24,8 +24,8 @@ navbar:
         - text: "Hornsby Divsion"
         - text: "Alameda"
           href: ALA.html
-        - text: "New Britain"
-          href: NB.html
+        - text: "Private"
+          href: PRI.html
         - text: "Rochester"
           href: ROC.html
         - text: "Silicon Valley"
