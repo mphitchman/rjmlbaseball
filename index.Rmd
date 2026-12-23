@@ -1,5 +1,5 @@
 ---
-title: "RJML 2027 Draft" 
+title: "RJML Baseball" 
 output:
   html_document:
     toc: false
@@ -48,13 +48,16 @@ use <- read.csv('data/team_usage.csv')
 
 # {.tabset .tabset-pills}
 
-## 2027 Draft Central
+## 2027 Draft Board
+
+<h4>Next Pick: `r picks_left$Pick[1]`: `r picks_left$Team[1]`</h4>
 
 ::: {.table-container}
 
 ::: {.table-box}
 
-### Picks Remaining
+
+### Remaining Picks
 
 ```{r, results='asis'}
 picks_left |> kbl(
@@ -66,7 +69,7 @@ picks_left |> kbl(
                 full_width = F,
                 fixed_thead = T,
                 bootstrap_options = c("hover", "condensed", "responsive")) |>
-  scroll_box(height = "580px")
+  scroll_box(height = "400px")
 ```
 
 :::
@@ -87,7 +90,7 @@ picks_made |>
                 full_width = F,
                 fixed_thead = T,
                 bootstrap_options = c("hover", "condensed", "responsive")) |> 
-  scroll_box(height = "580px") |>
+  scroll_box(height = "400px") |>
   HTML()
 ```
 
@@ -95,7 +98,7 @@ picks_made |>
 
 ::::
 
-## Hit
+## Hitters
 
 ### Available Hitters. Searchable table can be Filtered and sorted.
 
@@ -121,7 +124,7 @@ datatable(
 ```
 
 
-## Pitch
+## Pitchers
 
 ### Available Pitchers. Searchable table can be filtered and sorted.
 ```{r}

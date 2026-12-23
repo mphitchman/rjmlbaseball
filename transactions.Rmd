@@ -2,24 +2,27 @@
 title: "Transactions" 
 output:
   html_document:
-    toc: true
-    toc_float: true
+    toc: false
+    toc_float: false
     toc_depth: 2
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
 library(kableExtra)
+library(DT)
 trades <- read.csv('data/trades.csv')
 claims <- read.csv('data/claims.csv')
-draft26 <- read.csv('data/draft26.csv')
-draft25 <- read.csv('data/draft25.csv')
-draft24 <- read.csv('data/draft24.csv')
-draft23 <- read.csv('data/draft23.csv')
-draft22 <- read.csv('data/draft22.csv')
+df <- read.csv('data/old_drafts.csv')
+
+cols <- c("Year", "Round", "Pick","Overall")
+df[cols] <- lapply(df[cols], as.character)
 ```
 
-# Trades
+# {.tabset .tabset-pills}
+
+
+## Trades
 
 ```{r}
 trades |> 
@@ -31,7 +34,7 @@ trades |>
   scroll_box(height='600px')
 ```
 
-# Free Agent Claims
+## Free Agent Claims
 
 ```{r}
 claims |> kbl(caption = "RJML 2026 FA Claims",
@@ -42,27 +45,67 @@ claims |> kbl(caption = "RJML 2026 FA Claims",
 ```
 
 
-# Recent Drafts 
+## Recent Drafts {.tabset .tabset-pills}
 
+<style>
+/* Prevent the table and its wrapper from stretching to 100% width */
+.dataTables_wrapper {
+  width: fit-content;
+}
+table.dataTable {
+  width: auto !important;
+  margin-left: 0; /* Optional: aligns the table to the left instead of centering */
+}
+</style>
+
+```{r}
+datatable(
+  df[,c(1:3,5:7)],
+  rownames = FALSE,
+  extensions = list("Buttons",'FixedHeader'),
+  filter = list(position="top",clear=FALSE),
+  options = list(
+    scrollX = TRUE,      # Allows horizontal scrolling instead of squishing columns
+    autoWidth = TRUE,    # Lets DataTables calculate column widths automatically
+    columnDefs = list(
+      list(className = 'dt-center', targets = c(0, 1, 2, 3, 5)),
+      list(width = '20px', targets = 0),       
+      list(width = '15px', targets = c(1,2,3,5)),        
+      list(width = '130px', targets = 4)         
+    ),
+    #lengthChange = FALSE,
+    paging = FALSE,
+    fixedHeader = TRUE,
+    scrollY = "580px",
+    scroller = TRUE,
+    #fixedColumns = list(leftColumns = 1),
+    search = list(regex = TRUE,caseInsensitive = TRUE),
+    dom = "Bfrtip",
+    buttons = c("copy", "csv", "excel")
+  )
+)
+```
+
+<!--
 ```{r,echo=F}
 early_rounds <- paste('Round',1:6)
 late_rounds <- paste('Round',7:13)
 ```
 
-## 2026 
+### 2026 {.tabset .tabset-pills}
 
-### Rounds 1-6
+#### Rounds 1-6
 
-```{r}
+```{r,eval=F}
 draft26[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
 
-### Rounds 7-13
+#### Rounds 7-13
 
-```{r}
+```{r,eval=F}
 draft26[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
@@ -70,85 +113,87 @@ draft26[,c(1,8:14)] |>
 ```
 
 
-## 2025
+### 2025 {.tabset .tabset-pills}
 
-### Rounds 1-6
+#### Rounds 1-6
 
-```{r}
+```{r,eval=F}
 draft25[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
 
-### Rounds 7-13
+#### Rounds 7-13
 
-```{r}
+```{r,eval=F}
 draft25[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
 
-## 2024
+### 2024 {.tabset .tabset-pills}
 
-### Rounds 1-6
+#### Rounds 1-6
 
-```{r}
+```{r,eval=F}
 draft24[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
 
-### Rounds 7-13
+#### Rounds 7-13
 
-```{r}
+```{r,eval=F}
 draft24[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
 
-## 2023 
+### 2023 {.tabset .tabset-pills}
 
-### Rounds 1-6
+#### Rounds 1-6
 
-```{r}
+```{r,eval=F}
 draft23[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
 
-### Rounds 7-13
+#### Rounds 7-13
 
-```{r}
+```{r,eval=F}
 draft23[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
 
-## 2022 
+### 2022 {.tabset .tabset-pills}
 
-### Rounds 1-6
+#### Rounds 1-6
 
-```{r}
+```{r,eval=F}
 draft22[,1:7] |> 
   kbl(col.names = c("Pick",early_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
 
-### Rounds 7-13
+#### Rounds 7-13
 
-```{r}
+```{r,eval=F}
 draft22[,c(1,8:14)] |> 
   kbl(col.names = c("Pick",late_rounds)) |> 
   kable_paper(full_width = F,fixed_thead = T) |> 
   scroll_box(height='600px',width="100%")
 ```
+
+-->
 
 <!-- Default Statcounter code for RJML Baseball
 https://mphitchman.com/rjmlbaseball/ -->

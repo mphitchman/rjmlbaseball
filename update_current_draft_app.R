@@ -3,10 +3,25 @@ library(DT)
 library(dplyr)
 
 # Initial data frames draft matrix, available hitters, available pitchers
-load('rdata/matrix.rda')
-matrix <- matrix |> mutate(pick_and_team = paste(pick," - ", current_team))
-load('rdata/hit_draft.rda')
-load('rdata/pit_draft.rda')
+draft <- read.csv('data_prep/draft27.csv')
+rteams <- read.csv("data_prep/RJMLteaminfo.csv", stringsAsFactors = FALSE)
+teams <- sort(unique(draft$orig_team))
+for (i in 1:nrow(draft)){
+  if (!draft$current_team[i] %in% teams){
+    draft$current_team[i] = draft$orig_team[i]
+  }
+}
+draft$Player[which(is.na(draft$Player))] <- ''
+draft <- left_join(draft,rteams |> select(Team,Full_team),by = c('current_team'='Team'))
+draft <- draft |> select(Pick,orig_team,current_team,Full_team,Player)
+draft$Overall <- 1:nrow(draft)
+draft$Round <- floor((draft$Overall-1)/24)+1
+draft <- draft |> rename(Team = Full_team)
+
+matrix <- draft |> mutate(pick_and_team = paste(Pick," - ", current_team))
+hit_draft <- read.csv('data_prep/hitters.csv') 
+pit_draft <- read.csv('data_prep/pitchers.csv')
+
 
 
 initial_df1 <- matrix
@@ -59,7 +74,7 @@ server <- function(input, output, session) {
   observe({
     # Find the first pick whose corresponding `player` is an empty string
     first_available_pick <- rv$df1 %>%
-      filter(player == "") %>%
+      filter(Player == "") %>%
       pull(pick_and_team) %>%
       first()
     
@@ -160,7 +175,7 @@ server <- function(input, output, session) {
       # Use an isolate() to only react to the button press, not changes in rv$df1/df2/inputs directly within this logic block before the update
       isolate({
         # Update the 'Name' column in the specific row of rv$df1
-        rv$df1[rv$df1$pick_and_team == selected_row_id, "player"] <- paste0(selected_name,", ",selected_pos)
+        rv$df1[rv$df1$pick_and_team == selected_row_id, "Player"] <- paste0(selected_name,", ",selected_pos)
         
         # 2. update the corresponding row from df2 or df3
         rv$df2$Team[which(rv$df2$Name == selected_name)] <- rv$df1$current_team[which(rv$df1$pick_and_team == selected_row_id)]
@@ -173,18 +188,18 @@ server <- function(input, output, session) {
   
   #observe the save new .rda files action button
   #pass on Vancouver 13.09
-  matrix$player[297] <- 'pass'
+  #matrix$Player[297] <- 'pass'
   
   observeEvent(input$save_button, {
     matrix <- rv$df1
     hit_draft <- rv$df2
     pit_draft <- rv$df3
     # Specify the objects to save (e.g., app_data()) and the file path
-    save(matrix, file = "rdata/matrix.rda")
-    save(hit_draft, file = "rdata/hit_draft.rda")
-    save(pit_draft, file = "rdata/pit_draft.rda")
+    write.csv(matrix, file = 'data_prep/draft27.csv',row.names = F)
+    write.csv(hit_draft, file = 'data_prep/hitters.csv',row.names = F)
+    write.csv(pit_draft, file = 'data_prep/pitchers.csv',row.names = F)
     # Optional: provide feedback to the user
-    showNotification("matrix.rda, hit_draft.rda, and pit_draft.rda have been saved", type = "message")
+    showNotification("data_prep/draft27.csv, data_prep/hitters.csv, and data_preppitchers.csv have been saved", type = "message")
   })
 }
 

@@ -62,10 +62,10 @@ navbar:
           href: GNB.html
 #    - text: "Current Season"
 #      href: dmb.html
-#    - text: "Current MLB Stats"
-#      href: mlb.html
     - text: "Transactions"
       href: transactions.html
+#    - text: "Current MLB Stats"
+#      href: mlb.html
     - text: "Constitution"
       href: constitution.html
 output:

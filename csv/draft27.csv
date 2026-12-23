@@ -1,0 +1,313 @@
+Pick,orig_team,current_team,Team,Player,Overall,Round,pick_and_team
+1.01,HAR,HAR,Harrison Gators,,1,1,1.01  -  HAR
+1.02,RAM,RAM,Ramey Bombers,,2,1,1.02  -  RAM
+1.03,ROC,ROC,Rochester Red Wings,,3,1,1.03  -  ROC
+1.04,EVA,PR,Powder River Rustlers,,4,1,1.04  -  PR
+1.05,BRA,BRA,Bradenton Marauders,,5,1,1.05  -  BRA
+1.06,DV,DV,Death Valley Undertakers,,6,1,1.06  -  DV
+1.07,HV,HV,Highland Village,,7,1,1.07  -  HV
+1.08,GH,GH,Gig Harbor Tides,,8,1,1.08  -  GH
+1.09,TB,TB,Thunder Bay Damage,,9,1,1.09  -  TB
+1.1,GNB,GNB,Granby Cardsharps,,10,1,1.1  -  GNB
+1.11,CAM,CAM,Camarillo Hitmen,,11,1,1.11  -  CAM
+1.12,WHI,WHI,Whitby Dunlops,,12,1,1.12  -  WHI
+1.13,GRF,GRF,Grafton Express,,13,1,1.13  -  GRF
+1.14,PR,PR,Powder River Rustlers,,14,1,1.14  -  PR
+1.15,ALA,ROC,Rochester Red Wings,,15,1,1.15  -  ROC
+1.16,VAN,VAN,Vancouver Whitecaps,,16,1,1.16  -  VAN
+1.17,DAY,DAY,Dayton Deathstars,,17,1,1.17  -  DAY
+1.18,PRI,PRI,Private Pirates,,18,1,1.18  -  PRI
+1.19,SV,SV,Silicon Valley Tycoons,,19,1,1.19  -  SV
+1.2,BEA,BEA,Beauce Lumberjacks,,20,1,1.2  -  BEA
+1.21,RAM,RAM,Ramey Bombers,,21,1,1.21  -  RAM
+1.22,CK,PRI,Private Pirates,,22,1,1.22  -  PRI
+1.23,HAL,HAL,Haliburton Hermits,,23,1,1.23  -  HAL
+1.24,HAR,HAR,Harrison Gators,,24,1,1.24  -  HAR
+2.01,EVA,EVA,Evansville Aces,,25,2,2.01  -  EVA
+2.02,ROC,ROC,Rochester Red Wings,,26,2,2.02  -  ROC
+2.03,GH,GH,Gig Harbor Tides,,27,2,2.03  -  GH
+2.04,BRA,BRA,Bradenton Marauders,,28,2,2.04  -  BRA
+2.05,DV,DV,Death Valley Undertakers,,29,2,2.05  -  DV
+2.06,TB,TB,Thunder Bay Damage,,30,2,2.06  -  TB
+2.07,HV,HV,Highland Village,,31,2,2.07  -  HV
+2.08,GNB,GNB,Granby Cardsharps,,32,2,2.08  -  GNB
+2.09,CAM,CAM,Camarillo Hitmen,,33,2,2.09  -  CAM
+2.1,ARB,ARB,Arboga Rats,,34,2,2.1  -  ARB
+2.11,WHI,WHI,Whitby Dunlops,,35,2,2.11  -  WHI
+2.12,PRI,PRI,Private Pirates,,36,2,2.12  -  PRI
+2.13,GRF,GRF,Grafton Express,,37,2,2.13  -  GRF
+2.14,PR,HAR,Harrison Gators,,38,2,2.14  -  HAR
+2.15,HOM,HOM,Homestead Grays,,39,2,2.15  -  HOM
+2.16,ALA,ALA,Alameda Grill,,40,2,2.16  -  ALA
+2.17,VAN,VAN,Vancouver Whitecaps,,41,2,2.17  -  VAN
+2.18,DAY,DAY,Dayton Deathstars,,42,2,2.18  -  DAY
+2.19,SV,SV,Silicon Valley Tycoons,,43,2,2.19  -  SV
+2.2,BEA,BEA,Beauce Lumberjacks,,44,2,2.2  -  BEA
+2.21,HAL,HAL,Haliburton Hermits,,45,2,2.21  -  HAL
+2.22,CK,PRI,Private Pirates,,46,2,2.22  -  PRI
+2.23,HOM,HOM,Homestead Grays,,47,2,2.23  -  HOM
+2.24,ARB,ARB,Arboga Rats,,48,2,2.24  -  ARB
+3.01,RAM,RAM,Ramey Bombers,,49,3,3.01  -  RAM
+3.02,PRI,PRI,Private Pirates,,50,3,3.02  -  PRI
+3.03,HAR,HAR,Harrison Gators,,51,3,3.03  -  HAR
+3.04,EVA,EVA,Evansville Aces,,52,3,3.04  -  EVA
+3.05,GH,GH,Gig Harbor Tides,,53,3,3.05  -  GH
+3.06,ROC,ROC,Rochester Red Wings,,54,3,3.06  -  ROC
+3.07,BRA,BRA,Bradenton Marauders,,55,3,3.07  -  BRA
+3.08,DV,DV,Death Valley Undertakers,,56,3,3.08  -  DV
+3.09,HV,HV,Highland Village,,57,3,3.09  -  HV
+3.1,TB,TB,Thunder Bay Damage,,58,3,3.1  -  TB
+3.11,ARB,ARB,Arboga Rats,,59,3,3.11  -  ARB
+3.12,GNB,GNB,Granby Cardsharps,,60,3,3.12  -  GNB
+3.13,CAM,CAM,Camarillo Hitmen,,61,3,3.13  -  CAM
+3.14,WHI,HAR,Harrison Gators,,62,3,3.14  -  HAR
+3.15,PR,PR,Powder River Rustlers,,63,3,3.15  -  PR
+3.16,GRF,GRF,Grafton Express,,64,3,3.16  -  GRF
+3.17,HOM,HOM,Homestead Grays,,65,3,3.17  -  HOM
+3.18,ALA,ROC,Rochester Red Wings,,66,3,3.18  -  ROC
+3.19,VAN,VAN,Vancouver Whitecaps,,67,3,3.19  -  VAN
+3.2,DAY,DAY,Dayton Deathstars,,68,3,3.2  -  DAY
+3.21,HAL,HAL,Haliburton Hermits,,69,3,3.21  -  HAL
+3.22,SV,SV,Silicon Valley Tycoons,,70,3,3.22  -  SV
+3.23,BEA,WHI,Whitby Dunlops,,71,3,3.23  -  WHI
+3.24,CK,PRI,Private Pirates,,72,3,3.24  -  PRI
+4.01,RAM,RAM,Ramey Bombers,,73,4,4.01  -  RAM
+4.02,PRI,PRI,Private Pirates,,74,4,4.02  -  PRI
+4.03,HAR,HAR,Harrison Gators,,75,4,4.03  -  HAR
+4.04,EVA,PR,Powder River Rustlers,,76,4,4.04  -  PR
+4.05,GH,GH,Gig Harbor Tides,,77,4,4.05  -  GH
+4.06,ROC,ROC,Rochester Red Wings,,78,4,4.06  -  ROC
+4.07,BRA,BRA,Bradenton Marauders,,79,4,4.07  -  BRA
+4.08,DV,DV,Death Valley Undertakers,,80,4,4.08  -  DV
+4.09,HV,HV,Highland Village,,81,4,4.09  -  HV
+4.1,TB,GH,Gig Harbor Tides,,82,4,4.1  -  GH
+4.11,ARB,ARB,Arboga Rats,,83,4,4.11  -  ARB
+4.12,GNB,GNB,Granby Cardsharps,,84,4,4.12  -  GNB
+4.13,CAM,CAM,Camarillo Hitmen,,85,4,4.13  -  CAM
+4.14,WHI,WHI,Whitby Dunlops,,86,4,4.14  -  WHI
+4.15,PR,CK,C.Kentucky Blue Knights,,87,4,4.15  -  CK
+4.16,GRF,GRF,Grafton Express,,88,4,4.16  -  GRF
+4.17,HOM,HOM,Homestead Grays,,89,4,4.17  -  HOM
+4.18,ALA,ROC,Rochester Red Wings,,90,4,4.18  -  ROC
+4.19,VAN,VAN,Vancouver Whitecaps,,91,4,4.19  -  VAN
+4.2,DAY,DAY,Dayton Deathstars,,92,4,4.2  -  DAY
+4.21,HAL,HAL,Haliburton Hermits,,93,4,4.21  -  HAL
+4.22,SV,SV,Silicon Valley Tycoons,,94,4,4.22  -  SV
+4.23,BEA,ROC,Rochester Red Wings,,95,4,4.23  -  ROC
+4.24,CK,HAR,Harrison Gators,,96,4,4.24  -  HAR
+5.01,RAM,RAM,Ramey Bombers,,97,5,5.01  -  RAM
+5.02,PRI,PRI,Private Pirates,,98,5,5.02  -  PRI
+5.03,HAR,HAR,Harrison Gators,,99,5,5.03  -  HAR
+5.04,EVA,EVA,Evansville Aces,,100,5,5.04  -  EVA
+5.05,GH,GH,Gig Harbor Tides,,101,5,5.05  -  GH
+5.06,ROC,ROC,Rochester Red Wings,,102,5,5.06  -  ROC
+5.07,BRA,BRA,Bradenton Marauders,,103,5,5.07  -  BRA
+5.08,DV,DV,Death Valley Undertakers,,104,5,5.08  -  DV
+5.09,HV,HV,Highland Village,,105,5,5.09  -  HV
+5.1,TB,TB,Thunder Bay Damage,,106,5,5.1  -  TB
+5.11,ARB,ARB,Arboga Rats,,107,5,5.11  -  ARB
+5.12,GNB,GNB,Granby Cardsharps,,108,5,5.12  -  GNB
+5.13,CAM,CAM,Camarillo Hitmen,,109,5,5.13  -  CAM
+5.14,WHI,GH,Gig Harbor Tides,,110,5,5.14  -  GH
+5.15,PR,PR,Powder River Rustlers,,111,5,5.15  -  PR
+5.16,GRF,GRF,Grafton Express,,112,5,5.16  -  GRF
+5.17,HOM,HOM,Homestead Grays,,113,5,5.17  -  HOM
+5.18,ALA,ALA,Alameda Grill,,114,5,5.18  -  ALA
+5.19,VAN,DAY,Dayton Deathstars,,115,5,5.19  -  DAY
+5.2,DAY,DAY,Dayton Deathstars,,116,5,5.2  -  DAY
+5.21,HAL,HAL,Haliburton Hermits,,117,5,5.21  -  HAL
+5.22,SV,SV,Silicon Valley Tycoons,,118,5,5.22  -  SV
+5.23,BEA,BEA,Beauce Lumberjacks,,119,5,5.23  -  BEA
+5.24,CK,PRI,Private Pirates,,120,5,5.24  -  PRI
+6.01,RAM,RAM,Ramey Bombers,,121,6,6.01  -  RAM
+6.02,PRI,PRI,Private Pirates,,122,6,6.02  -  PRI
+6.03,HAR,DAY,Dayton Deathstars,,123,6,6.03  -  DAY
+6.04,EVA,EVA,Evansville Aces,,124,6,6.04  -  EVA
+6.05,GH,GH,Gig Harbor Tides,,125,6,6.05  -  GH
+6.06,ROC,ROC,Rochester Red Wings,,126,6,6.06  -  ROC
+6.07,BRA,BRA,Bradenton Marauders,,127,6,6.07  -  BRA
+6.08,DV,DV,Death Valley Undertakers,,128,6,6.08  -  DV
+6.09,HV,HV,Highland Village,,129,6,6.09  -  HV
+6.1,TB,TB,Thunder Bay Damage,,130,6,6.1  -  TB
+6.11,ARB,ARB,Arboga Rats,,131,6,6.11  -  ARB
+6.12,GNB,GNB,Granby Cardsharps,,132,6,6.12  -  GNB
+6.13,CAM,CAM,Camarillo Hitmen,,133,6,6.13  -  CAM
+6.14,WHI,DAY,Dayton Deathstars,,134,6,6.14  -  DAY
+6.15,PR,EVA,Evansville Aces,,135,6,6.15  -  EVA
+6.16,GRF,GRF,Grafton Express,,136,6,6.16  -  GRF
+6.17,HOM,HOM,Homestead Grays,,137,6,6.17  -  HOM
+6.18,ALA,ALA,Alameda Grill,,138,6,6.18  -  ALA
+6.19,VAN,VAN,Vancouver Whitecaps,,139,6,6.19  -  VAN
+6.2,DAY,DAY,Dayton Deathstars,,140,6,6.2  -  DAY
+6.21,HAL,HAL,Haliburton Hermits,,141,6,6.21  -  HAL
+6.22,SV,SV,Silicon Valley Tycoons,,142,6,6.22  -  SV
+6.23,BEA,BEA,Beauce Lumberjacks,,143,6,6.23  -  BEA
+6.24,CK,CK,C.Kentucky Blue Knights,,144,6,6.24  -  CK
+7.01,RAM,RAM,Ramey Bombers,,145,7,7.01  -  RAM
+7.02,PRI,PRI,Private Pirates,,146,7,7.02  -  PRI
+7.03,HAR,HAR,Harrison Gators,,147,7,7.03  -  HAR
+7.04,EVA,EVA,Evansville Aces,,148,7,7.04  -  EVA
+7.05,GH,GH,Gig Harbor Tides,,149,7,7.05  -  GH
+7.06,ROC,ROC,Rochester Red Wings,,150,7,7.06  -  ROC
+7.07,BRA,BRA,Bradenton Marauders,,151,7,7.07  -  BRA
+7.08,DV,DV,Death Valley Undertakers,,152,7,7.08  -  DV
+7.09,HV,HV,Highland Village,,153,7,7.09  -  HV
+7.1,TB,TB,Thunder Bay Damage,,154,7,7.1  -  TB
+7.11,ARB,ARB,Arboga Rats,,155,7,7.11  -  ARB
+7.12,GNB,GNB,Granby Cardsharps,,156,7,7.12  -  GNB
+7.13,CAM,CAM,Camarillo Hitmen,,157,7,7.13  -  CAM
+7.14,WHI,WHI,Whitby Dunlops,,158,7,7.14  -  WHI
+7.15,PR,PR,Powder River Rustlers,,159,7,7.15  -  PR
+7.16,GRF,GRF,Grafton Express,,160,7,7.16  -  GRF
+7.17,HOM,HOM,Homestead Grays,,161,7,7.17  -  HOM
+7.18,ALA,ALA,Alameda Grill,,162,7,7.18  -  ALA
+7.19,VAN,VAN,Vancouver Whitecaps,,163,7,7.19  -  VAN
+7.2,DAY,DAY,Dayton Deathstars,,164,7,7.2  -  DAY
+7.21,HAL,HAL,Haliburton Hermits,,165,7,7.21  -  HAL
+7.22,SV,SV,Silicon Valley Tycoons,,166,7,7.22  -  SV
+7.23,BEA,GH,Gig Harbor Tides,,167,7,7.23  -  GH
+7.24,CK,CK,C.Kentucky Blue Knights,,168,7,7.24  -  CK
+8.01,RAM,RAM,Ramey Bombers,,169,8,8.01  -  RAM
+8.02,PRI,PRI,Private Pirates,,170,8,8.02  -  PRI
+8.03,HAR,HAR,Harrison Gators,,171,8,8.03  -  HAR
+8.04,EVA,EVA,Evansville Aces,,172,8,8.04  -  EVA
+8.05,GH,GH,Gig Harbor Tides,,173,8,8.05  -  GH
+8.06,ROC,ROC,Rochester Red Wings,,174,8,8.06  -  ROC
+8.07,BRA,BRA,Bradenton Marauders,,175,8,8.07  -  BRA
+8.08,DV,DV,Death Valley Undertakers,,176,8,8.08  -  DV
+8.09,HV,HV,Highland Village,,177,8,8.09  -  HV
+8.1,TB,TB,Thunder Bay Damage,,178,8,8.1  -  TB
+8.11,ARB,ARB,Arboga Rats,,179,8,8.11  -  ARB
+8.12,GNB,GNB,Granby Cardsharps,,180,8,8.12  -  GNB
+8.13,CAM,CAM,Camarillo Hitmen,,181,8,8.13  -  CAM
+8.14,WHI,WHI,Whitby Dunlops,,182,8,8.14  -  WHI
+8.15,PR,PR,Powder River Rustlers,,183,8,8.15  -  PR
+8.16,GRF,GRF,Grafton Express,,184,8,8.16  -  GRF
+8.17,HOM,HOM,Homestead Grays,,185,8,8.17  -  HOM
+8.18,ALA,ALA,Alameda Grill,,186,8,8.18  -  ALA
+8.19,VAN,VAN,Vancouver Whitecaps,,187,8,8.19  -  VAN
+8.2,DAY,DAY,Dayton Deathstars,,188,8,8.2  -  DAY
+8.21,HAL,HAL,Haliburton Hermits,,189,8,8.21  -  HAL
+8.22,SV,SV,Silicon Valley Tycoons,,190,8,8.22  -  SV
+8.23,BEA,BEA,Beauce Lumberjacks,,191,8,8.23  -  BEA
+8.24,CK,CK,C.Kentucky Blue Knights,,192,8,8.24  -  CK
+9.01,RAM,RAM,Ramey Bombers,,193,9,9.01  -  RAM
+9.02,PRI,PRI,Private Pirates,,194,9,9.02  -  PRI
+9.03,HAR,HAR,Harrison Gators,,195,9,9.03  -  HAR
+9.04,EVA,EVA,Evansville Aces,,196,9,9.04  -  EVA
+9.05,GH,GH,Gig Harbor Tides,,197,9,9.05  -  GH
+9.06,ROC,BEA,Beauce Lumberjacks,,198,9,9.06  -  BEA
+9.07,BRA,BRA,Bradenton Marauders,,199,9,9.07  -  BRA
+9.08,DV,DV,Death Valley Undertakers,,200,9,9.08  -  DV
+9.09,HV,HV,Highland Village,,201,9,9.09  -  HV
+9.1,TB,TB,Thunder Bay Damage,,202,9,9.1  -  TB
+9.11,ARB,ARB,Arboga Rats,,203,9,9.11  -  ARB
+9.12,GNB,GNB,Granby Cardsharps,,204,9,9.12  -  GNB
+9.13,CAM,CAM,Camarillo Hitmen,,205,9,9.13  -  CAM
+9.14,WHI,VAN,Vancouver Whitecaps,,206,9,9.14  -  VAN
+9.15,PR,PR,Powder River Rustlers,,207,9,9.15  -  PR
+9.16,GRF,GRF,Grafton Express,,208,9,9.16  -  GRF
+9.17,HOM,HOM,Homestead Grays,,209,9,9.17  -  HOM
+9.18,ALA,ALA,Alameda Grill,,210,9,9.18  -  ALA
+9.19,VAN,VAN,Vancouver Whitecaps,,211,9,9.19  -  VAN
+9.2,DAY,DAY,Dayton Deathstars,,212,9,9.2  -  DAY
+9.21,HAL,HAL,Haliburton Hermits,,213,9,9.21  -  HAL
+9.22,SV,SV,Silicon Valley Tycoons,,214,9,9.22  -  SV
+9.23,BEA,TB,Thunder Bay Damage,,215,9,9.23  -  TB
+9.24,CK,CK,C.Kentucky Blue Knights,,216,9,9.24  -  CK
+10.01,RAM,RAM,Ramey Bombers,,217,10,10.01  -  RAM
+10.02,PRI,PRI,Private Pirates,,218,10,10.02  -  PRI
+10.03,HAR,HAR,Harrison Gators,,219,10,10.03  -  HAR
+10.04,EVA,EVA,Evansville Aces,,220,10,10.04  -  EVA
+10.05,GH,GH,Gig Harbor Tides,,221,10,10.05  -  GH
+10.06,ROC,ROC,Rochester Red Wings,,222,10,10.06  -  ROC
+10.07,BRA,BRA,Bradenton Marauders,,223,10,10.07  -  BRA
+10.08,DV,DV,Death Valley Undertakers,,224,10,10.08  -  DV
+10.09,HV,HV,Highland Village,,225,10,10.09  -  HV
+10.1,TB,TB,Thunder Bay Damage,,226,10,10.1  -  TB
+10.11,ARB,ARB,Arboga Rats,,227,10,10.11  -  ARB
+10.12,GNB,GNB,Granby Cardsharps,,228,10,10.12  -  GNB
+10.13,CAM,CAM,Camarillo Hitmen,,229,10,10.13  -  CAM
+10.14,WHI,WHI,Whitby Dunlops,,230,10,10.14  -  WHI
+10.15,PR,PR,Powder River Rustlers,,231,10,10.15  -  PR
+10.16,GRF,GRF,Grafton Express,,232,10,10.16  -  GRF
+10.17,HOM,HOM,Homestead Grays,,233,10,10.17  -  HOM
+10.18,ALA,ALA,Alameda Grill,,234,10,10.18  -  ALA
+10.19,VAN,VAN,Vancouver Whitecaps,,235,10,10.19  -  VAN
+10.2,DAY,DAY,Dayton Deathstars,,236,10,10.2  -  DAY
+10.21,HAL,HAL,Haliburton Hermits,,237,10,10.21  -  HAL
+10.22,SV,SV,Silicon Valley Tycoons,,238,10,10.22  -  SV
+10.23,BEA,BEA,Beauce Lumberjacks,,239,10,10.23  -  BEA
+10.24,CK,CK,C.Kentucky Blue Knights,,240,10,10.24  -  CK
+11.01,RAM,RAM,Ramey Bombers,,241,11,11.01  -  RAM
+11.02,PRI,PRI,Private Pirates,,242,11,11.02  -  PRI
+11.03,HAR,HAR,Harrison Gators,,243,11,11.03  -  HAR
+11.04,EVA,EVA,Evansville Aces,,244,11,11.04  -  EVA
+11.05,GH,GH,Gig Harbor Tides,,245,11,11.05  -  GH
+11.06,ROC,ALA,Alameda Grill,,246,11,11.06  -  ALA
+11.07,BRA,BRA,Bradenton Marauders,,247,11,11.07  -  BRA
+11.08,DV,DV,Death Valley Undertakers,,248,11,11.08  -  DV
+11.09,HV,HV,Highland Village,,249,11,11.09  -  HV
+11.1,TB,TB,Thunder Bay Damage,,250,11,11.1  -  TB
+11.11,ARB,ARB,Arboga Rats,,251,11,11.11  -  ARB
+11.12,GNB,GNB,Granby Cardsharps,,252,11,11.12  -  GNB
+11.13,CAM,CAM,Camarillo Hitmen,,253,11,11.13  -  CAM
+11.14,WHI,WHI,Whitby Dunlops,,254,11,11.14  -  WHI
+11.15,PR,PR,Powder River Rustlers,,255,11,11.15  -  PR
+11.16,GRF,GRF,Grafton Express,,256,11,11.16  -  GRF
+11.17,HOM,HOM,Homestead Grays,,257,11,11.17  -  HOM
+11.18,ALA,ALA,Alameda Grill,,258,11,11.18  -  ALA
+11.19,VAN,VAN,Vancouver Whitecaps,,259,11,11.19  -  VAN
+11.2,DAY,DAY,Dayton Deathstars,,260,11,11.2  -  DAY
+11.21,HAL,HAL,Haliburton Hermits,,261,11,11.21  -  HAL
+11.22,SV,SV,Silicon Valley Tycoons,,262,11,11.22  -  SV
+11.23,BEA,BEA,Beauce Lumberjacks,,263,11,11.23  -  BEA
+11.24,CK,CK,C.Kentucky Blue Knights,,264,11,11.24  -  CK
+12.01,RAM,RAM,Ramey Bombers,,265,12,12.01  -  RAM
+12.02,PRI,PRI,Private Pirates,,266,12,12.02  -  PRI
+12.03,HAR,HAR,Harrison Gators,,267,12,12.03  -  HAR
+12.04,EVA,EVA,Evansville Aces,,268,12,12.04  -  EVA
+12.05,GH,GH,Gig Harbor Tides,,269,12,12.05  -  GH
+12.06,ROC,ALA,Alameda Grill,,270,12,12.06  -  ALA
+12.07,BRA,BRA,Bradenton Marauders,,271,12,12.07  -  BRA
+12.08,DV,DV,Death Valley Undertakers,,272,12,12.08  -  DV
+12.09,HV,HV,Highland Village,,273,12,12.09  -  HV
+12.1,TB,TB,Thunder Bay Damage,,274,12,12.1  -  TB
+12.11,ARB,ARB,Arboga Rats,,275,12,12.11  -  ARB
+12.12,GNB,GNB,Granby Cardsharps,,276,12,12.12  -  GNB
+12.13,CAM,CAM,Camarillo Hitmen,,277,12,12.13  -  CAM
+12.14,WHI,WHI,Whitby Dunlops,,278,12,12.14  -  WHI
+12.15,PR,PR,Powder River Rustlers,,279,12,12.15  -  PR
+12.16,GRF,GRF,Grafton Express,,280,12,12.16  -  GRF
+12.17,HOM,HOM,Homestead Grays,,281,12,12.17  -  HOM
+12.18,ALA,ALA,Alameda Grill,,282,12,12.18  -  ALA
+12.19,VAN,VAN,Vancouver Whitecaps,,283,12,12.19  -  VAN
+12.2,DAY,WHI,Whitby Dunlops,,284,12,12.2  -  WHI
+12.21,HAL,HAL,Haliburton Hermits,,285,12,12.21  -  HAL
+12.22,SV,SV,Silicon Valley Tycoons,,286,12,12.22  -  SV
+12.23,BEA,BEA,Beauce Lumberjacks,,287,12,12.23  -  BEA
+12.24,CK,CK,C.Kentucky Blue Knights,,288,12,12.24  -  CK
+13.01,RAM,RAM,Ramey Bombers,,289,13,13.01  -  RAM
+13.02,PRI,PRI,Private Pirates,,290,13,13.02  -  PRI
+13.03,HAR,HAR,Harrison Gators,,291,13,13.03  -  HAR
+13.04,EVA,EVA,Evansville Aces,,292,13,13.04  -  EVA
+13.05,GH,GH,Gig Harbor Tides,,293,13,13.05  -  GH
+13.06,ROC,ALA,Alameda Grill,,294,13,13.06  -  ALA
+13.07,BRA,BRA,Bradenton Marauders,,295,13,13.07  -  BRA
+13.08,DV,DV,Death Valley Undertakers,,296,13,13.08  -  DV
+13.09,HV,HV,Highland Village,,297,13,13.09  -  HV
+13.1,TB,TB,Thunder Bay Damage,,298,13,13.1  -  TB
+13.11,ARB,ARB,Arboga Rats,,299,13,13.11  -  ARB
+13.12,GNB,GNB,Granby Cardsharps,,300,13,13.12  -  GNB
+13.13,CAM,CAM,Camarillo Hitmen,,301,13,13.13  -  CAM
+13.14,WHI,WHI,Whitby Dunlops,,302,13,13.14  -  WHI
+13.15,PR,PR,Powder River Rustlers,,303,13,13.15  -  PR
+13.16,GRF,GRF,Grafton Express,,304,13,13.16  -  GRF
+13.17,HOM,HOM,Homestead Grays,,305,13,13.17  -  HOM
+13.18,ALA,ALA,Alameda Grill,,306,13,13.18  -  ALA
+13.19,VAN,WHI,Whitby Dunlops,,307,13,13.19  -  WHI
+13.2,DAY,VAN,Vancouver Whitecaps,,308,13,13.2  -  VAN
+13.21,HAL,HAL,Haliburton Hermits,,309,13,13.21  -  HAL
+13.22,SV,SV,Silicon Valley Tycoons,,310,13,13.22  -  SV
+13.23,BEA,BEA,Beauce Lumberjacks,,311,13,13.23  -  BEA
+13.24,CK,CK,C.Kentucky Blue Knights,,312,13,13.24  -  CK

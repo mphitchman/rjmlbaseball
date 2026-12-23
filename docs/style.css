@@ -54,6 +54,10 @@ h3 { /* Header 3 */
   font-size: 20px;
   color: darkred;
 }
+h4 { /* Header 4 */
+  font-size: 18px;
+  color: Steelblue;
+}
 code.r{ /* Code block */
     font-size: 15px;
 }

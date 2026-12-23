@@ -1,0 +1,1561 @@
+"Year","Round","Pick","Orig_Team","Team","Player","Overall"
+"2026",1,1,"TB","TB","Roman Anthony*, rf",1
+"2026",1,2,"BRA","BRA","Nick Kurtz*, 1b",2
+"2026",1,3,"GH","HOM","Samuel Basallo*, c",3
+"2026",1,4,"VAN","VAN","Jacob Misiorowski, sp",4
+"2026",1,5,"CAM","CAM","Cade Horton, sp",5
+"2026",1,6,"HAR","HAR","Drake Baldwin*, c",6
+"2026",1,7,"HOM","GH","Nolan McLean, sp",7
+"2026",1,8,"SV","SV","Chase Burns, sp",8
+"2026",1,9,"HV","HV","Kristian Campbell, 2b",9
+"2026",1,10,"DV","DV","Sal Stewart, 1b",10
+"2026",1,11,"GRF","GRF","Trey Yesavage, 1b",11
+"2026",1,12,"PR","PR","Bubba Chandler, sp",12
+"2026",1,13,"DAY","DAY","Roki Sasaki, sp",13
+"2026",1,14,"EVA","RAM","Cam Schlittler, sp",14
+"2026",1,15,"GNB","GNB","Noah Cameron*, sp",15
+"2026",1,16,"HAL","HAL","Emmet Sheehan, sp",16
+"2026",1,17,"WHI","PR","Colson Montgomery*, ss",17
+"2026",1,18,"BEA","BEA","Nick Pivetta, sp",18
+"2026",1,19,"RAM","PR","Luke Keaschall, 2b",19
+"2026",1,20,"CK","RAM","Jac Caglianone*, rf",20
+"2026",1,21,"ROC","ROC","Bryce Eldridge*, dh",21
+"2026",1,22,"ARB","CC","Kyle Teel*, c",22
+"2026",1,23,"ALA","ALA","Matt Shaw, 3b",23
+"2026",1,24,"NB","NB","Marcelo Mayer*, 3b",24
+"2026",2,1,"BRA","BRA","Carter Jensen*, dh",25
+"2026",2,1,"NB","NB","Dylan Beavers*, lf",48
+"2026",2,2,"TB","TB","Daylen Lile*, rf",26
+"2026",2,3,"GH","GH","Harry Ford, c",27
+"2026",2,4,"VAN","VAN","Dalton Rushing*, c",28
+"2026",2,5,"CAM","CAM","Shane Smith, sp",29
+"2026",2,6,"HAR","HAR","Braxton Ashcraft, mr",30
+"2026",2,7,"HOM","HOM","Payton Tolle*, mr",31
+"2026",2,8,"HV","HV","Max P. Muncy, 3b",32
+"2026",2,9,"SV","HAR","Carson Williams, ss",33
+"2026",2,10,"PR","RAM","Kyle Manzardo*, dh",34
+"2026",2,11,"DV","DV","Owen Caissie*, rf",35
+"2026",2,12,"EVA","EVA","Cam Smith, rf",36
+"2026",2,13,"GRF","GRF","Moises Ballesteros*, dh",37
+"2026",2,14,"GNB","GNB","Chase DeLauter*, cf",38
+"2026",2,15,"HAL","HAL","Agustin Ramirez, c",39
+"2026",2,16,"DAY","DAY","Edgar Quero#, c",40
+"2026",2,17,"WHI","WHI","Jack Dreyer*, mr",41
+"2026",2,18,"CK","RAM","Cole Young*, 2b",42
+"2026",2,19,"ROC","ROC","Connelly Early*, sp",43
+"2026",2,20,"ALA","ALA","Parker Messick*, sp",44
+"2026",2,21,"ARB","BEA","Brad Keller, mr",45
+"2026",2,22,"BEA","GH","Jonah Tong, sp",46
+"2026",2,23,"RAM","RAM","Brady House, 3b",47
+"2026",3,1,"BRA","BRA","Christian Moore, 2b",49
+"2026",3,2,"TB","TB","Chase Meidroth, ss",50
+"2026",3,3,"GH","GH","Alex Freeland#, 3b",51
+"2026",3,4,"CAM","HOM","Caleb Durbin, 3b",52
+"2026",3,5,"VAN","VAN","Troy Melton, mr",53
+"2026",3,6,"HAR","HAR","Luis Morales, sp",54
+"2026",3,7,"WHI","RAM","Jakob Marsee*, cf",55
+"2026",3,8,"HV","RAM","Chad Patrick, sp",56
+"2026",3,9,"HOM","HOM","Chandler Simpson*, cf",57
+"2026",3,10,"NB","NB","Denzel Clarke, cf",58
+"2026",3,11,"EVA","GRF","Stephen Kolek, sp",59
+"2026",3,12,"HAL","HAL","Isaac Collins#, lf",60
+"2026",3,13,"SV","SV","Grant Taylor, mr",61
+"2026",3,14,"PR","WHI","Jake Mangum#, lf",62
+"2026",3,15,"GNB","GNB","C.J. Kayfus*, rf",63
+"2026",3,16,"CK","CK","Shawn Armstrong, mr",64
+"2026",3,17,"DV","DV","Dominic Canzone*, rf",65
+"2026",3,18,"ALA","ALA","Logan Henderson, sp",66
+"2026",3,19,"GRF","GRF","Matt Brash, mr",67
+"2026",3,20,"DAY","DAY","Jacob Lopez*, sp",68
+"2026",3,21,"ARB","CC","Heriberto Hernandez, lf",69
+"2026",3,22,"ROC","ROC","Jared Triolo, ss",70
+"2026",3,23,"BEA","RAM","Jimmy Crooks*, c",71
+"2026",3,24,"RAM","RAM","Mike Burrows, sp",72
+"2026",4,1,"BRA","BRA","Liam Hicks*, c",73
+"2026",4,2,"TB","TB","Chase Dollander, sp",74
+"2026",4,3,"GH","BEA","Matt Svanson, mr",75
+"2026",4,4,"CAM","CAM","Eric Wagaman, 1b",76
+"2026",4,5,"VAN","VAN","Ian Seymour*, mr",77
+"2026",4,6,"HAR","HAR","Brandon Sproat, sp",78
+"2026",4,7,"WHI","HOM","Daniel Palencia, cl",79
+"2026",4,8,"HV","HV","Kody Clemens*, 1b",80
+"2026",4,9,"HOM","HOM","Gabe Speier*, mr",81
+"2026",4,10,"NB","NB","Lucas Giolito, sp",82
+"2026",4,11,"EVA","GRF","Riley O'Brien, mr",83
+"2026",4,12,"HAL","HAL","Hyeseong Kim*, 2b",84
+"2026",4,13,"SV","SV","Ronny Henriquez, mr",85
+"2026",4,14,"PR","PR","Eric Lauer*, sp",86
+"2026",4,15,"GNB","GNB","Adrian Houser, sp",87
+"2026",4,16,"CK","HOM","Bennett Sousa*, mr",88
+"2026",4,17,"DV","DV","Myles Straw, cf",89
+"2026",4,18,"ALA","ALA","Ryan Bergert, sp",90
+"2026",4,19,"GRF","GRF","Graham Pauley*, 3b",91
+"2026",4,20,"DAY","DAY","Jahmai Jones, dh",92
+"2026",4,21,"ARB","CC","Jeremiah Jackson, rf",93
+"2026",4,22,"ROC","GRF","Jordan Leasure, mr",94
+"2026",4,23,"BEA","RAM","Pedro Pages, c",95
+"2026",4,24,"RAM","RAM","Jack Perkins, cl",96
+"2026",5,1,"BRA","BRA","Tomoyuki Sugano, sp",97
+"2026",5,2,"TB","TB","Brad Lord, mr",98
+"2026",5,3,"GH","GH","Jhostynxon Garcia, rf",99
+"2026",5,4,"CAM","CAM","Chris Paddack, sp",100
+"2026",5,5,"VAN","VAN","Justin Wrobleski*, mr",101
+"2026",5,6,"HAR","HAR","Mick Abel, sp",102
+"2026",5,7,"WHI","WHI","Brice Matthews, 2b",103
+"2026",5,8,"HV","BEA","Jake Latz*, mr",104
+"2026",5,9,"HOM","GRF","Jimmy Herget, mr",105
+"2026",5,10,"NB","NB","Drew Gilbert*, rf",106
+"2026",5,11,"EVA","EVA","Johan Oviedo, sp",107
+"2026",5,12,"HAL","HAL","Nasim Nunez#, ss",108
+"2026",5,13,"SV","SV","Mike Vasil, mr",109
+"2026",5,14,"PR","EVA","Justin Sterner, mr",110
+"2026",5,15,"GNB","GNB","Caleb Thielbar*, mr",111
+"2026",5,16,"CK","CK","Felix Bautista, cl",112
+"2026",5,17,"DV","DV","Braydon Fisher, mr",113
+"2026",5,18,"ALA","ALA","Grant Anderson, mr",114
+"2026",5,19,"GRF","RAM","Otto Kemp, 3b",115
+"2026",5,20,"DAY","DAY","Juan M. Mejia, mr",116
+"2026",5,21,"ARB","CC","Sean Newcomb*, mr",117
+"2026",5,22,"ROC","ROC","Janson Junk, sp",118
+"2026",5,23,"BEA","RAM","Hunter Barco*, mr",119
+"2026",5,24,"RAM","RAM","Ben Williamson, 3b",120
+"2026",6,1,"BRA","BRA","Logan Evans, sp",121
+"2026",6,2,"TB","TB","Tyler Phillips, mr",122
+"2026",6,3,"GH","GH","Taijuan Walker, sp",123
+"2026",6,4,"CAM","CAM","Charlie Morton, sp",124
+"2026",6,5,"VAN","VAN","Ryan Helsley, cl",125
+"2026",6,6,"HAR","HAR","Jacob Melton*, cf",126
+"2026",6,7,"WHI","WHI","Nick Mears, mr",127
+"2026",6,8,"HV","HV","Jack Kochanowicz, sp",128
+"2026",6,9,"HOM","DV","Tim Tawa, 2b",129
+"2026",6,10,"NB","NB","Jake McCarthy*, lf",130
+"2026",6,11,"EVA","EVA","Mason Fluharty*, mr",131
+"2026",6,12,"HAL","HAL","Tyrone Taylor, cf",132
+"2026",6,13,"SV","SV","Justin Martinez, cl",133
+"2026",6,14,"PR","GRF","Will Wagner*, 3b",134
+"2026",6,15,"GNB","GNB","Tommy Nance, mr",135
+"2026",6,16,"CK","CK","Griffin Canning, sp",136
+"2026",6,17,"DV","DV","David Morgan, mr",137
+"2026",6,18,"ALA","ALA","Taylor Clarke, mr",138
+"2026",6,19,"GRF","GRF","Alan Roden*, lf",139
+"2026",6,20,"DAY","DAY","Warming Bernabel, 1b",140
+"2026",6,21,"ARB","CC","Robert Hassell*, cf",141
+"2026",6,22,"ROC","ROC","Colby Thomas, rf",142
+"2026",6,23,"BEA","VAN","Reynaldo Lopez, sp",143
+"2026",6,24,"RAM","CK","Austin Wynns, c",144
+"2026",7,1,"BRA","BRA","Luis L. Ortiz, sp",145
+"2026",7,2,"TB","TB","Ben Casparius, mr",146
+"2026",7,3,"GH","GH","Connor Wong, c",147
+"2026",7,4,"CAM","CAM","Andrew Heaney*, sp",148
+"2026",7,5,"VAN","VAN","Justin Slaten, mr",149
+"2026",7,6,"HAR","HAR","Darell Hernaiz, ss",150
+"2026",7,7,"WHI","WHI","Bryan Baker, mr",151
+"2026",7,8,"HV","HV","Dane Myers, cf",152
+"2026",7,9,"HOM","HOM","Aaron Bummer*, mr",153
+"2026",7,10,"NB","NB","Ryan Gusto, sp",154
+"2026",7,11,"EVA","EVA","Cade Gibson*, mr",155
+"2026",7,12,"HAL","HAL","Steven Matz*, mr",156
+"2026",7,13,"SV","SV","A.J. Blubaugh, mr",157
+"2026",7,14,"PR","PR","Christian Encarnacn-Stran, 1b",158
+"2026",7,15,"GNB","GNB","Tyler Heineman#, c",159
+"2026",7,16,"CK","CK","Chase Petty, sp",160
+"2026",7,17,"DV","DV","Enrique Hernandez, 3b",161
+"2026",7,18,"ALA","ALA","Kyren Paris, cf",162
+"2026",7,19,"GRF","VAN","Jose Fermin, 2b",163
+"2026",7,20,"DAY","DAY","Drew Pomeranz*, mr",164
+"2026",7,21,"ARB","CC","Luis Urias, 2b",165
+"2026",7,22,"ROC","ROC","Michael A. Taylor, cf",166
+"2026",7,23,"BEA","GRF","Alejandro Osuna*, lf",167
+"2026",7,24,"RAM","CK","Brooks Raley*, mr",168
+"2026",8,1,"BRA","BRA","Dylan Moore, 2b",169
+"2026",8,2,"TB","TB","Jose Iglesias, 2b",170
+"2026",8,3,"GH","GH","Santiago Espinal, 3b",171
+"2026",8,4,"CAM","CAM","Eli White, rf",172
+"2026",8,5,"VAN","VAN","Trevor McDonald, sp",173
+"2026",8,6,"HAR","HAR","Ryan Ritter, ss",174
+"2026",8,7,"WHI","WHI","Bradgley Rodriguez, mr",175
+"2026",8,8,"HV","HV","German Marquez, sp",176
+"2026",8,9,"HOM","HOM","Gary Sanchez, c",177
+"2026",8,10,"NB","NB","Wikelman Gonzalez, mr",178
+"2026",8,11,"EVA","EVA","Tyler Gilbert*, mr",179
+"2026",8,12,"HAL","HAL","Hunter Dobbins, sp",180
+"2026",8,13,"SV","SV","Leo Rivas#, 2b",181
+"2026",8,14,"PR","PR","Matt Festa, mr",182
+"2026",8,15,"GNB","GNB","Robert Gasser*, sp",183
+"2026",8,16,"CK","CK","Andrew Alvarez*, sp",184
+"2026",8,17,"DV","DV","Mason Englert, mr",185
+"2026",8,18,"ALA","ALA","Alex Jackson, c",186
+"2026",8,19,"GRF","GRF","Jonathan Bowlan, mr",187
+"2026",8,20,"DAY","DAY","Andruw Monasterio, ss",188
+"2026",8,21,"ARB","CC","Christian Koss, 2b",189
+"2026",8,22,"ROC","ROC","Sam Haggerty#, lf",190
+"2026",8,23,"BEA","BEA","Reese McGuire*, c",191
+"2026",8,24,"RAM","RAM","Antonio Senzatela, sp",192
+"2026",9,1,"BRA","BRA","Wandy Peralta*, mr",193
+"2026",9,2,"TB","TB","Kyle Karros, 3b",194
+"2026",9,3,"GH","GH","Orlando Arcia, ss",195
+"2026",9,4,"CAM","CAM","Steven Cruz, mr",196
+"2026",9,5,"VAN","VAN","Hunter Harvey, mr",197
+"2026",9,6,"HAR","HAR","Mason Montgomery*, mr",198
+"2026",9,7,"WHI","WHI","Maximo Acosta, 3b",199
+"2026",9,8,"HV","HV","Dylan Carlson#, lf",200
+"2026",9,9,"HOM","BEA","Donovan Solano, 1b",201
+"2026",9,10,"NB","NB","Didier Fuentes, sp",202
+"2026",9,11,"EVA","EVA","Will Klein, mr",203
+"2026",9,12,"HAL","HAL","Kade Strowd, mr",204
+"2026",9,13,"SV","SV","Brock Burke*, mr",205
+"2026",9,14,"PR","PR","Max Kranick, mr",206
+"2026",9,15,"GNB","GNB","Isaac Mattson, mr",207
+"2026",9,16,"CK","CK","Zach Cole*, rf",208
+"2026",9,17,"DV","DV","Jake Fraley*, rf",209
+"2026",9,18,"ALA","ALA","Lake Bachar, mr",210
+"2026",9,19,"GRF","HOM","Carson Whisenhunt*, sp",211
+"2026",9,20,"DAY","VAN","A.J. Minter*, mr",212
+"2026",9,21,"ARB","CC","Andy Ibanez, 3b",213
+"2026",9,22,"ROC","ROC","Andrew Saalfrank*, mr",214
+"2026",9,23,"BEA","BEA","Blade Tidwell, sp",215
+"2026",9,24,"RAM","RAM","Keegan Akin*, mr",216
+"2026",10,1,"BRA","BRA","Tyler Ferguson, mr",217
+"2026",10,2,"TB","TB","Huascar Brazoban, mr",218
+"2026",10,3,"GH","GH","Joey Wentz*, mr",219
+"2026",10,4,"CAM","CAM","Chris Murphy*, mr",220
+"2026",10,5,"VAN","VAN","Leo Jimenez, 2b",221
+"2026",10,6,"HAR","HAR","Carlos Vargas, mr",222
+"2026",10,7,"WHI","WHI","Zac Veen*, rf",223
+"2026",10,8,"HV","HV","Alexander Canario, lf",224
+"2026",10,9,"HOM","HOM","Brock Stewart, mr",225
+"2026",10,10,"NB","NB","Tanner Houck, sp",226
+"2026",10,11,"EVA","EVA","Tyler Fitzgerald, 2b",227
+"2026",10,12,"HAL","HAL","Michael Toglia#, 1b",228
+"2026",10,13,"SV","SV","Justin Turner, 1b",229
+"2026",10,14,"PR","PR","JT Brubaker, mr",230
+"2026",10,15,"GNB","GNB","Kolby Allard*, mr",231
+"2026",10,16,"CK","CK","Connor Phillips, mr",232
+"2026",10,17,"DV","DV","Carlos Cortes*, rf",233
+"2026",10,18,"ALA","ALA","Brandon Walter*, sp",234
+"2026",10,19,"GRF","PR","John Curtiss, mr",235
+"2026",10,20,"DAY","DAY","Erik Sabrowski*, mr",236
+"2026",10,21,"ARB","CC","Nabil Crismatt, sp",237
+"2026",10,22,"ROC","ROC","Luis A. Garcia, mr",238
+"2026",10,23,"BEA","BEA","Clayton Beeter, mr",239
+"2026",10,24,"RAM","BEA","Griffin Conine*, lf",240
+"2026",11,1,"BRA","BRA","Jason Alexander, sp",241
+"2026",11,2,"TB","TB","Yanquiel Fernandez*, dh",242
+"2026",11,3,"GH","GH","Osvaldo Bido, mr",243
+"2026",11,4,"CAM","CAM","Troy Johnston*, 1b",244
+"2026",11,5,"VAN","GRF","Ryan Johnson, mr",245
+"2026",11,6,"HAR","HAR","Zach Dezenzo, lf",246
+"2026",11,7,"WHI","WHI","Dustin Harris*, lf",247
+"2026",11,8,"HV","HV","Brandon Eisert*, mr",248
+"2026",11,9,"HOM","HOM","Yilber Diaz, mr",249
+"2026",11,10,"NB","NB","Angel Chivilli, mr",250
+"2026",11,11,"EVA","EVA","Evan Phillips, mr",251
+"2026",11,12,"HAL","HAL","Jarred Kelenic*, rf",252
+"2026",11,13,"SV","SV","Kody Funderburk*, mr",253
+"2026",11,14,"PR","PR","Brent Headrick*, mr",254
+"2026",11,15,"GNB","GNB","John Rave*, lf",255
+"2026",11,16,"CK","CK","Jace Jung*, 3b",256
+"2026",11,17,"DV","DV","Nick Loftin, lf",257
+"2026",11,18,"ALA","ALA","Tommy Kahnle, mr",258
+"2026",11,19,"GRF","BEA","Adam Mazur, sp",259
+"2026",11,20,"DAY","DAY","Bryce Johnson#, lf",260
+"2026",11,21,"ARB","CC","Chase Shugart, mr",261
+"2026",11,22,"ROC","ROC","Dylan Dodd*, mr",262
+"2026",11,23,"BEA","BEA","Nate Eaton, rf",263
+"2026",11,24,"RAM","RAM","Trevor Williams, sp",264
+"2026",12,1,"BRA","BRA","Luke Jackson, mr",265
+"2026",12,2,"TB","TB","Ian Hamilton, mr",266
+"2026",12,3,"GH","GH","Colton Gordon*, sp",267
+"2026",12,4,"CAM","CAM","Nick Sogard#, 1b",268
+"2026",12,5,"VAN","BEA","Michael Helman, cf",269
+"2026",12,6,"HAR","HAR","Jackson Rutledge, mr",270
+"2026",12,7,"WHI","WHI","Steven Wilson, mr",271
+"2026",12,8,"HV","HV","Elvis Alvarado, mr",272
+"2026",12,9,"HOM","HOM","Zach Maxwell, mr",273
+"2026",12,10,"NB","NB","McCade Brown, sp",274
+"2026",12,11,"EVA","EVA","Vidal Brujan#, 3b",275
+"2026",12,12,"HAL","HAL","Jack Suwinski*, cf",276
+"2026",12,13,"SV","SV","Cristian Mena, mr",277
+"2026",12,14,"PR","PR","Bobby Miller, sp",278
+"2026",12,15,"GNB","GNB","Justin Topa, mr",279
+"2026",12,16,"CK","CK","Braxton Fulford, c",280
+"2026",12,17,"DV","DV","Michael Kelly, mr",281
+"2026",12,18,"ALA","ALA","Kyle Hart*, mr",282
+"2026",12,19,"GRF","EVA","Joey Lucchesi*, mr",283
+"2026",12,20,"DAY","DAY","Luinder Avila, mr",284
+"2026",12,21,"ARB","CC","Miles Mastrobuoni*, 3b",285
+"2026",12,22,"ROC","ROC","Yimi Garcia, mr",286
+"2026",12,23,"BEA","BEA","Denzer Guzman, ss",287
+"2026",12,24,"RAM","HOM","Brandyn Garcia*, mr",288
+"2026",13,1,"BRA","BRA","Justin Wilson*, mr",289
+"2026",13,2,"TB","TB","Oswald Peraza, 3b",290
+"2026",13,3,"GH","GH","Yoendrys Gomez, mr",291
+"2026",13,4,"CAM","CAM","PJ Poulin*, mr",292
+"2026",13,5,"VAN","DAY","Cody Freeman, 2b",293
+"2026",13,6,"HAR","HAR","Cole Henry, mr",294
+"2026",13,7,"WHI","WHI","Chase Lee, mr",295
+"2026",13,8,"HV","HV","Jose M Fermin, mr",296
+"2026",13,9,"HOM","VAN","pass",297
+"2026",13,10,"NB","NB","Mitch Garver, c",298
+"2026",13,11,"EVA","EVA","Stuart Fairchild, rf",299
+"2026",13,12,"HAL","HAL","Austin Slater, rf",300
+"2026",13,13,"SV","SV","Jose Corniell, mr",301
+"2026",13,14,"PR","PR","Chris Devenski, mr",302
+"2026",13,15,"GNB","GNB","Nic Enright, mr",303
+"2026",13,16,"CK","CK","Luis Mey, mr",304
+"2026",13,17,"DV","DV","Lane Thomas, cf",305
+"2026",13,18,"ALA","ALA","Chris Flexen, mr",306
+"2026",13,19,"GRF","EVA","Porter Hodge, mr",307
+"2026",13,20,"DAY","DAY","pass",308
+"2026",13,21,"ARB","CC","Victor Mesa*, rf",309
+"2026",13,22,"ROC","ROC","Cole Sulser, mr",310
+"2026",13,23,"BEA","BEA","Justin Lawrence, mr",311
+"2026",13,24,"RAM","GRF","Craig Yoho, mr",312
+"2025",1,1,"GH","GH","Paul Skenes",1
+"2025",1,2,"BRA","BRA","Jackson Chourio",2
+"2025",1,3,"NB","NB","Jackson Merrill",3
+"2025",1,4,"PR","PR","Wyatt Langford",4
+"2025",1,5,"ALA","ALA","Yoshinobu Yamamoto",5
+"2025",1,6,"CAM","CAM","Jared Jones",6
+"2025",1,7,"TB","TB","Dylan Crews",7
+"2025",1,8,"RAM","RAM","James Wood",8
+"2025",1,9,"WHI","WHI","Spencer Schwellenbach",9
+"2025",1,10,"STE","STE","Jackson Holliday",10
+"2025",1,11,"HAL","HAL","Jackson Jobe",11
+"2025",1,12,"DAY","DAY","Shota Imanaga",12
+"2025",1,13,"DV","DV","Coby Mayo",13
+"2025",1,14,"RAC","RAC","Tobias Myers",14
+"2025",1,15,"GRF","GRF","Jacob T. Wilson",15
+"2025",1,16,"VAN","VAN","Colt Keith",16
+"2025",1,17,"HV","HV","Luis Gil",17
+"2025",1,18,"HOM","HOM","Kevin Alcantara",18
+"2025",1,19,"SV","SV","Jung Hoo Lee",19
+"2025",1,20,"GNB","GNB","Brooks Lee",20
+"2025",1,21,"ROC","ROC","Ronel Blanco",21
+"2025",1,22,"HAR","HAR","Andy Pages",22
+"2025",1,23,"CC","RAC","Mitchell Parker",23
+"2025",1,24,"GH","GH","Rhett Lowder",24
+"2025",2,1,"CK","HV","Wenceel Perez",25
+"2025",2,1,"CK","BRA","Luisangel Acuna",48
+"2025",2,2,"BRA","BRA","Erick Fedde",26
+"2025",2,3,"NB","NB","Hayden Birdsong",27
+"2025",2,4,"ALA","ALA","Jace Jung",28
+"2025",2,5,"PR","PR","Kumar Rocker",29
+"2025",2,6,"CAM","CAM","Otto Lopez",30
+"2025",2,7,"TB","TB","Spencer Arrighetti",31
+"2025",2,8,"STE","STE","Cade Smith",32
+"2025",2,9,"RAM","RAM","Jeremiah Estrada",33
+"2025",2,10,"HAL","HAL","Connor Norby",34
+"2025",2,11,"DAY","DAY","Miguel Amaya",35
+"2025",2,12,"WHI","WHI","Cole Sands",36
+"2025",2,13,"DV","DV","Casey Mize",37
+"2025",2,14,"RAC","RAC","Mitch Spence",38
+"2025",2,15,"HV","HV","Leody Taveras",39
+"2025",2,16,"HOM","WHI","Jose Tena",40
+"2025",2,17,"GRF","GRF","Justin Martinez",41
+"2025",2,18,"VAN","VAN","Caden Dana",42
+"2025",2,19,"SV","SV","David Festa",43
+"2025",2,20,"GNB","GNB","Drew Thorpe",44
+"2025",2,21,"CC","CC","Jonah Bride",45
+"2025",2,22,"ROC","ROC","Luis Matos",46
+"2025",2,23,"HAR","HAR","DJ Herz",47
+"2025",3,1,"GH","GH","Andrew Vaughn",49
+"2025",3,2,"BRA","BRA","Adael Amador",50
+"2025",3,3,"HV","HV","Max Schuemann",51
+"2025",3,4,"ALA","ALA","Adrian Del Castillo",52
+"2025",3,5,"NB","NB","Jhonkensy Noel",53
+"2025",3,6,"STE","STE","Keegan Akin",54
+"2025",3,7,"TB","TB","Thomas Saggese",55
+"2025",3,8,"PR","PR","Landen Roupp",56
+"2025",3,9,"CAM","CAM","Josh Bell",57
+"2025",3,10,"WHI","DAY","Kyle Manzardo",58
+"2025",3,11,"RAM","RAM","Jared Koenig",59
+"2025",3,12,"HAL","HAL","Hurston Waldrep",60
+"2025",3,13,"DAY","DAY","David Hamilton",61
+"2025",3,14,"DV","DV","Justin Slaten",62
+"2025",3,15,"RAC","RAC","Juan Yepez",63
+"2025",3,16,"HOM","HOM","Jose Iglesias",64
+"2025",3,17,"GRF","GRF","Jack Kochanowicz",65
+"2025",3,18,"CC","CC","Edwin Uceta",66
+"2025",3,19,"VAN","VAN","Grant Holmes",67
+"2025",3,20,"SV","SV","Ben Brown",68
+"2025",3,21,"GNB","GNB","Yariel Rodriguez",69
+"2025",3,22,"ROC","ROC","Porter Hodge",70
+"2025",3,23,"HAR","HAR","Zebby Matthews",71
+"2025",3,24,"CK","CK","Tyson Miller",72
+"2025",4,1,"GH","GH","River Ryan",73
+"2025",4,2,"BRA","BRA","Orelvis Martinez",74
+"2025",4,3,"HV","HV","Michael zzSiani",75
+"2025",4,4,"ALA","ALA","Tayler Scott",76
+"2025",4,5,"NB","NB","Alec Marsh",77
+"2025",4,6,"STE","STE","Pavin Smith",78
+"2025",4,7,"TB","TB","Jonathan Cannon",79
+"2025",4,8,"PR","PR","Aaron Ashby",80
+"2025",4,9,"CAM","CAM","Rowdy Tellez",81
+"2025",4,10,"WHI","VAN","Nick Yorke",82
+"2025",4,11,"RAM","RAM","Blake Treinen",83
+"2025",4,12,"HAL","HAL","Will Wagner",84
+"2025",4,13,"DAY","WHI","Cade Povich",85
+"2025",4,14,"DV","DV","Brant Hurter",86
+"2025",4,15,"RAC","RAC","Trey Lipscomb",87
+"2025",4,16,"HOM","HOM","Jack Leiter",88
+"2025",4,17,"GRF","GRF","Michael McGreevy",89
+"2025",4,18,"CC","CC","Austin Martin",90
+"2025",4,19,"VAN","VAN","Leo Jimenez",91
+"2025",4,20,"SV","SV","Nacho Alvarez",92
+"2025",4,21,"GNB","GNB","Jon Singleton",93
+"2025",4,22,"ROC","RAM","David Peralta",94
+"2025",4,23,"HAR","HAR","Yilber Diaz",95
+"2025",4,24,"CK","CK","Brett Wisely",96
+"2025",5,1,"GH","GH","Miles Mikolas",97
+"2025",5,2,"BRA","BRA","Victor Scott II",98
+"2025",5,3,"HV","HV","Erik Miller",99
+"2025",5,4,"ALA","ALA","Trevor Story",100
+"2025",5,5,"NB","NB","Reid Detmers",101
+"2025",5,6,"STE","STE","Adrian Morejon",102
+"2025",5,7,"TB","TB","Ramon Laureano",103
+"2025",5,8,"PR","CK","Albert Suarez",104
+"2025",5,9,"CAM","CAM","Romy Gonzalez",105
+"2025",5,10,"WHI","WHI","Bryan Hoeing",106
+"2025",5,11,"RAM","RAM","Trey Sweeney",107
+"2025",5,12,"HAL","HAL","Yuki Matsui",108
+"2025",5,13,"DAY","DAY","Calvin Faucher",109
+"2025",5,14,"DV","DV","Landon Knack",110
+"2025",5,15,"RAC","CC","Dedniel Nunez",111
+"2025",5,16,"HOM","HAL","Ryan Fernandez",112
+"2025",5,17,"GRF","GRF","Ben Rice",113
+"2025",5,18,"CC","CC","Derek Hill",114
+"2025",5,19,"VAN","VAN","Pedro Pages",115
+"2025",5,20,"SV","SV","Bryan Ramos",116
+"2025",5,21,"GNB","GRF","Rafael Marchan",117
+"2025",5,22,"ROC","ROC","Casey Schmitt",118
+"2025",5,23,"HAR","ALA","Jorge Alcala",119
+"2025",5,24,"CK","GRF","Joey Cantillo",120
+"2025",6,1,"GH","GH","Cooper Criswell",121
+"2025",6,2,"BRA","BRA","Ezequiel Duran",122
+"2025",6,3,"HV","HV","Ben Rortvedt",123
+"2025",6,4,"ALA","ALA","Jacob Stallings",124
+"2025",6,5,"NB","NB","Thairo Estrada",125
+"2025",6,6,"STE","STE","John King",126
+"2025",6,7,"TB","TB","Justin Verlander",127
+"2025",6,8,"PR","PR","Christian Scott",128
+"2025",6,9,"CAM","CAM","Dennis Santana",129
+"2025",6,10,"WHI","WHI","Sean Hjelle",130
+"2025",6,11,"RAM","RAM","Kevin Pillar",131
+"2025",6,12,"HAL","HAL","Joey Loperfido",132
+"2025",6,13,"DAY","DAY","Griffin Conine",133
+"2025",6,14,"DV","DV","Drew Romo",134
+"2025",6,15,"RAC","RAC","Nasim Nunez",135
+"2025",6,16,"HOM","HOM","Beau Brieske",136
+"2025",6,17,"GRF","GRF","Declan Cronin",137
+"2025",6,18,"CC","CC","Daniel Schneemann",138
+"2025",6,19,"VAN","VAN","Hunter Harvey",139
+"2025",6,20,"SV","SV","Jairo Iriarte",140
+"2025",6,21,"GNB","ALA","Daniel Hudson",141
+"2025",6,22,"ROC","ROC","Adam Duvall",142
+"2025",6,23,"HAR","HAR","Taylor Walls",143
+"2025",6,24,"CK","CK","Sam Hilliard",144
+"2025",7,1,"GH","GH","Keider Montero",145
+"2025",7,2,"BRA","BRA","Joe Ross",146
+"2025",7,3,"HV","HV","Jose Leclerc",147
+"2025",7,4,"ALA","ALA","Tyler Ferguson",148
+"2025",7,5,"NB","NB","Valente Bellozo",149
+"2025",7,6,"STE","STE","Andrew Kittredge",150
+"2025",7,7,"TB","TB","Will Benson",151
+"2025",7,8,"PR","PR","Anthony Banda",152
+"2025",7,9,"CAM","CAM","Hunter Strickland",153
+"2025",7,10,"WHI","WHI","Gustavo Campero",154
+"2025",7,11,"RAM","RAM","Jesus Tinoco",155
+"2025",7,12,"HAL","HAL","Tyler Black",156
+"2025",7,13,"DAY","DAY","Dairon Blanco",157
+"2025",7,14,"DV","DV","Reed Garrett",158
+"2025",7,15,"RAC","RAC","Hayden Wesneski",159
+"2025",7,16,"HOM","HOM","Hogan Harris",160
+"2025",7,17,"GRF","GRF","Luke Little",161
+"2025",7,18,"CC","CC","Tony Santillan",162
+"2025",7,19,"VAN","VAN","Garrett Whitlock",163
+"2025",7,20,"SV","SV","Addison Barger",164
+"2025",7,21,"GNB","GRF","Will Warren",165
+"2025",7,22,"ROC","ROC","Jason Heyward",166
+"2025",7,23,"HAR","HAR","Victor Vodnik",167
+"2025",7,24,"CK","GRF","Brooks Baldwin",168
+"2025",8,1,"GH","GH","Kris Bryant",169
+"2025",8,2,"BRA","STE","Blake Walston",170
+"2025",8,3,"HV","HV","Kyle Freeland",171
+"2025",8,4,"ALA","ALA","Justyn-Henry Malloy",172
+"2025",8,5,"NB","NB","Xzavion Curry",173
+"2025",8,6,"STE","STE","Stuart Fairchild",174
+"2025",8,7,"TB","ROC","Abraham Toro",175
+"2025",8,8,"PR","PR","Austin Voth",176
+"2025",8,9,"CAM","CAM","Dominic Smith",177
+"2025",8,10,"WHI","WHI","Javier Sanoja",178
+"2025",8,11,"RAM","RAM","Chayce McDermott",179
+"2025",8,12,"HAL","HAL","Zach Dezenzo",180
+"2025",8,13,"DAY","DAY","Mark Leiter",181
+"2025",8,14,"DV","DV","Jake Cave",182
+"2025",8,15,"RAC","RAC","Jerar Encarnacion",183
+"2025",8,16,"HOM","HOM","Trent Grisham",184
+"2025",8,17,"GRF","GRF","Nate Pearson",185
+"2025",8,18,"CC","CC","Andres Chaparro",186
+"2025",8,19,"VAN","VAN","Jordan Romano",187
+"2025",8,20,"SV","SV","Jake Cousins",188
+"2025",8,21,"GNB","GNB","Tim Hill",189
+"2025",8,22,"ROC","TB","Nick Gordon",190
+"2025",8,23,"HAR","HAR","Randy Rodriguez",191
+"2025",8,24,"CK","PR","Nick Ahmed",192
+"2025",9,1,"GH","GH","Dane Dunning",193
+"2025",9,2,"BRA","STE","Dillon Dingler",194
+"2025",9,3,"HV","HV","Nick Sandlin",195
+"2025",9,4,"ALA","ALA","T.J. McFarland",196
+"2025",9,5,"NB","NB","Prelander Berroa",197
+"2025",9,6,"STE","STE","Edgardo Henriquez",198
+"2025",9,7,"TB","TB","Carson Spiers",199
+"2025",9,8,"PR","PR","Michael zzStefanic",200
+"2025",9,9,"CAM","CAM","Manuel Rodriguez",201
+"2025",9,10,"WHI","WHI","Collin Snider",202
+"2025",9,11,"RAM","RAM","Tyler Locklear",203
+"2025",9,12,"HAL","HAL","Craig Kimbrel",204
+"2025",9,13,"DAY","DAY","Brennan Bernardino",205
+"2025",9,14,"DV","DV","Alek Thomas",206
+"2025",9,15,"RAC","RAC","Davis Martin",207
+"2025",9,16,"HOM","HOM","Anthony Bender",208
+"2025",9,17,"GRF","GRF","Louie Varland",209
+"2025",9,18,"CC","CC","Sean Burke",210
+"2025",9,19,"VAN","VAN","Jordan Beck",211
+"2025",9,20,"SV","SV","J.T. Chargois",212
+"2025",9,21,"GNB","GNB","Kyle Nicolas",213
+"2025",9,22,"ROC","ROC","Nathan Lukes",214
+"2025",9,23,"HAR","HAR","Blaze Alexander",215
+"2025",9,24,"CK","CK","Darell Hernaiz",216
+"2025",10,1,"GH","GH","Carson Fulmer",217
+"2025",10,2,"BRA","BRA","Scott Barlow",218
+"2025",10,3,"HV","HV","Greg Weissert",219
+"2025",10,4,"ALA","HAR","Brandon zzDrury",220
+"2025",10,5,"NB","NB","Richard Fitts",221
+"2025",10,6,"STE","STE","Jonatan Clase",222
+"2025",10,7,"TB","TB","Jonathan Loaisiga",223
+"2025",10,8,"PR","PR","Bryan King",224
+"2025",10,9,"CAM","CAM","Austin Slater",225
+"2025",10,10,"WHI","WHI","Rece Hinds",226
+"2025",10,11,"RAM","RAM","Nick zzNastrini",227
+"2025",10,12,"HAL","HAL","Garrett Hampson",228
+"2025",10,13,"DAY","DAY","Weston Wilson",229
+"2025",10,14,"DV","DV","Tyler Mahle",230
+"2025",10,15,"RAC","RAC","Robert Gasser",231
+"2025",10,16,"HOM","HOM","Ryan Burr",232
+"2025",10,17,"GRF","GNB","Adam Frazier",233
+"2025",10,18,"CC","CC","John Means",234
+"2025",10,19,"VAN","VAN","Ian Hamilton",235
+"2025",10,20,"SV","SV","Kyle Leahy",236
+"2025",10,21,"GNB","GNB","Michel Otanez",237
+"2025",10,22,"ROC","TB","Jalen Beeks",238
+"2025",10,23,"HAR","HAR","Angel Martinez",239
+"2025",10,24,"CK","CK","Eric Haase",240
+"2025",11,1,"GH","GH","Joey Wentz",241
+"2025",11,2,"BRA","BRA","Luis Torrens",242
+"2025",11,3,"HV","HV","Enyel De Los Santos",243
+"2025",11,4,"ALA","ALA","Sam Long",244
+"2025",11,5,"NB","NB","Sixto zzSanchez",245
+"2025",11,6,"STE","STE","Aaron Schunk",246
+"2025",11,7,"TB","TB","Mitch Haniger",247
+"2025",11,8,"PR","PR","Brent zzHoneywell",248
+"2025",11,9,"CAM","CAM","Kyle McCann",249
+"2025",11,10,"WHI","WHI","Brenan Hanifee",250
+"2025",11,11,"RAM","RAM","Andrew zzWalters",251
+"2025",11,12,"HAL","HAL","Abner Uribe",252
+"2025",11,13,"DAY","DAY","Garrett Stubbs",253
+"2025",11,14,"DV","DV","Reese McGuire",254
+"2025",11,15,"RAC","RAC","Billy Cook",255
+"2025",11,16,"HOM","HOM","Danny zzYoung",256
+"2025",11,17,"GRF","GNB","J.T. Ginn",257
+"2025",11,18,"CC","CC","Blake zzSabol",258
+"2025",11,19,"VAN","VAN","Ryan Bliss",259
+"2025",11,20,"SV","SV","Josh Staumont",260
+"2025",11,21,"GNB","GNB","Dane Myers",261
+"2025",11,22,"ROC","ROC","Fraser Ellard",262
+"2025",11,23,"HAR","HAR","Kyle zzMuller",263
+"2025",11,24,"CK","CK","Sean Guenther",264
+"2025",12,1,"GH","GH","Jesse Chavez",265
+"2025",12,2,"BRA","BRA","Javier Baez",266
+"2025",12,3,"HV","HV","Anthony Molina",267
+"2025",12,4,"ALA","HAR","Luis Guillorme",268
+"2025",12,5,"NB","NB","Roddery Munoz",269
+"2025",12,6,"STE","STE","Ty Madden",270
+"2025",12,7,"TB","ROC","Eduard Bazardo",271
+"2025",12,8,"PR","PR","Hunter Stratton",272
+"2025",12,9,"CAM","CAM","Zack Kelly",273
+"2025",12,10,"WHI","WHI","Justin Foscue",274
+"2025",12,11,"RAM","RAM","Seth Johnson",275
+"2025",12,12,"HAL","HAL","Luke Maile",276
+"2025",12,13,"DAY","DAY","Brendon Little",277
+"2025",12,14,"DV","DV","Cam Booser",278
+"2025",12,15,"RAC","RAC","Hunter Bigge",279
+"2025",12,16,"HOM","GRF","Daysbel Hernandez",280
+"2025",12,17,"GRF","CK","Tristan Beck",281
+"2025",12,18,"CC","CC","Carlos Narvaez",282
+"2025",12,19,"VAN","VAN","Caleb Kilian",283
+"2025",12,20,"SV","SV","Sean Reid-Foley",284
+"2025",12,21,"GNB","GNB","Hans Crouse",285
+"2025",12,22,"ROC","ROC","Joey Gallo",286
+"2025",12,23,"HAR","HAR","Jake Bloss",287
+"2025",12,24,"CK","CK","Dylan Carlson",288
+"2025",13,1,"GH","GH","James McArthur",289
+"2025",13,2,"BRA","BRA","pass",290
+"2025",13,3,"HV","HV","Cole Winn",291
+"2025",13,4,"ALA","HAR","Keaton Winn",292
+"2025",13,5,"NB","NB","Carlos F. zzRodriguez",293
+"2025",13,6,"STE","STE","Brandon Hughes",294
+"2025",13,7,"TB","TB","Michael A. Taylor",295
+"2025",13,8,"PR","PR","German Marquez",296
+"2025",13,9,"CAM","CAM","Tim Anderson",297
+"2025",13,10,"WHI","WHI","Spencer Bivens",298
+"2025",13,11,"RAM","RAM","Troy zzTaylor",299
+"2025",13,12,"HAL","HAL","Anthony Rendon",300
+"2025",13,13,"DAY","DAY","Luis Peralta",301
+"2025",13,14,"DV","DV","Tomas Nido",302
+"2025",13,15,"RAC","RAC","Eric Wagaman",303
+"2025",13,16,"HOM","HOM","Luis Urias",304
+"2025",13,17,"GRF","CK","James Outman",305
+"2025",13,18,"CC","CC","Cody Poteet",306
+"2025",13,19,"VAN","VAN","pass",307
+"2025",13,20,"SV","SV","Ryan Zeferjahn",308
+"2025",13,21,"GNB","GNB","Matt Carpenter",309
+"2025",13,22,"ROC","ROC","Enoli Paredes",310
+"2025",13,23,"HAR","HAR","Jose zzSuarez",311
+"2025",13,24,"CK","CK","pass",312
+"2024",1,1,"GNB","GH","Jordan Walker",1
+"2024",1,2,"TB","TB","Anthony Volpe",2
+"2024",1,3,"HV","HV","Evan Carter",3
+"2024",1,4,"HAR","HAR","Eury Perez",4
+"2024",1,5,"PR","PR","Junior Caminero",5
+"2024",1,6,"CC","CC","Elly De La Cruz",6
+"2024",1,7,"ALA","ALA","Grayson Rodriguez",7
+"2024",1,8,"HAL","HAL","Bobby Miller",8
+"2024",1,9,"HOM","HOM","Kodai Senga",9
+"2024",1,10,"WHI","WHI","Matt McLain",10
+"2024",1,11,"VAN","VAN","Tanner Bibee",11
+"2024",1,12,"CAM","CAM","Logan Allen",12
+"2024",1,13,"BRA","BRA","Jordan Lawlar",13
+"2024",1,14,"ROC","ROC","Edouard Julien",14
+"2024",1,15,"RAC","CK","Noelvi Marte",15
+"2024",1,16,"DAY","DAY","Bryce Miller",16
+"2024",1,17,"RM","RM","Masataka Yoshida",17
+"2024",1,18,"STE","GH","Colton Cowser",18
+"2024",1,19,"RAM","GH","Jasson Dominguez",19
+"2024",1,20,"GRF","GRF","Sal Frelick",20
+"2024",1,21,"SV","GH","Pete Crow-Armstrong",21
+"2024",1,22,"CK","ALA","Henry Davis",22
+"2024",1,23,"DEA","DEA","Gavin Williams",23
+"2024",1,24,"GH","GH","Marco Luciano",24
+"2024",2,1,"GNB","GNB","Christian Encarnacn-Stran",25
+"2024",2,2,"TB","TB","Austin Wells",26
+"2024",2,3,"HV","CK","Yennier Cano",27
+"2024",2,4,"HAR","HAR","Zack Gelof",28
+"2024",2,5,"PR","PR","Taj Bradley",29
+"2024",2,6,"CC","CC","Bryan Woo",30
+"2024",2,7,"ALA","ALA","Brandon Pfaadt",31
+"2024",2,8,"HOM","HOM","Kyle Harrison",32
+"2024",2,9,"HAL","HAL","Patrick Bailey",33
+"2024",2,10,"WHI","WHI","Reese Olson",34
+"2024",2,11,"VAN","VAN","Ryan Pepiot",35
+"2024",2,12,"CAM","CAM","J.P. France",36
+"2024",2,13,"BRA","BRA","Heston Kjerstad",37
+"2024",2,14,"ROC","ROC","Luke Raley",38
+"2024",2,15,"RM","RM","Tyler Soderstrom",39
+"2024",2,16,"RAC","RAC","Brandon Williamson",40
+"2024",2,17,"DAY","DAY","Zach Neto",41
+"2024",2,18,"STE","STE","Cristopher Sanchez",42
+"2024",2,19,"RAM","GH","Curtis Mead",43
+"2024",2,20,"GRF","GRF","Xavier Edwards",44
+"2024",2,21,"SV","SV","Johan Rojas",45
+"2024",2,22,"CK","PR","Nolan Schanuel",46
+"2024",2,23,"DEA","DEA","Jordan Westburg",47
+"2024",2,24,"GH","GH","Michael Busch",48
+"2024",3,1,"HAR","HAR","Andrew Abbott",49
+"2024",3,2,"GNB","GNB","Brent Rooker",50
+"2024",3,3,"ALA","ALA","Luis Matos",51
+"2024",3,4,"TB","TB","Ronny Mauricio",52
+"2024",3,5,"HV","HV","Jose Caballero",53
+"2024",3,6,"RM","RM","Ceddanne Rafaela",54
+"2024",3,7,"PR","PR","Emmet Sheehan",55
+"2024",3,8,"CC","CC","Griffin Canning",56
+"2024",3,9,"HOM","HOM","Masyn Winn",57
+"2024",3,10,"HAL","HAL","Davis Schneider",58
+"2024",3,11,"WHI","WHI","Jared Triolo",59
+"2024",3,12,"VAN","VAN","Mason Miller",60
+"2024",3,13,"CAM","CAM","Mickey Moniak",61
+"2024",3,14,"BRA","BRA","AJ Smith-Shawver",62
+"2024",3,15,"ROC","ROC","Jacob deGrom",63
+"2024",3,16,"RAC","RAC","Jhony Brito",64
+"2024",3,17,"DAY","DAY","Endy Rodriguez",65
+"2024",3,18,"STE","STE","Brice Turang",66
+"2024",3,19,"RAM","GH","Brayan Rocchio",67
+"2024",3,20,"GRF","GRF","Joe Boyle",68
+"2024",3,21,"SV","SV","Andrew Nardi",69
+"2024",3,22,"CK","CK","Abner Uribe",70
+"2024",3,23,"DEA","DEA","Danny Coulombe",71
+"2024",3,24,"GH","GH","Gavin Stone",72
+"2024",4,1,"HAR","HAR","Ryan Noda",73
+"2024",4,2,"GNB","GNB","Tom Cosgrove",74
+"2024",4,3,"ALA","ALA","Michael Soroka",75
+"2024",4,4,"TB","TB","Jake Rogers",76
+"2024",4,5,"HV","HV","Jake Irvin",77
+"2024",4,6,"RM","RM","Joey Ortiz",78
+"2024",4,7,"PR","PR","Jordan Wicks",79
+"2024",4,8,"CC","CC","Kevin Kelly",80
+"2024",4,9,"HOM","HOM","Orion Kerkering",81
+"2024",4,10,"HAL","HAL","Sawyer Gipson-Long",82
+"2024",4,11,"WHI","SV","Gregory Santos",83
+"2024",4,12,"VAN","VAN","Jeffrey Springs",84
+"2024",4,13,"CAM","CAM","Mike Tauchman",85
+"2024",4,14,"BRA","BRA","Connor Phillips",86
+"2024",4,15,"ROC","ROC","Joey Wiemer",87
+"2024",4,16,"RAC","RAC","James Karinchak",88
+"2024",4,17,"DAY","DAY","Lucas Sims",89
+"2024",4,18,"STE","STE","Justin Topa",90
+"2024",4,19,"RAM","RAM","Ryan O'Hearn",91
+"2024",4,20,"GRF","GNB","Chris Martin",92
+"2024",4,21,"SV","SV","Randy Vasquez",93
+"2024",4,22,"CK","CK","DJ Stewart",94
+"2024",4,23,"DEA","DEA","Ian Hamilton",95
+"2024",4,24,"GH","GH","Emerson Hancock",96
+"2024",5,1,"HAR","HAR","Dauri Moreta",97
+"2024",5,2,"GNB","GNB","Elvis Peguero",98
+"2024",5,3,"ALA","ALA","Quinn Priester",99
+"2024",5,4,"TB","TB","Javier Baez",100
+"2024",5,5,"HV","CK","Wilyer Abreu",101
+"2024",5,6,"RM","GRF","Tyler Mahle",102
+"2024",5,7,"PR","CK","Nate Pearson",103
+"2024",5,8,"CC","GH","Brenton Doyle",104
+"2024",5,9,"HOM","HOM","Andruw Monasterio",105
+"2024",5,10,"HAL","HAL","Parker Meadows",106
+"2024",5,11,"WHI","WHI","Xzavion Curry",107
+"2024",5,12,"VAN","VAN","Brock Stewart",108
+"2024",5,13,"CAM","CAM","Colin Rea",109
+"2024",5,14,"BRA","BRA","Luis Medina",110
+"2024",5,15,"ROC","ROC","Ryan Borucki",111
+"2024",5,16,"RAC","RAC","Tyler Alexander",112
+"2024",5,17,"DAY","DAY","Dairon Blanco",113
+"2024",5,18,"STE","STE","Julian Merryweather",114
+"2024",5,19,"RAM","RAM","Justin Lawrence",115
+"2024",5,20,"GRF","GRF","JoJo Romero",116
+"2024",5,21,"SV","SV","Keaton Winn",117
+"2024",5,22,"CK","CK","Dominic Fletcher",118
+"2024",5,23,"DEA","DEA","Tyrone Taylor",119
+"2024",5,24,"GH","GH","Dominic Smith",120
+"2024",6,1,"HAR","HAR","Slade Cecconi",121
+"2024",6,2,"GNB","HAR","Nick Ahmed",122
+"2024",6,3,"ALA","ALA","Tyler Freeman",123
+"2024",6,4,"TB","TB","Blake Sabol",124
+"2024",6,5,"HV","WHI","Nick Gonzales",125
+"2024",6,6,"RM","RM","Nick Fortes",126
+"2024",6,7,"PR","PR","Jonny Deluca",127
+"2024",6,8,"CC","STE","Ildemaro Vargas",128
+"2024",6,9,"HOM","RAM","Carlos Santana",129
+"2024",6,10,"HAL","HAL","Ryan Walker",130
+"2024",6,11,"WHI","WHI","Brock Burke",131
+"2024",6,12,"VAN","VAN","Hunter Goodman",132
+"2024",6,13,"CAM","CAM","Kenta Maeda",133
+"2024",6,14,"BRA","BRA","Everson Pereira",134
+"2024",6,15,"ROC","ROC","Enmanuel Valdez",135
+"2024",6,16,"RAC","RAC","Carmen Mlodzinski",136
+"2024",6,17,"DAY","DAY","Robert Suarez",137
+"2024",6,18,"STE","STE","Kirby Yates",138
+"2024",6,19,"RAM","PR","Trevor Richards",139
+"2024",6,20,"GRF","GRF","Jonathan Aranda",140
+"2024",6,21,"SV","SV","Jose Soriano",141
+"2024",6,22,"CK","CK","German Marquez",142
+"2024",6,23,"DEA","DEA","Tayler Saucedo",143
+"2024",6,24,"GH","GH","Miguel Rojas",144
+"2024",7,1,"HAR","HAR","Michael Tonkin",145
+"2024",7,2,"GNB","GRF","Scott Barlow",146
+"2024",7,3,"ALA","ALA","Bailey Falter",147
+"2024",7,4,"TB","TB","Jake Bauers",148
+"2024",7,5,"HV","HV","Patrick Corbin",149
+"2024",7,6,"RM","RM","Osleivis Basabe",150
+"2024",7,7,"PR","PR","Casey Schmitt",151
+"2024",7,8,"CC","CC","Bowden Francis",152
+"2024",7,9,"HOM","HOM","Pierce Johnson",153
+"2024",7,10,"HAL","HAL","Miguel Amaya",154
+"2024",7,11,"WHI","WHI","Josh Sborz",155
+"2024",7,12,"VAN","VAN","Keynan Middleton",156
+"2024",7,13,"CAM","CAM","Kyle Farmer",157
+"2024",7,14,"BRA","BRA","James Paxton",158
+"2024",7,15,"ROC","DEA","Carlos Perez",159
+"2024",7,16,"RAC","RAC","Jacob Young",160
+"2024",7,17,"DAY","DAY","Nick Loftin",161
+"2024",7,18,"STE","STE","Reese McGuire",162
+"2024",7,19,"RAM","RAM","Oscar Colas",163
+"2024",7,20,"GRF","GRF","Spencer Horwitz",164
+"2024",7,21,"SV","SV","George Soriano",165
+"2024",7,22,"CK","CK","Francisco Mejia",166
+"2024",7,23,"DEA","DEA","Mike Ford",167
+"2024",7,24,"GH","GH","Brian Anderson",168
+"2024",8,1,"HAR","HAR","Lawrence Butler",169
+"2024",8,2,"GNB","GNB","Mike Baumann",170
+"2024",8,3,"ALA","ALA","Ross Stripling",171
+"2024",8,4,"TB","TB","Hyun Jin zzRyu",172
+"2024",8,5,"HV","HV","Yasmani Grandal",173
+"2024",8,6,"RM","RM","Connor Seabold",174
+"2024",8,7,"PR","PR","Victor zzGonzalez",175
+"2024",8,8,"CC","CC","Pablo Reyes",176
+"2024",8,9,"HOM","HOM","Lucas Erceg",177
+"2024",8,10,"HAL","HAL","Matt Mervis",178
+"2024",8,11,"WHI","WHI","Jordan Weems",179
+"2024",8,12,"VAN","VAN","James McArthur",180
+"2024",8,13,"CAM","CAM","Corey Julks",181
+"2024",8,14,"BRA","BRA","Joan Adon",182
+"2024",8,15,"ROC","ROC","Drew Millas",183
+"2024",8,16,"RAC","RAC","Jose Butto",184
+"2024",8,17,"DAY","VAN","Luke Little",185
+"2024",8,18,"STE","STE","Alex Young",186
+"2024",8,19,"RAM","RAM","Robert Garcia",187
+"2024",8,20,"GRF","GRF","Brennan Bernardino",188
+"2024",8,21,"SV","SV","Kyle Hurt",189
+"2024",8,22,"CK","CK","Kevin Newman",190
+"2024",8,23,"DEA","DEA","Tristan Beck",191
+"2024",8,24,"GH","GH","Christian Vazquez",192
+"2024",9,1,"HAR","HAR","Austin Cox",193
+"2024",9,2,"GNB","GNB","Cade Marlowe",194
+"2024",9,3,"ALA","ALA","Dakota Hudson",195
+"2024",9,4,"TB","TB","Joey zzGallo",196
+"2024",9,5,"HV","HV","Trevor Williams",197
+"2024",9,6,"RM","RM","Alex Wood",198
+"2024",9,7,"PR","PR","Dominic Canzone",199
+"2024",9,8,"CC","GH","Anthony DeSclafani",200
+"2024",9,9,"HOM","HOM","Scott McGough",201
+"2024",9,10,"HAL","HAL","Shintaro Fujinami",202
+"2024",9,11,"WHI","WHI","Tyler Fitzgerald",203
+"2024",9,12,"VAN","VAN","Rene Pinto",204
+"2024",9,13,"CAM","CAM","Tommy Henry",205
+"2024",9,14,"BRA","BRA","Austin Barnes",206
+"2024",9,15,"ROC","ROC","Nick Anderson",207
+"2024",9,16,"RAC","RAC","Isaiah Campbell",208
+"2024",9,17,"DAY","DAY","Angel Perdomo",209
+"2024",9,18,"STE","STE","Joey Lucchesi",210
+"2024",9,19,"RAM","RAM","Jose zzUrquidy",211
+"2024",9,20,"GRF","GRF","Huascar Brazoban",212
+"2024",9,21,"SV","SV","Abraham Toro",213
+"2024",9,22,"CK","CK","Jay Jackson",214
+"2024",9,23,"DEA","DEA","Bryan Baker",215
+"2024",9,24,"GH","GH","Carlos zzCarrasco",216
+"2024",10,1,"HAR","CC","Mitch Haniger",217
+"2024",10,2,"GNB","GNB","Andrew Wantz",218
+"2024",10,3,"ALA","ALA","Peter Lambert",219
+"2024",10,4,"TB","TB","Matt Boyd",220
+"2024",10,5,"HV","WHI","Giovanny Gallegos",221
+"2024",10,6,"RM","RM","Owen White",222
+"2024",10,7,"PR","PR","Ben Joyce",223
+"2024",10,8,"CC","CC","Vince Velasquez",224
+"2024",10,9,"HOM","HOM","Brendan White",225
+"2024",10,10,"HAL","HAL","Joshua Palacios",226
+"2024",10,11,"WHI","WHI","Jose Hernandez",227
+"2024",10,12,"VAN","VAN","Chad Green",228
+"2024",10,13,"CAM","CAM","Trevor May",229
+"2024",10,14,"BRA","BRA","Aledmys Diaz",230
+"2024",10,15,"ROC","ROC","Nick Martini",231
+"2024",10,16,"RAC","RAC","Daniel Palencia",232
+"2024",10,17,"DAY","DAY","Ernie Clement",233
+"2024",10,18,"STE","STE","Sean Bouchard",234
+"2024",10,19,"RAM","RAM","Carlos Hernandez",235
+"2024",10,20,"GRF","GRF","Dylan Floro",236
+"2024",10,21,"SV","SV","Alexander Canario",237
+"2024",10,22,"CK","CK","Dany Jimenez",238
+"2024",10,23,"DEA","DEA","Nick Ramirez",239
+"2024",10,24,"GH","GH","Brandon Crawford",240
+"2024",11,1,"HAR","HAR","Josh Harrison",241
+"2024",11,2,"GNB","GNB","Chris Devenski",242
+"2024",11,3,"ALA","ALA","Jackson Rutledge",243
+"2024",11,4,"TB","TB","Julio Teheran",244
+"2024",11,5,"HV","HV","Tucupita Marcano",245
+"2024",11,6,"RM","RM","Sam Bachman",246
+"2024",11,7,"PR","PR","Kody Funderburk",247
+"2024",11,8,"CC","CC","Joey Estes",248
+"2024",11,9,"HOM","HOM","Luke Jackson",249
+"2024",11,10,"HAL","HAL","Jace Peterson",250
+"2024",11,11,"WHI","WHI","Yoendrys Gomez",251
+"2024",11,12,"VAN","VAN","Cody Bradford",252
+"2024",11,13,"CAM","CAM","Ben Lively",253
+"2024",11,14,"BRA","BRA","Jason zzDelay",254
+"2024",11,15,"ROC","ROC","Richard Lovelady",255
+"2024",11,16,"RAC","RAC","Jared Shuster",256
+"2024",11,17,"DAY","DAY","Andrew Vasquez",257
+"2024",11,18,"STE","STE","Trent Thornton",258
+"2024",11,19,"RAM","RAM","Zach Remillard",259
+"2024",11,20,"GRF","GRF","Miguel Andujar",260
+"2024",11,21,"SV","SV","John McMillon",261
+"2024",11,22,"CK","CK","Tejay Antone",262
+"2024",11,23,"DEA","DEA","Andrew zzSaalfrank",263
+"2024",11,24,"GH","RAM","Spencer Turnbull",264
+"2024",12,1,"HAR","HAR","Jacob Amaya",265
+"2024",12,2,"GNB","GNB","Jimmy Cordero",266
+"2024",12,3,"ALA","ALA","Osvaldo Bido",267
+"2024",12,4,"TB","TB","Jacob Webb",268
+"2024",12,5,"HV","HV","Ty Blach",269
+"2024",12,6,"RM","RM","Drew Rom",270
+"2024",12,7,"PR","PR","Jonathan Loaisiga",271
+"2024",12,8,"CC","CC","Michael zzBrantley",272
+"2024",12,9,"HOM","HOM","Tim Herrin",273
+"2024",12,10,"HAL","HAL","Chris zzMurphy",274
+"2024",12,11,"WHI","WHI","Dane Myers",275
+"2024",12,12,"VAN","VAN","Garrett Cleavinger",276
+"2024",12,13,"CAM","CAM","David Fry",277
+"2024",12,14,"BRA","BRA","Zack zzShort",278
+"2024",12,15,"ROC","ROC","Drew Carlton",279
+"2024",12,16,"RAC","RAC","Bryce Jarvis",280
+"2024",12,17,"DAY","DAY","Grae Kessinger",281
+"2024",12,18,"STE","STE","Matt Waldron",282
+"2024",12,19,"RAM","RAM","Nick Gordon",283
+"2024",12,20,"GRF","GRF","Wade Meckler",284
+"2024",12,21,"SV","SV","Simeon Woods Richardso",285
+"2024",12,22,"CK","CK","Jesse Winker",286
+"2024",12,23,"DEA","DEA","Kyren Paris",287
+"2024",12,24,"GH","RAM","Korey Lee",288
+"2024",13,1,"HAR","HAR","Lyon Richardson",289
+"2024",13,2,"GNB","HAR","pass",290
+"2024",13,3,"ALA","ALA","pass",291
+"2024",13,4,"TB","TB","Andre Jackson",292
+"2024",13,5,"HV","HV","Austin Hedges",293
+"2024",13,6,"RM","RM","Mason Englert",294
+"2024",13,7,"PR","RAM","Ben Joyce",295
+"2024",13,8,"CC","CC","Hunter Gaddis",296
+"2024",13,9,"HOM","HOM","Bryan Hudson",297
+"2024",13,10,"HAL","HAL","Bryan Hoeing",298
+"2024",13,11,"WHI","WHI","Christian Arroyo",299
+"2024",13,12,"VAN","DAY","Peyton Battenfield",300
+"2024",13,13,"CAM","CAM","Bobby Dalbec",301
+"2024",13,14,"BRA","BRA","Yonny Chirinos",302
+"2024",13,15,"ROC","ROC","Max Castillo",303
+"2024",13,16,"RAC","RAC","Yerry De Los Santos",304
+"2024",13,17,"DAY","DAY","Jake Alu",305
+"2024",13,18,"STE","STE","Blake Perkins",306
+"2024",13,19,"RAM","HOM","Prelander Berroa",307
+"2024",13,20,"GRF","RM","Jose Ferrer",308
+"2024",13,21,"SV","SV","Kyle Nicolas",309
+"2024",13,22,"CK","CK","Jose Barrero",310
+"2024",13,23,"DEA","DEA","Dylan Lee",311
+"2024",13,24,"GH","RAM","Heliot Ramos",312
+"2023",1,1,"DAY","DAY","Julio Y. Rodriguez",1
+"2023",1,2,"BLU","BLU","Adley Rutschman",2
+"2023",1,3,"PR","PR","Gunnar Henderson",3
+"2023",1,4,"KYZ","KYZ","Michael Harris II",4
+"2023",1,5,"VAN","VAN","Corbin Carroll",5
+"2023",1,6,"WHI","WHI","Hunter Greene",6
+"2023",1,7,"LV","LV","Bobby Witt Jr",7
+"2023",1,8,"GNB","GNB","George Kirby",8
+"2023",1,9,"STE","STE","Jeremy Pena",9
+"2023",1,10,"HAR","HAR","Riley Greene",10
+"2023",1,11,"DV","DV","Francisco Alvarez",11
+"2023",1,12,"HOM","HOM","Triston Casas",12
+"2023",1,13,"SV","SV","Steven Kwan",13
+"2023",1,14,"TB","TB","Vaughn Grissom",14
+"2023",1,15,"CAM","CAM","MJ Melendez",15
+"2023",1,16,"GRF","GRF","Vinnie Pasquantino",16
+"2023",1,17,"RAM","GNB","Nick Lodolo",17
+"2023",1,18,"ALA","ALA","C.J. Abrams",18
+"2023",1,19,"FM","FM","Jose Miranda",19
+"2023",1,20,"RM","RM","Seiya Suzuki",20
+"2023",1,21,"SAC","DAY","Brendan Donovan",21
+"2023",1,22,"CR","CR","Kyle Bradish",22
+"2023",1,23,"GH","PR","Miguel Vargas",23
+"2023",1,24,"SEA","SEA","Bryson Stott",24
+"2023",2,1,"GH","HOM","Hunter Brown",25
+"2023",2,2,"VAN","VAN","Gabriel Moreno",26
+"2023",2,3,"SAC","SAC","Jhoan Duran",27
+"2023",2,4,"BLU","BLU","MacKenzie Gore",28
+"2023",2,5,"KYZ","KYZ","Mike Clevinger",29
+"2023",2,6,"WHI","WHI","Spencer Torkelson",30
+"2023",2,7,"LV","LV","Alexis Diaz",31
+"2023",2,8,"GNB","GNB","Logan O'Hoppe",32
+"2023",2,9,"STE","STE","Christian Bethancourt",33
+"2023",2,10,"HOM","HOM","Brett Baty",34
+"2023",2,11,"HAR","HAR","Josh Jung",35
+"2023",2,12,"TB","TB","Oswald Peraza",36
+"2023",2,13,"CAM","CAM","Felix Bautista",37
+"2023",2,14,"DV","DV","Eugenio Suarez",38
+"2023",2,15,"RM","RM","Royce Lewis",39
+"2023",2,16,"SV","SV","Ezequiel Tovar",40
+"2023",2,17,"CR","CR","Christopher Morel",41
+"2023",2,18,"FM","FM","Bubba Thompson",42
+"2023",2,19,"PR","HOM","Bo Naylor",43
+"2023",2,20,"DAY","SAC","Will Brennan",44
+"2023",2,21,"GRF","GRF","Evan Phillips",45
+"2023",2,22,"RAM","GNB","Shea Langeliers",46
+"2023",2,23,"ALA","ALA","DL Hall",47
+"2023",2,24,"SEA","SEA","Paul Blackburn",48
+"2023",3,1,"SEA","SEA","Spenser Watkins",49
+"2023",3,2,"BLU","BLU","Cade Cavalli",50
+"2023",3,3,"KYZ","KYZ","Sam Hentges",51
+"2023",3,4,"DAY","DAY","John Schreiber",52
+"2023",3,5,"PR","PR","Graham Ashcraft",53
+"2023",3,6,"VAN","VAN","Brayan Bello",54
+"2023",3,7,"HOM","HOM","Nolan Gorman",55
+"2023",3,8,"STE","DV","Jason Adam",56
+"2023",3,9,"RM","RM","Oswaldo Cabrera",57
+"2023",3,10,"WHI","WHI","Tyler Freeman",58
+"2023",3,11,"LV","GRF","Cionel Perez",59
+"2023",3,12,"GNB","GNB","Alek Thomas",60
+"2023",3,13,"TB","TB","Jack Suwinski",61
+"2023",3,14,"CAM","CAM","Oscar Gonzalez",62
+"2023",3,15,"HAR","HAR","Garrett Mitchell",63
+"2023",3,16,"CR","CR","Brock Burke",64
+"2023",3,17,"SAC","SAC","Maikel Garcia",65
+"2023",3,18,"FM","FM","Nick Pivetta",66
+"2023",3,19,"GH","GH","Jimmy Herget",67
+"2023",3,20,"DV","DV","Daniel Vogelbach",68
+"2023",3,21,"SV","SV","Luis Ortiz",69
+"2023",3,22,"GRF","GRF","Matt Brash",70
+"2023",3,23,"RAM","RAM","Spencer Steer",71
+"2023",3,24,"ALA","ALA","Drey Jameson",72
+"2023",4,1,"SEA","SEA","Jacob Stallings",73
+"2023",4,2,"BLU","BLU","Max Meyer",74
+"2023",4,3,"KYZ","KYZ","Andre Pallante",75
+"2023",4,4,"DAY","DAY","Joey Meneses",76
+"2023",4,5,"PR","PR","Matthew Liberatore",77
+"2023",4,6,"VAN","VAN","Seranthony Dominguez",78
+"2023",4,7,"HOM","HOM","Ryan Pepiot",79
+"2023",4,8,"STE","STE","Adrian Sampson",80
+"2023",4,9,"RM","RM","Rich Hill",81
+"2023",4,10,"WHI","SV","Jonathan Aranda",82
+"2023",4,11,"LV","LV","John Brebbia",83
+"2023",4,12,"GNB","GNB","Nick Martinez",84
+"2023",4,13,"TB","TB","Ken Waldichuk",85
+"2023",4,14,"CAM","CAM","Konnor Pilkington",86
+"2023",4,15,"HAR","HAR","Chase Silseth",87
+"2023",4,16,"CR","CR","JJ Bleday",88
+"2023",4,17,"SAC","SAC","Juan Yepez",89
+"2023",4,18,"FM","FM","Victor Caratini",90
+"2023",4,19,"GH","GH","David Robertson",91
+"2023",4,20,"DV","DV","Penn Murfee",92
+"2023",4,21,"SV","SV","Ji Hwan Bae",93
+"2023",4,22,"GRF","GRF","Jalen Beeks",94
+"2023",4,23,"RAM","RAM","Esteury Ruiz",95
+"2023",4,24,"ALA","ALA","Nick Allen",96
+"2023",5,1,"SEA","SEA","Mauricio Dubon",97
+"2023",5,2,"BLU","BLU","Drew Waters",98
+"2023",5,3,"KYZ","KYZ","Jordan Hicks",99
+"2023",5,4,"DAY","SV","Ezequiel Duran",100
+"2023",5,5,"PR","PR","Ryne Nelson",101
+"2023",5,6,"VAN","VAN","Ron Marinaccio",102
+"2023",5,7,"HOM","HOM","Alec Burleson",103
+"2023",5,8,"STE","STE","Dylan Lee",104
+"2023",5,9,"RM","RM","Zach Thompson",105
+"2023",5,10,"WHI","WHI","Garrett Cleavinger",106
+"2023",5,11,"LV","LV","Erasmo Ramirez",107
+"2023",5,12,"GNB","GNB","Kerry Carpenter",108
+"2023",5,13,"TB","TB","Jovani Moran",109
+"2023",5,14,"CAM","CAM","Griffin Jax",110
+"2023",5,15,"HAR","HAR","JP Sears",111
+"2023",5,16,"CR","CR","P.J. Higgins",112
+"2023",5,17,"SAC","SAC","Cody Morris",113
+"2023",5,18,"FM","DV","Austin Wynns",114
+"2023",5,19,"GH","ALA","Nick Pratto",115
+"2023",5,20,"DV","DV","Bryan Baker",116
+"2023",5,21,"SV","SV","Ivan Herrera",117
+"2023",5,22,"GRF","GRF","Robert Suarez",118
+"2023",5,23,"RAM","RAM","Kyle Stowers",119
+"2023",5,24,"ALA","KYZ","Beau Brieske",120
+"2023",6,1,"SEA","SEA","Maikel Franco",121
+"2023",6,2,"BLU","BLU","Jose Leclerc",122
+"2023",6,3,"KYZ","KYZ","Seth Martinez",123
+"2023",6,4,"DAY","DAY","Nate Eaton",124
+"2023",6,5,"PR","PR","James Outman",125
+"2023",6,6,"VAN","VAN","Caleb Ferguson",126
+"2023",6,7,"HOM","HOM","Enyel De Los Santos",127
+"2023",6,8,"STE","STE","Johan Camargo",128
+"2023",6,9,"RM","RM","Justin Dunn",129
+"2023",6,10,"WHI","WHI","Yainer Diaz",130
+"2023",6,11,"LV","LV","Kyle Nelson",131
+"2023",6,12,"GNB","GNB","Domingo German",132
+"2023",6,13,"TB","TB","Elehuris Montero",133
+"2023",6,14,"CAM","CAM","Scott Effross",134
+"2023",6,15,"HAR","HAR","Hayden Wesneski",135
+"2023",6,16,"CR","CR","Bryce Elder",136
+"2023",6,17,"SAC","SAC","Austin Voth",137
+"2023",6,18,"FM","FM","Luis Gonzalez",138
+"2023",6,19,"GH","GH","Heliot Ramos",139
+"2023",6,20,"DV","DV","David Phelps",140
+"2023",6,21,"SV","SV","Zack Thompson",141
+"2023",6,22,"GRF","GRF","Caleb Kilian",142
+"2023",6,23,"RAM","RAM","Michael Massey",143
+"2023",6,24,"ALA","ALA","Josh Winder",144
+"2023",7,1,"SEA","SEA","Darin Ruf",145
+"2023",7,2,"BLU","BLU","Trayce Thompson",146
+"2023",7,3,"KYZ","KYZ","David Villar",147
+"2023",7,4,"DAY","DAY","Zach Jackson",148
+"2023",7,5,"PR","PR","Steven Wilson",149
+"2023",7,6,"VAN","VAN","Nick Maton",150
+"2023",7,7,"HOM","HOM","Tanner Scott",151
+"2023",7,8,"STE","STE","Brandon Hughes",152
+"2023",7,9,"RM","RM","Nolan Jones",153
+"2023",7,10,"WHI","WHI","Andrew Bellatti",154
+"2023",7,11,"LV","LV","Jose Iglesias",155
+"2023",7,12,"GNB","GNB","Sean Bouchard",156
+"2023",7,13,"TB","TB","Jakob Junis",157
+"2023",7,14,"CAM","CAM","Yency Almonte",158
+"2023",7,15,"HAR","HAR","Carlos Santana",159
+"2023",7,16,"CR","CR","Cal Mitchell",160
+"2023",7,17,"SAC","SAC","Josh Smith",161
+"2023",7,18,"FM","DV","Carl Edwards",162
+"2023",7,19,"GH","GH","Hunter Harvey",163
+"2023",7,20,"DV","DV","Sam Haggerty",164
+"2023",7,21,"SV","SV","Mason Thompson",165
+"2023",7,22,"GRF","GRF","Dennis Santana",166
+"2023",7,23,"RAM","RAM","Rob Refsnyder",167
+"2023",7,24,"ALA","ALA","Brian Serven",168
+"2023",8,1,"SEA","SEA","Kole Calhoun",169
+"2023",8,2,"BLU","BLU","Darick Hall",170
+"2023",8,3,"KYZ","KYZ","Ronny Henriquez",171
+"2023",8,4,"DAY","DAY","Sam Moll",172
+"2023",8,5,"PR","PR","Ildemaro Vargas",173
+"2023",8,6,"VAN","VAN","John Means",174
+"2023",8,7,"HOM","HOM","Jason Foley",175
+"2023",8,8,"STE","STE","Chase De Jong",176
+"2023",8,9,"RM","RM","Jordan Groshans",177
+"2023",8,10,"WHI","RAM","Albert Pujols",178
+"2023",8,11,"LV","LV","Joey Wentz",179
+"2023",8,12,"GNB","RAM","Emmanuel Rivera",180
+"2023",8,13,"TB","TB","Aroldis Chapman",181
+"2023",8,14,"CAM","CAM","Jordan Diaz",182
+"2023",8,15,"HAR","HAR","Davis Martin",183
+"2023",8,16,"CR","CR","Andrew Wantz",184
+"2023",8,17,"SAC","SAC","Carlos Perez",185
+"2023",8,18,"FM","FM","Ryan Feltner",186
+"2023",8,19,"GH","GH","Victor Reyes",187
+"2023",8,20,"DV","DV","Mark Vientos",188
+"2023",8,21,"SV","SV","Connor Wong",189
+"2023",8,22,"GRF","GRF","Simeon Woods Richardso",190
+"2023",8,23,"RAM","RAM","Pavin Smith",191
+"2023",8,24,"ALA","ALA","Aaron Bummer",192
+"2023",9,1,"SEA","SEA","Luke Maile",193
+"2023",9,2,"BLU","BLU","Korey Lee",194
+"2023",9,3,"KYZ","KYZ","Connor Overton",195
+"2023",9,4,"DAY","DAY","Stuart Fairchild",196
+"2023",9,5,"PR","PR","Edwin zzRios",197
+"2023",9,6,"VAN","VAN","Lenyn Sosa",198
+"2023",9,7,"HOM","HOM","Nelson Cruz",199
+"2023",9,8,"STE","STE","Alan Trejo",200
+"2023",9,9,"RM","RM","Estevan Florial",201
+"2023",9,10,"WHI","VAN","Gabriel Arias",202
+"2023",9,11,"LV","DV","Yonny Chirinos",203
+"2023",9,12,"GNB","RAM","Mark Leiter",204
+"2023",9,13,"TB","TB","Tanner Banks",205
+"2023",9,14,"CAM","CAM","Mike Siani",206
+"2023",9,15,"HAR","HAR","Nick Nelson",207
+"2023",9,16,"CR","CR","Albert Abreu",208
+"2023",9,17,"SAC","SAC","Bryse Wilson",209
+"2023",9,18,"FM","FM","Genesis Cabrera",210
+"2023",9,19,"GH","GH","Matt Bush",211
+"2023",9,20,"DV","DV","Eguy Rosario",212
+"2023",9,21,"SV","SV","Yerry De Los Santos",213
+"2023",9,22,"GRF","GRF","Kevin Ginkel",214
+"2023",9,23,"RAM","RAM","Alex Faedo",215
+"2023",9,24,"ALA","ALA","Josh Winckowski",216
+"2023",10,1,"SEA","SEA","Sheldon Neuse",217
+"2023",10,2,"BLU","BLU","Jose Azocar",218
+"2023",10,3,"KYZ","KYZ","Will Vest",219
+"2023",10,4,"DAY","DAY","Peter Strzelecki",220
+"2023",10,5,"PR","PR","Trevor Gott",221
+"2023",10,6,"VAN","WHI","Matt Wallner",222
+"2023",10,7,"HOM","HOM","Brett Martin",223
+"2023",10,8,"STE","STE","Garrett Stubbs",224
+"2023",10,9,"RM","RM","Paul DeJong",225
+"2023",10,10,"WHI","WHI","Jeremiah Estrada",226
+"2023",10,11,"LV","LV","Javier Assad",227
+"2023",10,12,"GNB","GNB","Colin Poche",228
+"2023",10,13,"TB","TB","Hoby Milner",229
+"2023",10,14,"CAM","CAM","Angel Zerpa",230
+"2023",10,15,"HAR","HAR","Tyler Alexander",231
+"2023",10,16,"CR","CR","Austin Barnes",232
+"2023",10,17,"SAC","SAC","Diego Castillo",233
+"2023",10,18,"FM","FM","Jake Bird",234
+"2023",10,19,"GH","GH","Michael Toglia",235
+"2023",10,20,"DV","DV","pass",236
+"2023",10,21,"SV","SV","Dany Jimenez",237
+"2023",10,22,"GRF","GRF","Otto Lopez",238
+"2023",10,23,"RAM","RAM","Jose Herrera",239
+"2023",10,24,"ALA","ALA","Luke Weaver",240
+"2023",11,1,"SEA","SEA","Matt Reynolds",241
+"2023",11,2,"BLU","BLU","Liover Peguero",242
+"2023",11,3,"KYZ","KYZ","Mike Brosseau",243
+"2023",11,4,"DAY","DAY","Alex Call",244
+"2023",11,5,"PR","PR","Miguel Andujar",245
+"2023",11,6,"VAN","VAN","Tommy Kahnle",246
+"2023",11,7,"HOM","HOM","Kirby Snead",247
+"2023",11,8,"STE","STE","Cole Ragans",248
+"2023",11,9,"RM","RM","Drew Hutchison",249
+"2023",11,10,"WHI","WHI","Stone Garrett",250
+"2023",11,11,"LV","LV","Jackson Stephens",251
+"2023",11,12,"GNB","GNB","Garrett Hill",252
+"2023",11,13,"TB","TB","Manny Banuelos",253
+"2023",11,14,"CAM","CAM","Francisco Morales",254
+"2023",11,15,"HAR","HAR","Ryan zzKreidler",255
+"2023",11,16,"CR","CR","Livan Soto",256
+"2023",11,17,"SAC","SAC","Terrin Vavra",257
+"2023",11,18,"FM","FM","Conner Capel",258
+"2023",11,19,"GH","GH","Jake Marisnick",259
+"2023",11,20,"DV","DV","pass",260
+"2023",11,21,"SV","SV","Matt Wisler",261
+"2023",11,22,"GRF","GRF","Louie Varland",262
+"2023",11,23,"RAM","RAM","Jerar Encarnacion",263
+"2023",11,24,"ALA","ALA","Nelson Velazquez",264
+"2023",12,1,"SEA","SEA","Cooper Hummel",265
+"2023",12,2,"BLU","BLU","Joan Adon",266
+"2023",12,3,"KYZ","KYZ","Romy Gonzalez",267
+"2023",12,4,"DAY","DAY","Buck Farmer",268
+"2023",12,5,"PR","PR","Matt Foster",269
+"2023",12,6,"VAN","VAN","Cooper Criswell",270
+"2023",12,7,"HOM","HOM","Joel Kuhnel",271
+"2023",12,8,"STE","STE","Jimmy Lambert",272
+"2023",12,9,"RM","RM","Rony Garcia",273
+"2023",12,10,"WHI","WHI","Jose Cuas",274
+"2023",12,11,"LV","LV","John King",275
+"2023",12,12,"GNB","GNB","Lou Trivino",276
+"2023",12,13,"TB","TB","Paolo Espino",277
+"2023",12,14,"CAM","CAM","Bryan Lavastida",278
+"2023",12,15,"HAR","HAR","Jonah Bride",279
+"2023",12,16,"CR","CR","Devin Smeltzer",280
+"2023",12,17,"SAC","SAC","Richie Palacios",281
+"2023",12,18,"FM","FM","Joey Krehbiel",282
+"2023",12,19,"GH","GH","Wily Peralta",283
+"2023",12,20,"DV","DV","pass",284
+"2023",12,21,"SV","SV","pass",285
+"2023",12,22,"GRF","GRF","Michael Stefanic",286
+"2023",12,23,"RAM","RAM","Ethan Small",287
+"2023",12,24,"ALA","ALA","Cole Sands",288
+"2023",13,1,"SEA","SEA","Bryan Shaw",289
+"2023",13,2,"BLU","BLU","Miguel Sano",290
+"2023",13,3,"KYZ","KYZ","Tom Murphy",291
+"2023",13,4,"DAY","DAY","Sergio Alcantara",292
+"2023",13,5,"PR","PR","Zack Littell",293
+"2023",13,6,"VAN","VAN","Justin Bruihl",294
+"2023",13,7,"HOM","HOM","pass",295
+"2023",13,8,"STE","STE","Mark Mathias",296
+"2023",13,9,"RM","RM","Andrew Velazquez",297
+"2023",13,10,"WHI","WHI","Cole Waites",298
+"2023",13,11,"LV","LV","Austin zzPruitt",299
+"2023",13,12,"GNB","GNB","Michael Rucker",300
+"2023",13,13,"TB","TB","Colin Holderman",301
+"2023",13,14,"CAM","CAM","Israel Pineda",302
+"2023",13,15,"HAR","HAR","pass",303
+"2023",13,16,"CR","CR","Drew Smith",304
+"2023",13,17,"SAC","SAC","Xzavion Curry",305
+"2023",13,18,"FM","FM","Dominic Leone",306
+"2023",13,19,"GH","GH","Mark Appel",307
+"2023",13,20,"DV","DV","pass",308
+"2023",13,21,"SV","SV","pass",309
+"2023",13,22,"GRF","LV","Ryan McKenna",310
+"2023",13,23,"RAM","RAM","David Hensley",311
+"2023",13,24,"ALA","ALA","Kolby Allard",312
+"2022",1,1,"HAR","HAR","Wander Franco",1
+"2022",1,2,"KYZ","KYZ","Logan Gilbert",2
+"2022",1,3,"FM","FM","Jonathan India",3
+"2022",1,4,"CAN","CAN","Shane Baz",4
+"2022",1,5,"HOM","HOM","Andrew Vaughn",5
+"2022",1,6,"AUG","AUG","Jarred Kelenic",6
+"2022",1,7,"DV","DV","Alek Manoah",7
+"2022",1,8,"PR","RAM","Oneil Cruz",8
+"2022",1,9,"LV","LV","Akil Baddoo",9
+"2022",1,10,"TB","TB","Josiah Gray",10
+"2022",1,11,"SV","SV","Ranger Suarez",11
+"2022",1,12,"VAN","VAN","Brandon Marsh",12
+"2022",1,13,"GRA","GRA","Emmanuel Clase",13
+"2022",1,14,"PUR","PUR","Edward Cabrera",14
+"2022",1,15,"CAM","CAM","Aaron Ashby",15
+"2022",1,16,"RM","RM","Vidal Brujan",16
+"2022",1,17,"SAC","SAC","Josh Lowe",17
+"2022",1,18,"DAY","DAY","Jarren Duran",18
+"2022",1,19,"WHI","WHI","Matt Manning",19
+"2022",1,20,"RAM","PUR","Roansy Contreras",20
+"2022",1,21,"GH","GH","Mitch Haniger",21
+"2022",1,22,"ALA","HAR","Eduardo Rodriguez",22
+"2022",1,23,"STE","STE","Chris Flexen",23
+"2022",1,24,"HAR","HAR","Taylor Walls",24
+"2022",2,1,"HOM","HOM","Reid Detmers",25
+"2022",2,2,"CAN","CAN","Garrett Whitlock",26
+"2022",2,3,"KYZ","KYZ","Avisail Garcia",27
+"2022",2,4,"SEA","SEA","Drew Smyly",28
+"2022",2,5,"FM","FM","Cole Irvin",29
+"2022",2,6,"PR","DAY","Tylor Megill",30
+"2022",2,7,"TB","TB","Trey Mancini",31
+"2022",2,8,"LV","LV","Eric Haase",32
+"2022",2,9,"SV","SV","Jose Suarez",33
+"2022",2,10,"VAN","VAN","Trevor Larnach",34
+"2022",2,11,"DV","DV","Jameson Taillon",35
+"2022",2,12,"AUG","AUG","Bailey Ober",36
+"2022",2,13,"GRA","GRA","Geraldo Perdomo",37
+"2022",2,14,"RM","RM","Adolis Garcia",38
+"2022",2,15,"PUR","RAM","Andrew Chafin",39
+"2022",2,16,"CAM","CAM","Patrick Wisdom",40
+"2022",2,17,"SAC","SAC","Joe Ryan",41
+"2022",2,18,"DAY","DAY","Austin Hedges",42
+"2022",2,19,"WHI","WHI","Cal Raleigh",43
+"2022",2,20,"STE","STE","Edmundo Sosa",44
+"2022",2,21,"RAM","RAM","Rafael Ortega",45
+"2022",2,22,"ALA","ALA","Yermin Mercedes",46
+"2022",2,23,"HAR","SEA","Vladimir Gutierrez",47
+"2022",2,24,"GH","GH","Luis Gil",48
+"2022",3,1,"RM","RM","LaMonte Wade",49
+"2022",3,2,"HOM","HOM","Dom Nunez",50
+"2022",3,3,"CAN","CAN","Chas McCormick",51
+"2022",3,4,"HAR","HAR","Jake Meyers",52
+"2022",3,5,"FM","FM","Phil Bickford",53
+"2022",3,6,"AUG","AUG","Lars Nootbaar",54
+"2022",3,7,"KYZ","KYZ","Jose Barrero",55
+"2022",3,8,"DV","DV","David Bednar",56
+"2022",3,9,"LV","LV","Drew Steckenrider",57
+"2022",3,10,"PR","PR","Daniel Lynch",58
+"2022",3,11,"TB","TB","Domingo German",59
+"2022",3,12,"SV","SV","Lane Thomas",60
+"2022",3,13,"VAN","VAN","Camilo Doval",61
+"2022",3,14,"GRA","GRA","Nestor Cortes",62
+"2022",3,15,"CAM","CAM","Tim Mayza",63
+"2022",3,16,"PUR","PUR","Spencer Strider",64
+"2022",3,17,"SEA","SEA","Dominic Smith",65
+"2022",3,18,"SAC","SAC","James Kaprielian",66
+"2022",3,19,"STE","STE","Zach Thompson",67
+"2022",3,20,"DAY","DAY","Frank Schwindel",68
+"2022",3,21,"WHI","WHI","Eli Morgan",69
+"2022",3,22,"ALA","ALA","Collin McHugh",70
+"2022",3,23,"RAM","RAM","Garrett Cooper",71
+"2022",3,24,"GH","GH","A.J. Puk",72
+"2022",4,1,"RM","RM","Kevin Newman",73
+"2022",4,2,"HOM","CAM","Bobby Bradley",74
+"2022",4,3,"CAN","CAN","Joe Ross",75
+"2022",4,4,"HAR","ALA","Andy Ibanez",76
+"2022",4,5,"FM","FM","Kolby Allard",77
+"2022",4,6,"AUG","AUG","Tyler Wells",78
+"2022",4,7,"KYZ","KYZ","Kyle Muller",79
+"2022",4,8,"DV","DV","Jose Alvarez",80
+"2022",4,9,"LV","LV","Anthony Bender",81
+"2022",4,10,"PR","PR","Carlos Martinez",82
+"2022",4,11,"TB","TB","Odubel Herrera",83
+"2022",4,12,"SV","SV","Ha-Seong Kim",84
+"2022",4,13,"VAN","VAN","Dakota Hudson",85
+"2022",4,14,"GRA","GRA","Sammy Long",86
+"2022",4,15,"CAM","CAM","Jake Rogers",87
+"2022",4,16,"PUR","RAM","Dominic Leone",88
+"2022",4,17,"SEA","SEA","Jake Bauers",89
+"2022",4,18,"SAC","SAC","Kyle Seager",90
+"2022",4,19,"STE","STE","Bryan De La Cruz",91
+"2022",4,20,"DAY","CAN","Matt Duffy",92
+"2022",4,21,"WHI","VAN","Paul Sewald",93
+"2022",4,22,"ALA","ALA","Charlie Culberson",94
+"2022",4,23,"RAM","RAM","Ryan Zimmerman",95
+"2022",4,24,"GH","GH","Nick Gordon",96
+"2022",5,1,"RM","DV","Connor Joe",97
+"2022",5,2,"HOM","HOM","Steven Duggar",98
+"2022",5,3,"CAN","CAN","Kyle Funkhouser",99
+"2022",5,4,"HAR","HAR","Matt Thaiss",100
+"2022",5,5,"FM","FM","Zack Littell",101
+"2022",5,6,"AUG","RAM","John King",102
+"2022",5,7,"KYZ","KYZ","Riley Adams",103
+"2022",5,8,"DV","DV","Lucas Luetge",104
+"2022",5,9,"LV","LV","Brent Suter",105
+"2022",5,10,"PR","DAY","Yonny Hernandez",106
+"2022",5,11,"TB","TB","Clay Holmes",107
+"2022",5,12,"SV","SV","Tony Santillan",108
+"2022",5,13,"VAN","VAN","Kyle Isbel",109
+"2022",5,14,"GRA","GRA","J.T. Chargois",110
+"2022",5,15,"CAM","CAM","Joe Barlow",111
+"2022",5,16,"PUR","PUR","Jackson Kowar",112
+"2022",5,17,"SEA","SEA","Josh Fleming",113
+"2022",5,18,"SAC","SAC","Wil Crowe",114
+"2022",5,19,"STE","STE","Matt Beaty",115
+"2022",5,20,"DAY","DAY","Kyle Higashioka",116
+"2022",5,21,"WHI","WHI","Nabil Crismatt",117
+"2022",5,22,"ALA","ALA","Deolis Guerra",118
+"2022",5,23,"RAM","RAM","Ben Gamel",119
+"2022",5,24,"GH","GH","Andres Munoz",120
+"2022",6,1,"RM","RM","Jackie Bradley",121
+"2022",6,2,"HOM","HOM","Oscar Mercado",122
+"2022",6,3,"CAN","CAN","Tom Murphy",123
+"2022",6,4,"HAR","HAR","Reiver Sanmartin",124
+"2022",6,5,"FM","FM","Jed Lowrie",125
+"2022",6,6,"AUG","HAR","Jose Ruiz",126
+"2022",6,7,"KYZ","KYZ","Gavin Sheets",127
+"2022",6,8,"DV","DV","Jimmy Nelson",128
+"2022",6,9,"LV","LV","Jake Cousins",129
+"2022",6,10,"PR","PR","Mike Foltynewicz",130
+"2022",6,11,"TB","TB","Jesse Chavez",131
+"2022",6,12,"SV","SV","Nick Sandlin",132
+"2022",6,13,"VAN","VAN","Rowan Wick",133
+"2022",6,14,"GRA","GRA","Matt Vierling",134
+"2022",6,15,"CAM","CAM","Sergio Alcantara",135
+"2022",6,16,"PUR","PUR","Jake Brentz",136
+"2022",6,17,"SEA","SEA","Pat Valaika",137
+"2022",6,18,"SAC","SAC","J.P. Feyereisen",138
+"2022",6,19,"STE","STE","Ryan Burr",139
+"2022",6,20,"DAY","DAY","Robert Stephenson",140
+"2022",6,21,"WHI","GRA","Josh Taylor",141
+"2022",6,22,"ALA","ALA","Hunter Strickland",142
+"2022",6,23,"RAM","RAM","Dylan Coleman",143
+"2022",6,24,"GH","GH","Daz Cameron",144
+"2022",7,1,"RM","GRA","Ryan Vilade",145
+"2022",7,2,"HOM","HOM","Jeffrey Springs",146
+"2022",7,3,"CAN","CAN","Griffin Jax",147
+"2022",7,4,"HAR","HOM","Alcides Escobar",148
+"2022",7,5,"FM","FM","Bryan Shaw",149
+"2022",7,6,"AUG","AUG","A.J. Alexy",150
+"2022",7,7,"KYZ","KYZ","Heath Hembree",151
+"2022",7,8,"DV","DV","Wilmer Difo",152
+"2022",7,9,"LV","PUR","Justin Steele",153
+"2022",7,10,"PR","PR","Jeurys Familia",154
+"2022",7,11,"TB","TB","Max Schrock",155
+"2022",7,12,"SV","SV","Cole Tucker",156
+"2022",7,13,"VAN","VAN","Tucupita Marcano",157
+"2022",7,14,"GRA","GRA","Sam Coonrod",158
+"2022",7,15,"CAM","CAM","Louis Head",159
+"2022",7,16,"PUR","PUR","Steve Cishek",160
+"2022",7,17,"SEA","SEA","Harold Ramirez",161
+"2022",7,18,"SAC","SAC","Wily Peralta",162
+"2022",7,19,"STE","STE","Tyler Gilbert",163
+"2022",7,20,"DAY","DAY","Hirokazu Sawamura",164
+"2022",7,21,"WHI","WHI","Nick Fortes",165
+"2022",7,22,"ALA","ALA","Austin Allen",166
+"2022",7,23,"RAM","RAM","Jorge Mateo",167
+"2022",7,24,"GH","GH","Aaron zzSanchez",168
+"2022",8,1,"RM","RM","Logan Allen",169
+"2022",8,2,"HOM","HOM","Joel Payamps",170
+"2022",8,3,"CAN","CAN","Keegan Thompson",171
+"2022",8,4,"HAR","HAR","Randy Dobnak",172
+"2022",8,5,"FM","FM","Anthony Bass",173
+"2022",8,6,"AUG","AUG","Ehire Adrianza",174
+"2022",8,7,"KYZ","KYZ","Amir Garrett",175
+"2022",8,8,"DV","DV","Noe Ramirez",176
+"2022",8,9,"LV","LV","Ian Kennedy",177
+"2022",8,10,"PR","PR","Edwin Rios",178
+"2022",8,11,"TB","TB","Jake Burger",179
+"2022",8,12,"SV","SV","Bailey Falter",180
+"2022",8,13,"VAN","VAN","Art Warren",181
+"2022",8,14,"GRA","GRA","Dean Kremer",182
+"2022",8,15,"CAM","CAM","Brandon Drury",183
+"2022",8,16,"PUR","PUR","John Curtiss",184
+"2022",8,17,"SEA","SEA","Willians Astudillo",185
+"2022",8,18,"SAC","SAC","Zach Pop",186
+"2022",8,19,"STE","STE","Taylor Widener",187
+"2022",8,20,"DAY","DAY","Billy zzHamilton",188
+"2022",8,21,"WHI","WHI","Steven Okert",189
+"2022",8,22,"ALA","ALA","Roberto Perez",190
+"2022",8,23,"RAM","DV","Seth Beer",191
+"2022",8,24,"GH","GH","Christian Walker",192
+"2022",9,1,"RM","RM","Leody Taveras",193
+"2022",9,2,"HOM","HOM","Lucas Gilbreath",194
+"2022",9,3,"CAN","CAN","Scott Kingery",195
+"2022",9,4,"HAR","GRA","Juan Minaya",196
+"2022",9,5,"FM","FM","Zack Collins",197
+"2022",9,6,"AUG","AUG","Joe Mantiply",198
+"2022",9,7,"KYZ","KYZ","Rafael Marchan",199
+"2022",9,8,"DV","DV","Tejay Antone",200
+"2022",9,9,"LV","LV","Yu Chang",201
+"2022",9,10,"PR","PR","Clint Frazier",202
+"2022",9,11,"TB","TB","Domingo Tapia",203
+"2022",9,12,"SV","SV","Austin Warren",204
+"2022",9,13,"VAN","VAN","Glenn Otto",205
+"2022",9,14,"GRA","GRA","Alejo Lopez",206
+"2022",9,15,"CAM","CAM","Chance Sisco",207
+"2022",9,16,"PUR","PUR","Josh Sborz",208
+"2022",9,17,"SEA","SEA","Yonathan Daza",209
+"2022",9,18,"SAC","SAC","Edgar Santana",210
+"2022",9,19,"STE","STE","Ben Rortvedt",211
+"2022",9,20,"DAY","DAY","Miguel Diaz",212
+"2022",9,21,"WHI","WHI","Estevan Florial",213
+"2022",9,22,"ALA","ALA","Dillon Peters",214
+"2022",9,23,"RAM","RAM","Hans Crouse",215
+"2022",9,24,"GH","GH","Paolo Espino",216
+"2022",10,1,"RM","RM","Rougned Odor",217
+"2022",10,2,"HOM","HOM","Jhoulys zzChacin",218
+"2022",10,3,"CAN","CAN","Zach McKinstry",219
+"2022",10,4,"HAR","HAR","James Paxton",220
+"2022",10,5,"FM","FM","Sergio Romo",221
+"2022",10,6,"AUG","AUG","Domingo Acevedo",222
+"2022",10,7,"KYZ","KYZ","Jon Berti",223
+"2022",10,8,"DV","DV","Jharel zzCotton",224
+"2022",10,9,"LV","LV","Ronald Torreyes",225
+"2022",10,10,"PR","PR","Brent Honeywell",226
+"2022",10,11,"TB","TB","Taylor Trammell",227
+"2022",10,12,"SV","SV","Mike Moustakas",228
+"2022",10,13,"VAN","VAN","Justin Bruihl",229
+"2022",10,14,"GRA","GRA","TJ Friedl",230
+"2022",10,15,"CAM","CAM","Jordan Sheffield",231
+"2022",10,16,"PUR","PUR","Bruce zzZimmermann",232
+"2022",10,17,"SEA","SEA","Maikel Franco",233
+"2022",10,18,"SAC","SAC","Duane Underwood",234
+"2022",10,19,"STE","STE","Jose Siri",235
+"2022",10,20,"DAY","DAY","Joey Lucchesi",236
+"2022",10,21,"WHI","WHI","Drew Smith",237
+"2022",10,22,"ALA","ALA","Erik Swanson",238
+"2022",10,23,"RAM","RAM","Corbin Martin",239
+"2022",10,24,"GH","GH","Kyle zzZimmer",240
+"2022",11,1,"RM","RM","Jon Lester",241
+"2022",11,2,"HOM","HOM","Spencer Patton",242
+"2022",11,3,"CAN","CAN","Phil Gosselin",243
+"2022",11,4,"HAR","HAR","Luke Raley",244
+"2022",11,5,"FM","FM","Miguel Cabrera",245
+"2022",11,6,"AUG","AUG","Cam Gallagher",246
+"2022",11,7,"KYZ","KYZ","Alec Mills",247
+"2022",11,8,"DV","DV","Tres zzBarrera",248
+"2022",11,9,"LV","LV","Yadiel Hernandez",249
+"2022",11,10,"PR","PR","Jordan Hicks",250
+"2022",11,11,"TB","TB","Tomas Nido",251
+"2022",11,12,"SV","SV","Luis A Garcia",252
+"2022",11,13,"VAN","VAN","Kevin Smith",253
+"2022",11,14,"GRA","WHI","Edward Olivares",254
+"2022",11,15,"CAM","CAM","Payton Henry",255
+"2022",11,16,"PUR","PUR","Michael Lorenzen",256
+"2022",11,17,"SEA","SEA","Joe Jimenez",257
+"2022",11,18,"SAC","SAC","Jaime Barria",258
+"2022",11,19,"STE","STE","Luke Williams",259
+"2022",11,20,"DAY","DAY","Gilberto Celestino",260
+"2022",11,21,"WHI","WHI","Trevor Stephan",261
+"2022",11,22,"ALA","ALA","Chris Rodriguez",262
+"2022",11,23,"RAM","RAM","Mike Baumann",263
+"2022",11,24,"GH","GH","Sean Doolittle",264
+"2022",12,1,"RM","RM","Matt zzPeacock",265
+"2022",12,2,"HOM","HOM","Ervin Santana",266
+"2022",12,3,"CAN","CAN","David Dahl",267
+"2022",12,4,"HAR","HAR","Hoy Jun Park",268
+"2022",12,5,"FM","FM","Matt Harvey",269
+"2022",12,6,"AUG","AUG","Max Kranick",270
+"2022",12,7,"KYZ","KYZ","Rex Brothers",271
+"2022",12,8,"DV","DV","Kervin Castro",272
+"2022",12,9,"LV","LV","Jake McCarthy",273
+"2022",12,10,"PR","PR","Bryan Abreu",274
+"2022",12,11,"TB","TB","Jordan Holloway",275
+"2022",12,12,"SV","SV","Derek Hill",276
+"2022",12,13,"VAN","VAN","Owen Miller",277
+"2022",12,14,"GRA","HAR","Luis Frias",278
+"2022",12,15,"CAM","CAM","Sebastian Rivero",279
+"2022",12,16,"PUR","PUR","Jack Mayfield",280
+"2022",12,17,"SEA","SEA","Juan Lagares",281
+"2022",12,18,"SAC","SAC","Andres Machado",282
+"2022",12,19,"STE","STE","Josh Rogers",283
+"2022",12,20,"DAY","DAY","Magneuris Sierra",284
+"2022",12,21,"WHI","WHI","Alfonso Rivas",285
+"2022",12,22,"ALA","ALA","Conner Greene",286
+"2022",12,23,"RAM","RAM","Tyler Beede",287
+"2022",12,24,"GH","GH","Sam Hentges",288
+"2022",13,1,"RM","RM","Gregory Polanco",289
+"2022",13,2,"HOM","HOM","Alex Avila",290
+"2022",13,3,"CAN","CAN","Brent Rooker",291
+"2022",13,4,"HAR","HAR","Kutter Crawford",292
+"2022",13,5,"FM","FM","Kelvin Gutierrez",293
+"2022",13,6,"AUG","AUG","Jon Heasley",294
+"2022",13,7,"KYZ","KYZ","Patrick Murphy",295
+"2022",13,8,"DV","RAM","pass",296
+"2022",13,9,"LV","LV","Robert zzGsellman",297
+"2022",13,10,"PR","PR","Franchy Cordero",298
+"2022",13,11,"TB","TB","Chris Ellis",299
+"2022",13,12,"SV","SV","Adrian Morejon",300
+"2022",13,13,"VAN","VAN","Jose Quijada",301
+"2022",13,14,"GRA","RM","Alex Lange",302
+"2022",13,15,"CAM","CAM","Anderson Tejeda",303
+"2022",13,16,"PUR","PUR","J.C. zzMejia",304
+"2022",13,17,"SEA","SEA","Jacob Webb",305
+"2022",13,18,"SAC","SAC","Ryan McKenna",306
+"2022",13,19,"STE","STE","Jose Rondon",307
+"2022",13,20,"DAY","DAY","Alexander Wells",308
+"2022",13,21,"WHI","WHI","Nick Maton",309
+"2022",13,22,"ALA","ALA","Dillon Maples",310
+"2022",13,23,"RAM","PUR","Stephen Ridings",311
+"2022",13,24,"GH","GH","pass",312
