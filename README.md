@@ -1,2 +1,2 @@
 # rjmlbaseball
-[RJML Website](mphitchman.com/rjmlbaseball)
+[RJML Website](https://mphitchman.com/rjmlbaseball/)
