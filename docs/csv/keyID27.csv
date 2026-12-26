@@ -42,7 +42,7 @@
 "Javier Baez","H","BRA","CYC","FLF",29354,12979,595879
 "Patrick Bailey","H","HAL","SCA","EDT",33837,27478,672275
 "Luken Baker","H","","","",33111,21497,663609
-"Brooks Baldwin","H",NA,"WHC","FLF",35275,31394,681460
+"Brooks Baldwin","H","GRF","WHC","FLF",35275,31394,681460
 "Drake Baldwin","H","HAR","SMC","TBT",35321,31539,686948
 "Moises Ballesteros","H","GRF","CCC","SSS",35399,28820,694208
 "Will Banfield","H","","","",33232,23790,677943
@@ -196,13 +196,13 @@
 "Jake Fraley","H","DV","RAV","",32202,19260,641584
 "Ty France","H","HAL","CYC","AAC",30890,17982,664034
 "Wander Franco","H",NA,NA,NA,33219,23667,NA
-"Adam Frazier","H","GNB","PUR","JFS",30331,15223,624428
+"Adam Frazier","H","","PUR","JFS",30331,15223,624428
 "Alex Freeland","H","GH","LAH","FMB",35369,31665,690976
 "Cody Freeman","H","","","",34398,25629,683227
 "Freddie Freeman","H","SV","ISO","JFS",28454,5361,518692
 "Tyler Freeman","H","ROC","SCA","FMB",33204,22532,671289
 "Sal Frelick","H","GRF","BOM","AAC",34695,29622,686217
-"TJ Friedl","H","GRF","NHH","ANG",31756,19522,670770
+"TJ Friedl","H","","NHH","ANG",31756,19522,670770
 "David Fry","H","CAM","NHH","",34069,24934,681807
 "Braxton Fulford","H","CK","WHC","",35367,29704,690924
 "Adolis Garcia","H","PRI","PUR","STL",30800,19287,666969
@@ -298,7 +298,7 @@
 "Connor Kaiser","H",NA,"","",33624,21535,663731
 "Kyle Karros","H","TB","","LWC",36187,33252,691720
 "Niko Kavadas","H",NA,"","",34649,29782,694359
-"C.J. Kayfus","H","GNB","CCC","FMB",36199,33704,692216
+"C.J. Kayfus","H","","CCC","FMB",36199,33704,692216
 "Luke Keaschall","H","PR","JOT","GAP",36466,33321,807712
 "DaShawn Keirsey","H","","","",34012,24496,680577
 "Colt Keith","H","GRF","CYC","CAL",34409,27899,690993
@@ -353,7 +353,7 @@
 "Justyn-Henry Malloy","H",NA,"BOM","",34575,29606,669234
 "Jake Mangum","H","WHI","LAH","AAC",33644,26202,663968
 "Kyle Manzardo","H","RAM","COL","PNW",34589,29794,700932
-"Rafael Marchan","H","GRF","","",33243,21646,665561
+"Rafael Marchan","H","","","",33243,21646,665561
 "Manuel Margot","H",NA,"","",29811,14712,622534
 "Jakob Marsee","H","RAM","GOT","CAL",35480,31370,805300
 "Brandon Marsh","H","VAN","CCC","GDJ",32198,20202,669016
@@ -438,7 +438,7 @@
 "Jonathan Ornelas","H","","","",34541,24597,680716
 "Tirso Ornelas","H",NA,"","",34721,22566,672359
 "Joey Ortiz","H","PRI","LIL","OCG",34196,25493,687401
-"Alejandro Osuna","H","GRF","","",35428,27915,696030
+"Alejandro Osuna","H","","","",35428,27915,696030
 "James Outman","H","","","",34059,24770,681546
 "Marcell Ozuna","H","HOM","OLS","FMB",29031,10324,542303
 "Andy Pages","H","HAR","CCC","OBS",34065,24816,681624
@@ -448,7 +448,7 @@
 "Isaac Paredes","H","HV","RAV","GDJ",31751,20036,670623
 "Kyren Paris","H","ALA","NHH","",34592,26420,677347
 "Vinnie Pasquantino","H","VAN","LIL","BAB",34151,27676,686469
-"Graham Pauley","H","GRF","avail","",35195,31363,688363
+"Graham Pauley","H","","avail","",35195,31363,688363
 "Joc Pederson","H","DV","","PNW",29386,11899,592626
 "Liover Peguero","H",NA,"PHS","",33991,24273,678894
 "Jeremy Pena","H","BEA","PHS","FLF",33054,21636,665161
@@ -633,7 +633,7 @@
 "LaMonte Wade","H","","","",31561,18126,664774
 "Tyler Wade","H",NA,"","",30605,15730,642180
 "Eric Wagaman","H","","LIL","FLF",34458,23395,676572
-"Will Wagner","H","GRF","avail","",34755,29634,695238
+"Will Wagner","H","","avail","",34755,29634,695238
 "Christian Walker","H","ARB","KBB","STL",29433,13419,572233
 "Jordan Walker","H","GH","PHS","TBT",34310,27475,691023
 "Chad Wallach","H",NA,"","",30125,17161,595453
@@ -810,7 +810,7 @@
 "Jason Alexander","P","BRA","JER","JFS",32853,19666,669920
 "Scott Alexander","P",NA,"","",29447,10591,518397
 "Tyler Alexander","P","EVA","CYC","JFS",31027,17735,641302
-"Kolby Allard","P","GNB","CYC","OCG",31486,18694,663465
+"Kolby Allard","P","","CYC","OCG",31486,18694,663465
 "Logan Allen","P","CAM","KBB","FLF",35024,27589,671106
 "Dan Altavilla","P",NA,"","",30652,16507,656186
 "Elvis Alvarado","P","HV","","CAL",34903,21662,665660
@@ -1006,7 +1006,7 @@
 "Calvin Faucher","P","HAR","OLS","CAL",33924,20116,676534
 "Erick Fedde","P","BRA","CCC","GAP",30963,17425,607200
 "Ryan Feltner","P","","PUR","",33464,21446,663372
-"Caleb Ferguson","P","GRF","LIL","RAH",31435,19349,657571
+"Caleb Ferguson","P","","LIL","RAH",31435,19349,657571
 "Tyler Ferguson","P","","","",31548,19481,621053
 "Jose M Fermin","P","HV","","",36852,33908,820862
 "Julian Fernandez","P","","","",31234,18341,642759
@@ -1105,7 +1105,7 @@
 "Ronny Henriquez","P","SV","JOT","OCG",33987,24094,678692
 "Cole Henry","P","","","",34870,27570,669371
 "Tommy Henry","P",NA,"","",33869,26285,674072
-"Jimmy Herget","P","GRF","BEA","SEA",31550,17556,623474
+"Jimmy Herget","P","","BEA","SEA",31550,17556,623474
 "Kevin Herget","P","","","",31054,15369,643361
 "Carlos Hernandez","P","","","",33239,22713,672578
 "Daysbel Hernandez","P",NA,"","",33981,20271,678226
@@ -1177,7 +1177,7 @@
 "Landon Knack","P","DV","LIL","SSS",34241,27487,689017
 "Jack Kochanowicz","P","","","",35693,27688,686799
 "Jared Koenig","P","","JER","GAP",34282,27517,657649
-"Stephen Kolek","P","GRF","LTR","GDJ",35123,21487,663568
+"Stephen Kolek","P","","LTR","GDJ",35123,21487,663568
 "Michael Kopech","P",NA,"","GDJ",30911,17282,656629
 "Jackson Kowar","P",NA,"","",32795,21549,663804
 "Max Kranick","P","","BOM","",33272,22175,668820
@@ -1195,7 +1195,7 @@
 "Justin Lawrence","P","","","",32174,17639,664875
 "Max Lazar","P","","","",35586,23426,676661
 "Kyle Leahy","P","SV","SMC","OCG",34056,24763,681517
-"Jordan Leasure","P","GRF","LAH","CAL",34981,29950,673929
+"Jordan Leasure","P","","LAH","CAL",34981,29950,673929
 "Jose Leclerc","P",NA,"","",30416,14524,600917
 "Chase Lee","P","","","",34272,29574,695445
 "Dylan Lee","P","DV","PLU","GAP",32388,19996,669276
@@ -1234,7 +1234,7 @@
 "Joe Mantiply","P","","","",30438,14857,573009
 "Ron Marinaccio","P","","","",33472,23488,676760
 "German Marquez","P","","CCC","",30442,15038,608566
-"Chris Martin","P","GNB","ISO","",29246,11847,455119
+"Chris Martin","P","","ISO","",29246,11847,455119
 "Corbin Martin","P","","","",32280,19884,656686
 "Davis Martin","P","EVA","NHH","JFS",33597,21448,663436
 "Justin Martinez","P","SV","OLS","SEA",34997,24453,679885
@@ -1243,7 +1243,7 @@
 "Phil Maton","P","HAL","PUR","BAB",31145,18064,664208
 "Yuki Matsui","P","HAL","LIL","SEA",35194,33826,673513
 "Zebby Matthews","P","HAR","CCC","GAP",35979,31827,805673
-"Isaac Mattson","P","GNB","PHS","FLF",32895,20385,676755
+"Isaac Mattson","P","","PHS","FLF",32895,20385,676755
 "Steven Matz","P","HAL","PHS","LWC",29824,13361,571927
 "Tyler Matzek","P",NA,"","",29300,10058,554431
 "Zach Maxwell","P","HOM","","",36671,31610,687209
@@ -1310,7 +1310,7 @@
 "Chris Murphy","P","CAM","","BAB",33779,26214,669684
 "Jayden Murray","P","","","",34043,26482,681151
 "Tobias Myers","P","EVA","BOM","PNW",33754,22191,668964
-"Tommy Nance","P","GNB","PHS","BAB",32834,19178,667297
+"Tommy Nance","P","","PHS","BAB",32834,19178,667297
 "Kyle Nelson","P",NA,"","",32847,20515,669459
 "Ryne Nelson","P","PR","LTR","GDJ",33765,26253,669194
 "Hector Neris","P",NA,"","",29359,11804,593576
@@ -1375,11 +1375,11 @@
 "PJ Poulin","P","CAM","","",33926,23394,676571
 "Cade Povich","P","","RAV","TBT",34843,30055,700249
 "Ryan Pressly","P",NA,"","",28998,7005,519151
-"Quinn Priester","P",NA,"CCC","HAM",35081,25977,682990
+"Quinn Priester","P","GNB","CCC","HAM",35081,25977,682990
 "A.J. Puk","P",NA,"","",31617,19343,640462
 "Cal Quantrill","P","EVA","NHH","",31618,19312,615698
 "Jose Quijada","P",NA,"","",31376,19200,650671
-"Jose Quintana","P","GRF","LAH","JFS",28836,11423,500779
+"Jose Quintana","P","","LAH","JFS",28836,11423,500779
 "Cole Ragans","P","BEA","BEA","TBT",33685,21846,666142
 "Carson Ragsdale","P",NA,"","",36651,27508,685068
 "Tanner Rainey","P","","","",31515,17610,663432
@@ -1409,7 +1409,7 @@
 "Elvin Rodriguez","P",NA,"","",33474,20962,660730
 "Manuel Rodriguez","P","","PLU","SEA",33113,20794,655889
 "Randy Rodriguez","P",NA,"RAV","STL",35084,23974,678495
-"Yariel Rodriguez","P","GNB","BEA","CAL",35204,33838,684320
+"Yariel Rodriguez","P","","BEA","CAL",35204,33838,684320
 "Taylor Rogers","P","WHI","","LWC",29980,13449,573124
 "Trevor Rogers","P","BEA","JOT","OBS",32271,22286,669432
 "Tyler Rogers","P","GNB","COL","GAP",31030,15541,643511
@@ -1515,18 +1515,19 @@
 "Grant Taylor","P","SV","COL","STL",36849,33927,691799
 "Troy Taylor","P","","","",35969,31883,700187
 "Kai-Wei Teng","P","BEA","","",35000,24282,678906
-"Caleb Thielbar","P","GNB","JOT","JFS",29046,10078,573204
+"Caleb Thielbar","P","","JOT","JFS",29046,10078,573204
 "Connor Thomas","P","","","",33832,25873,671162
 "Mason Thompson","P",NA,"","",32204,21850,666168
 "Ryan Thompson","P","HV","","",32012,16647,657044
 "Zach R. Thompson","P",NA,"","",32451,16094,605507
 "Trent Thornton","P","","","",31541,17948,663423
+"Drew Thorpe","P","GNB","","",35734,31967,689672
 "Blade Tidwell","P","BEA","","",35777,31701,694918
 "Jesus Tinoco","P",NA,"","",31290,16300,622786
 "Payton Tolle","P","HOM","COL","CAL",36859,35466,801139
 "Jonah Tong","P","GH","COL","FMB",36811,32157,804636
 "Michael Tonkin","P",NA,"","",29112,10315,543859
-"Justin Topa","P","GNB","","",32694,15145,623437
+"Justin Topa","P","","","",32694,15145,623437
 "Touki Toussaint","P",NA,"","",31424,16929,657053
 "Blake Treinen","P","RAM","","",29233,12572,595014
 "Lou Trivino","P","","","",31344,15043,642152
@@ -1596,7 +1597,7 @@
 "Ryan Yarbrough","P","HAL","LIL","LWC",31092,16502,642232
 "Kirby Yates","P","RAM","","",29297,9073,489446
 "Trey Yesavage","P","GRF","SMC","CAL",36862,35456,702056
-"Craig Yoho","P","GRF","","",36649,33248,684974
+"Craig Yoho","P","","","",36649,33248,684974
 "Brandon Young","P","","","SSS",34829,27819,687064
 "Danny Young","P","","","",32468,18439,664849
 "Rob Zastryzny","P",NA,"","",30624,15094,642239

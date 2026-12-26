@@ -50,7 +50,10 @@ use <- read.csv('data/team_usage.csv')
 
 ## 2027 Draft Board
 
-<h4>Next Pick: `r picks_left$Pick[1]`: `r picks_left$Team[1]`</h4>
+<br>
+<br>
+<h2 style="text-align: center; color: purple; font-size: 24px;">Next Pick: `r picks_left$Pick[1]`: `r picks_left$Team[1]`</h2>
+<br>
 
 ::: {.table-container}
 
@@ -69,7 +72,7 @@ picks_left |> kbl(
                 full_width = F,
                 fixed_thead = T,
                 bootstrap_options = c("hover", "condensed", "responsive")) |>
-  scroll_box(height = "400px")
+  scroll_box(height = "500px",width = "80%")
 ```
 
 :::
@@ -90,7 +93,7 @@ picks_made |>
                 full_width = F,
                 fixed_thead = T,
                 bootstrap_options = c("hover", "condensed", "responsive")) |> 
-  scroll_box(height = "400px") |>
+  scroll_box(height = "500px",width = "80%") |>
   HTML()
 ```
 
@@ -185,7 +188,7 @@ use |>
     )
   ) )|> 
   mutate(across(
-    all_of(5:12),
+    all_of(8:15),
     ~ cell_spec(
       .x,
       format = "html",
@@ -194,9 +197,9 @@ use |>
     )
   )) |> 
   kbl(
-    align = 'lccccccccccc',
+    align = 'lcccccccccccccc',
     escape = F,
-    col.names = c('Team','SP','RP','PA','c','1b','2b','3b','ss','lf','cf','rf'),
+    col.names = c('Team','n','n_pit','SP','RP','n_hit','PA','c','1b','2b','3b','ss','lf','cf','rf'),
     booktabs = T) |>
   column_spec(1, bold = T, color = 'seagreen', border_right = T) |>
   column_spec(2:4, bold = T) |> 

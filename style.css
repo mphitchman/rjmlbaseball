@@ -60,18 +60,7 @@ h4 { /* Header 4 */
   font-size: 18px;
   color: Steelblue;
 }
-code.r{ /* Code block */
-    font-size: 15px;
-}
 
-
-blockquote {
-    padding: 10px 20px;
-    margin: 0 0 20px;
-    font-size: 15px;
-    border-left: 1px solid #eee;
-    border-color: blue;
-}
 
 /*this prevents the page titles from appearing as a title on the page itself (but will display the title on the browser tab) */
 #header {

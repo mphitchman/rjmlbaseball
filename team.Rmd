@@ -39,6 +39,7 @@ pit <- pit |>   arrange(desc(GS),desc(BF))
 teamPA <- sum(hit$PA)
 teamGS <- sum(pit$GS)
 teamBF <- sum(pit$BF)-25*teamGS
+rostersize <- length(unique(sub("[[:punct:]]+$", "",c(hit$Name,pit$Name))))# unique, remove punctuation at end of string needed because of Ohtani!!
 
 ```
 
@@ -65,6 +66,9 @@ teamBF <- sum(pit$BF)-25*teamGS
 # {.tabset .tabset-pills}
 
 ## Roster
+
+<h4 style="text-align: center; color: `r team_color``; font-size: 18px;">Current Roster Size: `r rostersize`</h4>
+
 
 ::: {.table-container}
 

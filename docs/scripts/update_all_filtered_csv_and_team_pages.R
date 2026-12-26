@@ -57,7 +57,8 @@ write.csv(picks_made,
 hit_usage <- hit |> 
   filter(Team != 'avail') |>
   group_by(Team) |> 
-  summarize(PA_tot = sum(PA),
+  summarize(n_hit = n(),
+            PA_tot = sum(PA),
             c = sum(PA[grepl("2", all_pos)]),
             `1b` = sum(PA[grepl("3", all_pos)]),
             `2b` = sum(PA[grepl("4", all_pos)]),
@@ -71,11 +72,18 @@ hit_usage <- hit |>
 pit_usage <- pit |> 
   filter(Team != 'avail') |>
   group_by(Team) |> 
-  summarize(GS = sum(GS),
+  summarize(n_pit = n(),
+            GS = sum(GS),
             Relief_BF = sum(BF[Rel != ""])
   )
 
 team_usage <- left_join(pit_usage,hit_usage,by='Team')
+team_usage <- team_usage |> 
+  mutate(n= n_hit+n_pit) |> 
+  select(Team,n,everything())
+#remove ohtani double count
+hv_idx = which(team_usage$Team == 'HV')
+team_usage$n[hv_idx] =  team_usage$n[hv_idx] - 1
 
 write.csv(team_usage,file='data/team_usage.csv',row.names = F)
 
