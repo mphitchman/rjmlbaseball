@@ -4,13 +4,17 @@ library(dplyr)
 draft   <- read.csv("csv/draft27.csv")
 keyID <- read.csv('csv/keyID27.csv')
 hit <- read.csv("csv/hitters.csv")
-hit <- left_join(hit,keyID |> filter(type == 'H') |> select(key_DMB,RJML),by = c('UID' = 'key_DMB')) |> rename(Team = RJML)
-hit$Team[which(hit$Team == '')] <- 'avail'
 hit <- hit |> rename(`1b` = X1b, `2b` = X2b, `3b` = X3b)
-pit <- read.csv("csv/pitchers.csv")
-pit <- left_join(pit,keyID |> filter(type == 'P') |> select(key_DMB,RJML),by = c('UID' = 'key_DMB')) |> rename(Team = RJML)
+hit <- left_join(hit |> select(-Team),keyID |> filter(type == 'H') |> select(key_DMB,RJML),by = c('UID' = 'key_DMB')) |> rename(Team = RJML)
+hit$Team[which(hit$Team == '')] <- 'avail'
+hit <- hit |> select(Name,Team,everything())
+write.csv(hit,file = 'csv/hitters.csv',row.names = F)
+pit <- unique(read.csv("csv/pitchers.csv"))
+pit <- left_join(pit |> select(-Team),keyID |> filter(type == 'P') |> select(key_DMB,RJML),by = c('UID' = 'key_DMB')) |> rename(Team = RJML)
 pit$Team[which(pit$Team == '')] <- 'avail'
-pit <- pit |> rename(Pos = P)
+pit <- pit |> select(Name,Team,everything())
+#pit <- pit |> rename(Pos = P)
+write.csv(pit,file = 'csv/pitchers.csv',row.names = F)
 rteams <- read.csv("csv/RJMLteaminfo.csv")
 
 #Populate draft boards

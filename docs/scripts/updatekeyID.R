@@ -1,25 +1,11 @@
-library(dplyr)
-            
-### Manually change some team affiliations
-#load current keyID_draft data
-keyID <- read.csv('csv/keyID27.csv')
+###############
+# updating/adding DMB_batter_ID and DMB_pitcher_ID reports
+###############
 
-#updating individual player
-
-lg = 'RJML'
-tm = c('')
-pl = c('Cade Povich')
-
-for (i in 1:length(pl)){
-  keyID[[lg]][which(keyID$Name==pl[i])]<-tm[i]
-}
-
-write.csv(keyID,file='data_prep/keyID27.csv',row.names = F)
-
-
-### updating/adding DMB_batter_ID and DMB_pitcher_ID reports
 #first define function to graph html report
+library(dplyr)
 library(rvest)
+keyID <- read.csv('csv/keyID27.csv')
 keyID_for_league <- function(league='RJML',type='B'){
   if (type=='H'){
     file = paste0('html/',league,'_batter_ID.html')
@@ -52,6 +38,54 @@ mkm <- left_join(df %>% filter(type=='P') %>% select(-lg_to_update),
 keyID <- rbind(mph,mkm) %>% select(Name,type,RJML,TBBL,CJPL,key_DMB,key_FG,key_MLB)
 
 write.csv(keyID,file='csv/keyID27.csv',row.names = F)
+
+
+## update hitters and pitchers
+
+hit <- read.csv("csv/hitters.csv")
+hit <- left_join(hit |> select(-Team),
+                 keyID |> filter(type == 'H') |> select(key_DMB,RJML),by = c('UID' = 'key_DMB')) |> rename(Team = RJML)
+hit <- hit |> select(Name,Team,everything())
+hit$Team[which(hit$Team == '')] <- 'avail'
+hit <- hit |> rename(`1b` = X1b, `2b` = X2b, `3b` = X3b)
+
+pit <- read.csv("csv/pitchers.csv")
+pit <- left_join(pit, #|> select(-Team),
+                 keyID |> filter(type == 'P') |> select(key_DMB,RJML),by = c('UID' = 'key_DMB')) |> rename(Team = RJML)
+pit <- pit |> select(Name,Team,everything())
+pit$Team[which(pit$Team == '')] <- 'avail'
+write.csv(hit,file='csv/hitters.csv',row.names = F)
+write.csv(pit,file = 'csv/pitchers.csv',row.names = F)
+
+
+### Manually change some team affiliations
+#load current keyID_draft data
+keyID <- read.csv('csv/keyID27.csv')
+
+
+
+
+
+##############################
+##  updating individual player
+##############################
+
+library(dplyr)
+lg = 'RJML'
+tm = c('')
+pl = c('Cade Povich')
+
+for (i in 1:length(pl)){
+  keyID[[lg]][which(keyID$Name==pl[i])]<-tm[i]
+}
+
+write.csv(keyID,file='data_prep/keyID27.csv',row.names = F)
+
+
+
+
+
+
 
 
 

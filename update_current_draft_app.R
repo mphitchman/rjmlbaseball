@@ -3,8 +3,8 @@ library(DT)
 library(dplyr)
 
 # Initial data frames draft matrix, available hitters, available pitchers
-draft <- read.csv('data_prep/draft27.csv')
-rteams <- read.csv("data_prep/RJMLteaminfo.csv", stringsAsFactors = FALSE)
+draft <- read.csv('csv/draft27.csv')
+rteams <- read.csv("csv/RJMLteaminfo.csv", stringsAsFactors = FALSE)
 teams <- sort(unique(draft$orig_team))
 for (i in 1:nrow(draft)){
   if (!draft$current_team[i] %in% teams){
@@ -19,14 +19,18 @@ draft$Round <- floor((draft$Overall-1)/24)+1
 draft <- draft |> rename(Team = Full_team)
 
 matrix <- draft |> mutate(pick_and_team = paste(Pick," - ", current_team))
-hit_draft <- read.csv('data_prep/hitters.csv') 
-pit_draft <- read.csv('data_prep/pitchers.csv')
+
+
+
+hit_draft <- read.csv('csv/hitters.csv')
+pit_draft <- read.csv('csv/pitchers.csv')
+
 
 
 
 initial_df1 <- matrix
-initial_df2 <- hit_draft 
-initial_df3 <- pit_draft
+initial_df2 <- hit_draft |> select(Name,Team,everything())
+initial_df3 <- pit_draft |> select(Name,Team,everything())
 
 
 teams <- sort(unique(matrix$orig_team))
@@ -48,15 +52,15 @@ ui <- fluidPage(
                                      actionButton("assign_button", "Make Pick and Update Tables"),
                                      
                                      # Button to save updated tables
-                                     actionButton("save_button","Save updated .rda files")
+                                     actionButton("save_button","Save updated .csv files")
                                      
                                   
                         ),
-                        mainPanel(width=9,fluidRow(dataTableOutput("picks"))),
+                        mainPanel(width=9,fluidRow(DTOutput("picks"))),
                       )
              ),
-             tabPanel("Hitters",fluidRow(dataTableOutput("hit"))),
-             tabPanel("Pitchers",fluidRow(dataTableOutput("pit")))
+             tabPanel("Hitters",fluidRow(DTOutput("hit"))),
+             tabPanel("Pitchers",fluidRow(DTOutput("pit")))
   )
 )
 
@@ -120,7 +124,7 @@ server <- function(input, output, session) {
                              dom = 'Bfrtip', buttons=c('copy','csv'),
                              selection = list(target="cell",mode="single"),
                              rownames = F,
-                             server=F),
+                             server=F)
     )
   })
   
@@ -195,11 +199,11 @@ server <- function(input, output, session) {
     hit_draft <- rv$df2
     pit_draft <- rv$df3
     # Specify the objects to save (e.g., app_data()) and the file path
-    write.csv(matrix, file = 'data_prep/draft27.csv',row.names = F)
-    write.csv(hit_draft, file = 'data_prep/hitters.csv',row.names = F)
-    write.csv(pit_draft, file = 'data_prep/pitchers.csv',row.names = F)
+    write.csv(matrix, file = 'csv/draft27.csv',row.names = F)
+    write.csv(hit_draft, file = 'csv/hitters.csv',row.names = F)
+    write.csv(pit_draft, file = 'csv/pitchers.csv',row.names = F)
     # Optional: provide feedback to the user
-    showNotification("data_prep/draft27.csv, data_prep/hitters.csv, and data_preppitchers.csv have been saved", type = "message")
+    showNotification("csv/draft27.csv, csv/hitters.csv, and csv/pitchers.csv have been saved", type = "message")
   })
 }
 

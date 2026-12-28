@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RJML 2026 Playoffs</title>
+    <style>
+        :root {
+            --bg-color: #f4f6f9;
+            --border-color: #cbd5e1;
+            --box-bg: #ffffff;
+            --text-color: #1e293b;
+            --accent-color: #3b82f6;
+            --team-height: 35px;
+            --match-gap: 20px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: border-left;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+
+        /* Bracket Container */
+        .bracket-container {
+            overflow-x: auto;
+            display: flex;
+            align-items: border-left;
+            justify-content: border-left;
+            width: 100%;
+            min-width:600px;
+            max-width: 1200px;
+            gap: 40px;
+        }
+
+        /* Split Columns */
+        .bracket-side {
+            display: flex;
+            gap: 40px;
+            flex: 1;
+        }
+
+        .bracket-side.left {
+            flex-direction: row;
+        }
+
+        .bracket-side.right {
+            flex-direction: row-reverse;
+        }
+
+        /* Round Structure */
+        .round {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            flex: 1;
+            gap: var(--match-gap);
+        }
+
+        /* Matchup Wrapper */
+        .matchup {
+            display: flex;
+            flex-direction: column;
+            background: var(--box-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            overflow: hidden;
+            width: 100%;
+            min-width: 150px;
+        }
+
+        /* Team Row */
+        .team {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 12px;
+            height: var(--team-height);
+            font-size: 14px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .team:last-child {
+            border-bottom: none;
+        }
+
+        /* Score Box */
+        .score {
+            font-weight: bold;
+            border-left: 1px solid #f1f5f9;
+            padding-left: 10px;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* Winner Styling Hint */
+        .team.winner {
+            font-weight: 600;
+            background-color: #eff6ff;
+            color: var(--accent-color);
+        }
+
+        /* Center Championship Block */
+        .championship-center {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-width: 200px;
+            text-align: center;
+        }
+
+        .trophy-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .champion-box {
+            border: 2px solid var(--accent-color);
+            background: var(--box-bg);
+            padding: 15px 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(59, 130, 246, 0.15);
+            width: 100%;
+        }
+
+        .champion-box h3 {
+            margin: 0 0 5px 0;
+            font-size: 12px;
+            background-color: gold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #64748b;
+        }
+
+        .champion-name {
+            font-weight: bold;
+            font-size: 18px;
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>RJML 2026 Playoff Results</h1>
+
+
+    <div class="bracket-container">
+        <!-- LEFT SIDE: Teams 1-4 -->
+        <div class="bracket-side left">
+            <!-- Left Quarterfinals -->
+            <div class="round">
+                <!-- Match 1 -->
+                <div class="matchup">
+                    <div class="team winner"><span>1. Silicon Valley</span><span class="score">4</span></div>
+                    <div class="team"><span>4. Homestead</span><span class="score">2</span></div>
+                </div>
+                <!-- Match 2 -->
+                <div class="matchup">
+                    <div class="team winner"><span>3. Vancouver</span><span class="score">4</span></div>
+                    <div class="team"><span>2. Alameda</span><span class="score">2</span></div>
+                </div>
+            </div>
+
+            <!-- Left Semifinals -->
+            <div class="round">
+                <div class="matchup">
+                    <div class="team"><span>1. Silicon Valley</span><span class="score">2</span></div>
+                    <div class="team winner"><span>3. Vancouver</span><span class="score">4</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CENTER: Finals / Champion -->
+        <div class="championship-center">
+            <div class="trophy-icon">🏆</div>
+            <div class="matchup" style="margin-bottom: 20px;">
+                <!-- Finals Match -->
+                <div class="team winner"><span>Beauce</span><span class="score">4</span></div>
+                <div class="team"><span>Vancouver</span><span class="score">1</span></div>
+            </div>
+            
+            <div class="champion-box">
+                <h3>RJML Champion!</h3>
+                <div class="champion-name">Beauce Lumberjacks</div>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE: Teams 5-8 -->
+        <div class="bracket-side right">
+            <!-- Right Quarterfinals -->
+            <div class="round">
+                <div class="matchup">
+                    <div class="team winner"><span>1. C. Kentucky</span><span class="score">4</span></div>
+                    <div class="team"><span>4. Dayton</span><span class="score">1</span></div>
+                </div>
+
+                <div class="matchup">
+                    <div class="team"><span>3. Haliburton</span><span class="score">3</span></div>
+                    <div class="team winner"><span>2. Beauce</span><span class="score">4</span></div>
+                </div>
+
+
+            </div>
+
+            <!-- Right Semifinals -->
+            <div class="round">
+                <div class="matchup">
+                    <div class="team"><span>1. C. Kentucky</span><span class="score">3</span></div>
+                    <div class="team winner"><span>2. Beauce</span><span class="score">4</span></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
