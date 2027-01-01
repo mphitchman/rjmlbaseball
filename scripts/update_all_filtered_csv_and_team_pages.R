@@ -2,6 +2,7 @@ library(dplyr)
 
 #Draft tables
 draft   <- read.csv("csv/draft27.csv")
+draft <- draft |> select(Pick,orig_team,current_team,Player)
 keyID <- read.csv('csv/keyID27.csv')
 hit <- read.csv("csv/hitters.csv")
 hit <- hit |> rename(`1b` = X1b, `2b` = X2b, `3b` = X3b)
@@ -24,6 +25,7 @@ for (i in 1:nrow(draft)){
     draft$current_team[i] = draft$orig_team[i]
   }
 }
+
 draft$Player[which(is.na(draft$Player))] <- ''
 draft <- left_join(draft,rteams |> select(Team,Full_team),by = c('current_team'='Team'))
 draft <- draft |> select(Pick,orig_team,current_team,Full_team,Player)

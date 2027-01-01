@@ -40,6 +40,25 @@ keyID <- rbind(mph,mkm) %>% select(Name,type,RJML,TBBL,CJPL,key_DMB,key_FG,key_M
 write.csv(keyID,file='csv/keyID27.csv',row.names = F)
 
 
+## add uncarded player to hit or pit
+## NOT TESTED
+add_nocard <- function(nm = 'Michael Kopech',type = 'P'){
+  uid = keyID$key_DMB[which(keyID$Name == nm)]
+  team = keyID$RJML[which(keyID$Name == nm)]
+  if (type == 'P'){df <- read.csv('csv/pitchers.csv')}
+  if (type == 'H'){df <- read.csv('csv/hitters.csv')}
+  df <- df %>%
+    bind_rows(tibble(Name = nm, Team = team, UID = uid)) %>%
+    mutate(
+      across(where(is.numeric), ~ coalesce(.x, 0)),
+      across(where(is.character), ~ coalesce(.x, ""))
+    )
+  return(df)
+  if (type == 'P'){write.csv(df,file = 'csv/pitchers.csv',row.names = F)}
+#  if (type == 'H'){write.csv(df,file = 'csv/hitters.csv',row.names = F)}
+}
+
+df <- add_nocard("Pablo Lopez","P")
 ## update hitters and pitchers
 
 hit <- read.csv("csv/hitters.csv")

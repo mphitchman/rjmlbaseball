@@ -23,7 +23,7 @@ Pick,orig_team,current_team,Team,Player,Overall,Round,pick_and_team
 1.22,CK,PRI,Private Pirates,,22,1,1.22  -  PRI
 1.23,HAL,HAL,Haliburton Hermits,,23,1,1.23  -  HAL
 1.24,HAR,HAR,Harrison Gators,,24,1,1.24  -  HAR
-2.01,EVA,EVA,Evansville Aces,,25,2,2.01  -  EVA
+2.01,EVA,PR,Powder River Rustlers,,25,2,2.01  -  PR
 2.02,ROC,ROC,Rochester Red Wings,,26,2,2.02  -  ROC
 2.03,GH,GH,Gig Harbor Tides,,27,2,2.03  -  GH
 2.04,BRA,BRA,Bradenton Marauders,,28,2,2.04  -  BRA
@@ -157,7 +157,7 @@ Pick,orig_team,current_team,Team,Player,Overall,Round,pick_and_team
 7.12,GNB,GNB,Granby Cardsharps,,156,7,7.12  -  GNB
 7.13,CAM,CAM,Camarillo Hitmen,,157,7,7.13  -  CAM
 7.14,WHI,WHI,Whitby Dunlops,,158,7,7.14  -  WHI
-7.15,PR,PR,Powder River Rustlers,,159,7,7.15  -  PR
+7.15,PR,EVA,Evansville Aces,,159,7,7.15  -  EVA
 7.16,GRF,GRF,Grafton Express,,160,7,7.16  -  GRF
 7.17,HOM,HOM,Homestead Grays,,161,7,7.17  -  HOM
 7.18,ALA,ALA,Alameda Grill,,162,7,7.18  -  ALA

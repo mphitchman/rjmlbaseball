@@ -4,6 +4,7 @@ library(dplyr)
 
 # Initial data frames draft matrix, available hitters, available pitchers
 draft <- read.csv('csv/draft27.csv')
+draft <- draft |> select(Pick,orig_team,current_team,Player)
 rteams <- read.csv("csv/RJMLteaminfo.csv", stringsAsFactors = FALSE)
 teams <- sort(unique(draft$orig_team))
 for (i in 1:nrow(draft)){
